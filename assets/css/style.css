@@ -2316,3 +2316,14 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .ea-suppression h4{margin:0 0 .4rem;color:#7a1c1c}
 .ea-suppression p{color:var(--muted);font-size:.95rem}
 .btn.ea-danger{border-color:#c96b6b;color:#7a1c1c}
+
+/* Accessibilité (audit du 29 novembre 2026) : anneau de focus visible sur fond clair comme sur fond marine (or à
+   l'extérieur, marine à l'intérieur), nombre du bouton de concours sélectionné assez contrasté sur fond or */
+:focus-visible{box-shadow:0 0 0 5px var(--navy)}
+.ea-portee button[aria-pressed="true"] .n{opacity:1}
+/* Relecture graphique (29 novembre 2026) : sur ordinateur, les filtres de la bibliothèque passent à la ligne au lieu
+   d'être coupés à droite, et les outils se rangent en trois colonnes équilibrées */
+@media (min-width:761px){
+  .ea-biblio-tete .chips{flex-wrap:wrap;overflow:visible}
+  .ea-outils{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+}
