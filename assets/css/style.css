@@ -2429,3 +2429,4 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .wa-float{box-shadow:none;border:2px solid #fff}
 .ea-page{box-shadow:none;border:1px solid var(--line)}
 .c-mini{background:#fff;border-color:#E4DED0}.c-mini::after{background:#002C5F;border-block-color:#EAA726}
+.footer-social{margin-top:.8rem}.footer-social a{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}

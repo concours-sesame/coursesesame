@@ -22,6 +22,7 @@ const vm = require("vm");
 
 const DIR = path.resolve(__dirname, "..");
 const SITE = "https://coursesesame.com/";
+const TIKTOK_URL = "https://www.tiktok.com/@sesamesaj";
 const OG_IMAGE = SITE + "assets/img/og-image.png";
 // Mesure d'audience GoatCounter (sans cookies) : tableau de bord sur https://<code>.goatcounter.com
 const GOATCOUNTER = "coursesesame";
@@ -1052,7 +1053,9 @@ ${lettreHTML(prefix, { titre: "Recevez les prochains sujets corrigés", lead: "C
 
 ${contactCTA(prefix)}`;
 
-  const description = `${corrigeLabel(x.epreuve)[0].toUpperCase() + corrigeLabel(x.epreuve).slice(1)} en ${x.matiere.toLowerCase().replace("ohada", "OHADA").replace("opeaj", "OPEAJ").replace("pecos", "PECOS")}, concours ${courts(x.concours).replace(/ · /g, ", ")}${x.reserve ? " (corrigé intégral réservé aux abonnés)" : ""}. ${x.resume}`;
+  // Le résumé propre au sujet vient en tête : si la description doit être coupée, il reste (descriptions toutes différentes)
+  const etiquette = `${corrigeLabel(x.epreuve)[0].toUpperCase() + corrigeLabel(x.epreuve).slice(1)} en ${x.matiere.toLowerCase().replace("ohada", "OHADA").replace("opeaj", "OPEAJ").replace("pecos", "PECOS")}, concours ${courts(x.concours).replace(/ · /g, ", ")}${x.reserve ? " (corrigé intégral réservé aux abonnés)" : ""}.`;
+  const description = (x.resume + " " + etiquette).length <= DESC_MAX ? `${etiquette} ${x.resume}` : `${x.resume} ${etiquette}`;
   write(`sujets/${x.adresse}/index.html`, page({
     prefix, url, body, description, ogType: "article", image: o ? imageOuvrage(o) : OG_IMAGE,
     title: [/^(Commentaire|Trois cas)|questions/i.test(x.titre) ? `${x.titre} (corrigé)` : `${x.titre} : ${corrigeLabel(x.epreuve)}`, `${x.titre} (corrigé)`, x.titre, TITRES_SUJETS[x.adresse] || x.titre],
@@ -2114,6 +2117,17 @@ index = index.replace(/(data-count-from="ouvrages">)[^<]*(<)/g, `$1${LIVRES.leng
 index = inject(index, "stats", (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS + '<script defer src="assets/js/visite.js"></script>');
 index = inject(index, "jsonld", "\n" + [
   { "@context": "https://schema.org", "@type": "WebSite", name: "Les Cours Sésame et SAJ", url: SITE, inLanguage: "fr" },
+  // Identité de la maison pour les moteurs de recherche : seules des informations déjà publiques sur le site
+  {
+    "@context": "https://schema.org", "@type": "EducationalOrganization", name: "Les Cours Sésame et SAJ", url: SITE,
+    logo: SITE + "assets/img/icone-512.png", image: OG_IMAGE, slogan: "Votre réussite est notre mission",
+    description: "Ouvrages, sujets corrigés et préparation en ligne aux concours de l'INFJ (magistrature, greffe, administration pénitentiaire, EPPJEJ) et de l'ENA en Côte d'Ivoire.",
+    email: "infos@coursesesame.com", telephone: "+" + WA,
+    address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" },
+    areaServed: { "@type": "Country", name: "Côte d'Ivoire" },
+    contactPoint: [WA, ctx.D.WA2].map(n => ({ "@type": "ContactPoint", telephone: "+" + n, contactType: "customer service", availableLanguage: "fr" })),
+    sameAs: [TIKTOK_URL]
+  },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ...VIDS.map(videoLD)
 ].map(jsonld).join("\n") + "\n");
