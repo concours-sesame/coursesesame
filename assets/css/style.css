@@ -2309,3 +2309,10 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 
 /* Administration : montant déclaré par l'abonné différent du prix de la formule (detailDemande de espace-admin.js) */
 .ad-badge.ad-ecart{background:#fdeeee;color:#7a1c1c;border:1px solid #e0a0a0}
+
+/* Mon compte : demande de suppression du compte (espace.js, suppressionHTML) */
+.ea-suppression{margin-top:1.2rem;padding:.9rem 1rem;border:1px solid #e8c9c9;border-radius:var(--r);background:#fffafa}
+.ea-suppression summary{cursor:pointer;font-weight:700;color:#7a1c1c}
+.ea-suppression h4{margin:0 0 .4rem;color:#7a1c1c}
+.ea-suppression p{color:var(--muted);font-size:.95rem}
+.btn.ea-danger{border-color:#c96b6b;color:#7a1c1c}

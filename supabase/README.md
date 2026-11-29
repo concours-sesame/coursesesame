@@ -214,3 +214,9 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 - Dépôt des copies VIP limité aux fichiers `.pdf`, `.jpg`, `.jpeg` et `.png`.
 - Droits d'écriture retirés aux rôles publics sur `acces_particuliers`, et `TRUNCATE` retiré sur toutes les tables du schéma public.
 - Le montant d'une demande d'activation est déclaré par l'abonné : l'administration affiche désormais le prix de la formule quand il diffère.
+
+## Suppression du compte à la demande de l'abonné (migration `20261129130000_suppression_compte.sql`)
+
+- L'abonné demande la suppression dans « Mon compte » (`demander_suppression_compte`, table `demandes_suppression`) et peut l'annuler (`annuler_suppression_compte`).
+- L'administrateur la voit en tête de l'onglet Demandes et l'exécute (`admin_supprimer_compte_demande`) au plus tard 30 jours après, comme le promet la politique de confidentialité : les fichiers `copies/<abonné>/` sont effacés par l'interface de stockage, puis le compte et tout ce qui s'y rattache, par cascade.
+- Les paiements sont d'abord recopiés dans `paiements_archives`, sans nom, sans coordonnées et sans identifiant, pour la comptabilité.
