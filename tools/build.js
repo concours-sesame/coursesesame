@@ -44,7 +44,7 @@ const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(DIR, f)), { recurs
 /* ---------- Données ---------- */
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(read("assets/js/data.js") + "\n;globalThis.D={WA,WA2,OUVRAGES,TEMOIGNAGES,FAQ,METHODO,EPREUVES,SUJETS,QCM,VIDEOS,VIDEOS_ABONNES,TARIFS_ABONNEMENT,TARIFS_VIP,ESSAI_GRATUIT:typeof ESSAI_GRATUIT!=='undefined'?ESSAI_GRATUIT:null};", ctx);
+vm.runInContext(read("assets/js/data.js") + "\n;globalThis.D={WA,WA2,OUVRAGES,FAQ,METHODO,EPREUVES,SUJETS,QCM,VIDEOS,VIDEOS_ABONNES,TARIFS_ABONNEMENT,TARIFS_VIP,ESSAI_GRATUIT:typeof ESSAI_GRATUIT!=='undefined'?ESSAI_GRATUIT:null};", ctx);
 vm.runInContext(read("assets/js/render.js"), ctx);
 const { WA, OUVRAGES, FAQ, METHODO, EPREUVES, SUJETS, VIDEOS, VIDEOS_ABONNES } = ctx.D;
 const R = ctx.SESAME;
@@ -332,7 +332,16 @@ const SKIP_LINK = `<a class="skip-link" href="#top">Aller au contenu</a>`;
 const headApp = prefix => `<link rel="manifest" href="${prefix}manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Sésame et SAJ">`;
 
+// Index de la recherche du site (assets/recherche.json) : chaque page publiée et indexable y entre
+// avec son titre complet, sa description et son adresse. La recherche se fait dans le navigateur.
+const INDEX_RECHERCHE = [];
+const RUBRIQUES_RECHERCHE = { fiches: "Fiche de révision", sujets: "Sujet corrigé", ouvrages: "Ouvrage", qcm: "QCM", "qcm-du-jour": "QCM", concours: "Concours", lexique: "Lexique", methodes: "Méthode", videos: "Vidéos", "concours-blancs": "Concours blancs", "calendrier-des-concours": "Calendrier", "test-de-niveau": "Test de niveau", "espace-abonnes": "Abonnement" };
 function page({ prefix, title, description, url, body, ld, bodyAttrs = "", image = OG_IMAGE, ogType = "website", scripts = [], robots = "", stats = true }) {
+  if (url && url.startsWith(SITE) && url !== SITE && !/noindex/.test(robots)) {
+    const u = url.slice(SITE.length);
+    const rubrique = RUBRIQUES_RECHERCHE[u.split("/")[0]];
+    if (rubrique && !INDEX_RECHERCHE.some(x => x.u === u)) INDEX_RECHERCHE.push({ t: stripTags([].concat(title)[0]), d: stripTags(couper(description)), u, r: rubrique });
+  }
   body = cleanHTML(body);
   title = titreSEO(title);
   description = couper(description);
@@ -606,7 +615,7 @@ for (const c of CONCOURS) {
   const description = `${plural(items.length, "ouvrage")} pour le ${c.nom} : résumés, annales corrigées et méthode. Fiches méthode, sujets corrigés, commande sur WhatsApp.`;
 
   const body = `${subHero({
-    crumbs: [["Accueil", prefix], ["Concours", prefix + "#concours"], [c.court, ""]],
+    crumbs: [["Accueil", prefix], ["Concours", prefix + "concours/"], [c.court, ""]],
     h1: `Concours ${nomCourt}&nbsp;: ouvrages et méthode`,
     lead: m ? m.conseil : "",
     ctas: `<a href="#ouvrages" class="btn btn-gold">Voir les ${items.length} ouvrages${arrow}</a><a href="${WA_URL}" target="_blank" rel="noopener" class="btn btn-ghost">${waIcon}Conseil personnalisé</a>`,
@@ -674,7 +683,7 @@ ${contactCTA(prefix)}`;
 
   write(`concours/${c.slug}/index.html`, page({
     prefix, title, description, url, body, bodyAttrs: ` data-cat="${c.id}"`,
-    ld: [breadcrumb([["Accueil", SITE], ["Concours " + c.court, url]]), productList(items), ...vids.map(videoLD)]
+    ld: [breadcrumb([["Accueil", SITE], ["Concours", SITE + "concours/"], [c.court, url]]), productList(items), ...vids.map(videoLD)]
   }));
   urls.push(url);
 }
@@ -873,6 +882,49 @@ ${contactCTA(prefix)}`;
   urls.push(url);
 }
 
+// Page d'ensemble des concours préparés (concours/), qui mène aux pages de chaque concours
+{
+  const prefix = "../";
+  R.setRoot(prefix);
+  const url = SITE + "concours/";
+  const ligne = c => {
+    const m = METHODO.find(x => x.concours === c.long) || METHODO.find(x => x.concours.includes(c.court));
+    const epreuves = m ? m.epreuves.split(",").map(e => e.trim()).filter(Boolean) : [];
+    return `<article class="cc-detail" id="${c.slug}">
+        <h2 class="h-sub"><a href="${prefix}concours/${c.slug}/">${c.id === "ena" ? c.long : "Concours " + c.court + " de l'INFJ"}</a></h2>
+        ${epreuves.length ? `<p class="cc-epreuves"><b>Épreuves principales.</b> ${epreuves.join(", ")}.</p>` : ""}
+        ${m && m.conseil ? `<p>${m.conseil}</p>` : ""}
+        <p class="cc-liens"><a class="btn btn-navy btn-sm" href="${prefix}concours/${c.slug}/">Ouvrages et méthode${arrow}</a><a class="cal-lien" href="${prefix}concours-blancs/">Concours blancs</a></p>
+      </article>`;
+  };
+  const body = `${subHero({
+    crumbs: [["Accueil", prefix], ["Concours", ""]],
+    h1: `Les concours que nous préparons`,
+    lead: `Les quatre concours de l'INFJ et celui de l'ENA. Choisissez le vôtre pour voir ses épreuves, la méthode attendue et les ouvrages conseillés.`,
+    ctas: `<div class="concours-grid">${CONCOURS.map((c, i) => concoursCard(c, i, prefix)).join("")}</div>`
+  })}
+
+<section class="section">
+  <div class="wrap cc-details">
+      ${CONCOURS.map(ligne).join("\n      ")}
+    <div class="cc-outils">
+      <a href="${prefix}calendrier-des-concours/"><b>Calendrier des concours</b><span>Les dates officielles, dès leur publication.</span></a>
+      <a href="${prefix}test-de-niveau/"><b>Test de niveau</b><span>Une note sur 20 pour savoir où vous en êtes.</span></a>
+      <a href="${prefix}sujets/"><b>Sujets corrigés</b><span>Des sujets de chaque concours, corrigés en entier.</span></a>
+    </div>
+  </div>
+</section>
+
+${contactCTA(prefix)}`;
+  write("concours/index.html", page({
+    prefix, url, body,
+    title: "Concours de l'INFJ et de l'ENA en Côte d'Ivoire : épreuves et préparation",
+    description: "Magistrature, Greffe, Administration pénitentiaire, EPPJEJ et ENA : les épreuves de chaque concours, la méthode attendue et les ouvrages pour s'y préparer.",
+    ld: [breadcrumb([["Accueil", SITE], ["Concours", url]])]
+  }));
+  urls.push(url);
+}
+
 // Liste de tous les ouvrages (chaque titre une seule fois)
 {
   const prefix = "../";
@@ -889,17 +941,26 @@ ${contactCTA(prefix)}`;
     ls.forEach(l => placed.add(l));
     return [nom, ls];
   }).filter(([, ls]) => ls.length);
-  const card = l => R.bookHTML(horsConcours(l), OUVRAGES.indexOf(l.items[0]), false);
+  // Chaque carte porte ses concours et un texte sans accents, pour la recherche et les filtres de la page (app.js)
+  const sansAccents = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const card = l => R.bookHTML(horsConcours(l), OUVRAGES.indexOf(l.items[0]), false)
+    .replace('<article class="book">', `<article class="book" data-concours="${[...new Set(l.items.map(o => o.categorie))].join(" ")}" data-texte="${attr(sansAccents(l.titre + " " + l.items[0].desc + " " + l.items.map(o => o.concours).join(" ")))}">`);
+  const nbConcours = id => LIVRES.filter(l => l.items.some(o => o.categorie === id)).length;
   const body = `${subHero({
     crumbs: [["Accueil", prefix], ["Ouvrages", ""]],
     h1: `Tous nos ouvrages`,
-    lead: `${plural(LIVRES.length, "ouvrage")} pour préparer les concours de la Magistrature, du Greffe, de l'Administration pénitentiaire, de l'EPPJEJ et de l'ENA en Côte d'Ivoire. Ouvrez un ouvrage pour lire sa présentation, feuilleter l'extrait gratuit et le commander.`,
-    ctas: `<a href="#liste" class="btn btn-gold">Voir les ouvrages${arrow}</a><a href="${WA_URL}" target="_blank" rel="noopener" class="btn btn-ghost">${waIcon}Conseil personnalisé</a>`,
-    facts: [`<b>${LIVRES.length}</b> ouvrages`, `<b>${OUVRAGES.filter((o, i) => o.extrait && OUVRAGES.findIndex(x => x.titre === o.titre) === i).length}</b> avec un extrait gratuit`, `<b>-10 %</b> dès 3 ouvrages`]
+    lead: `${plural(LIVRES.length, "ouvrage")} pour les concours de l'INFJ et de l'ENA. Touchez un ouvrage pour lire son extrait gratuit.`,
+    ctas: `<form class="ouv-recherche" role="search" id="ouvRecherche">
+      <label class="sr-only" for="ouvQ">Rechercher un ouvrage</label>
+      <input id="ouvQ" type="search" placeholder="Rechercher un titre, une matière" autocomplete="off" enterkeyhint="search">
+    </form>
+    <div class="chips ouv-chips" id="ouvFiltre" role="group" aria-label="Filtrer par concours"><button class="chip" type="button" data-f="tous" aria-pressed="true">Tous<span class="n">${LIVRES.length}</span></button>${R.CONCOURS.map(c => `<button class="chip" type="button" data-f="${c.id}" aria-pressed="false">${c.court}<span class="n">${nbConcours(c.id)}</span></button>`).join("")}</div>`
   })}
 
 <section class="section" id="liste">
   <div class="wrap">
+    <p class="ouv-compte" id="ouvCompte" aria-live="polite" hidden></p>
+    <p class="ouv-vide" id="ouvVide" hidden>Aucun ouvrage ne correspond à cette recherche. <a href="${WA_URL}" target="_blank" rel="noopener">Demandez-nous conseil sur WhatsApp</a>.</p>
     <nav class="pills rubriques" aria-label="Collections" data-rubriques>${groups.map(([nom, ls]) => `<a class="pill" href="#${slugify(nom.split(" :")[0])}">${nom.split(" :")[0]} <small>${ls.length}</small></a>`).join("")}<a class="pill" href="#toutes">Tous <small>${LIVRES.length}</small></a></nav>
     ${groups.map(([nom, ls]) => `<div class="rubrique" id="${slugify(nom.split(" :")[0])}" data-rubrique><h2 class="group-title">${nom}<small>${plural(ls.length, "ouvrage")}</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages">${ls.map(card).join("")}</div></div>`).join("\n    ")}
   </div>
@@ -1841,7 +1902,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2 id="confidentialite">Politique de confidentialité</h2>
     <p>Cette partie décrit les données personnelles que nous recueillons, pourquoi, combien de temps nous les gardons, à qui elles sont confiées, et comment exercer vos droits. Le responsable de ces données est l'éditeur du site, Les Cours Sésame et SAJ, joignable aux numéros indiqués plus haut.</p>
     <p>En dehors de l'espace abonnés et des formulaires de la fiche offerte, du test de niveau et de la lettre d'information, présentés plus bas, ce site ne comporte ni compte client ni formulaire enregistré sur un serveur.</p>
-    <p>Votre panier est conservé uniquement dans votre navigateur, sur votre appareil, pour que vous le retrouviez à votre prochaine visite. Nous n'y avons pas accès. Pour le supprimer, videz-le ou effacez les données du site dans votre navigateur.</p>
+    <p>Votre panier et la taille de texte choisie pour la lecture sont conservés uniquement dans votre navigateur, sur votre appareil, pour que vous les retrouviez à votre prochaine visite. Nous n'y avons pas accès. La recherche du site se fait elle aussi dans votre navigateur, sans que vos questions nous soient transmises. Pour supprimer ces réglages, videz le panier ou effacez les données du site dans votre navigateur.</p>
     <p>Quand vous commandez, les informations que vous saisissez (prénom, nom, téléphone, ville, message) sont placées dans un message WhatsApp que vous envoyez vous-même. Nous ne les utilisons que pour traiter votre commande et vous livrer.</p>
     <p>Le site n'utilise aucun cookie. Les polices de caractères sont hébergées sur le site lui-même. Aucune image n'est chargée depuis un autre site, et l'hébergeur GitHub enregistre l'adresse IP des visiteurs pour la sécurité de son service.</p>
     <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>
@@ -2145,6 +2206,38 @@ self.addEventListener("notificationclick", e => {
 });
 `);
 }
+
+// Page de recherche (non indexée par Google : ses résultats changent avec la question)
+{
+  const prefix = "../";
+  R.setRoot(prefix);
+  const body = `${subHero({
+    crumbs: [["Accueil", prefix], ["Rechercher", ""]],
+    h1: "Rechercher sur le site",
+    lead: `Fiches de révision, sujets corrigés, ouvrages, QCM et pages des concours : ${INDEX_RECHERCHE.length} pages en accès libre.`,
+    ctas: `<form class="ouv-recherche" role="search" id="rechercheForm" action="./">
+      <label class="sr-only" for="rechercheQ">Rechercher sur le site</label>
+      <input id="rechercheQ" name="q" type="search" placeholder="Une notion, un article, un ouvrage" autocomplete="off" enterkeyhint="search">
+    </form>`
+  })}
+
+<section class="section">
+  <div class="wrap recherche-zone">
+    <p class="ouv-compte" id="rechercheEtat" aria-live="polite"></p>
+    <ol class="recherche-res" id="rechercheRes"></ol>
+    <p class="recherche-aide" id="rechercheAide">Essayez par exemple <a href="?q=légitime défense">légitime défense</a>, <a href="?q=fonction publique">fonction publique</a> ou <a href="?q=note de synthèse">note de synthèse</a>.</p>
+  </div>
+</section>
+
+${contactCTA(prefix)}`;
+  write("recherche/index.html", page({
+    prefix, url: SITE + "recherche/", body, robots: "noindex, follow", ld: [],
+    scripts: ["assets/js/recherche.js"],
+    title: ["Rechercher sur le site", "Rechercher"],
+    description: "Recherchez une notion, un sujet corrigé, une fiche de révision ou un ouvrage parmi les pages des Cours Sésame et SAJ."
+  }));
+}
+write("assets/recherche.json", JSON.stringify(INDEX_RECHERCHE));
 
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

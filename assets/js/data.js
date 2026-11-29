@@ -129,15 +129,6 @@ const OUVRAGES=[
 {"titre":"Le Droit Administratif en 125 Dissertations Corrigées, Tome II","desc":"Tome II, sujets n° 70 à 125 : acte et contrat administratifs, responsabilité administrative, contentieux administratif, fonction publique et sujets transversaux. Chaque sujet traité en trois rubriques : analyse, textes et jurisprudence, devoir rédigé.","concours":"ENA","categorie":"ena","niveau":"CS / CMS / CM","prix":"15 000","extrait":"125-dissertations-droit-administratif-tome-2.pdf","abonnement":true}
 ];
 
-const TEMOIGNAGES=[
-{"text":"Grâce aux ouvrages Sésame, j'ai décroché le concours de Magistrature du premier coup. Les annales corrigées m'ont été indispensables.","author":"Kouadio A.","role":"Admis Magistrature 2025","initials":"KA"},
-{"text":"Les résumés sont clairs, précis et vont droit à l'essentiel. Un gain de temps énorme dans mes révisions pour l'ENA.","author":"Bamba S.","role":"Candidate ENA","initials":"BS"},
-{"text":"Le Guide Méthodologique m'a permis de comprendre exactement ce qu'on attend dans un cas pratique. Je recommande à 100%.","author":"Touré M.","role":"Admise Greffe CS 2025","initials":"TM"},
-{"text":"J'ai commandé 5 ouvrages via WhatsApp, la livraison a été rapide et le service client très réactif.","author":"Yao K.","role":"Candidat Pénitentiaire","initials":"YK"},
-{"text":"Les annales corrigées de SOG sont une mine d'or. On comprend la logique des correcteurs et on progresse vite.","author":"Diallo F.","role":"Admis ENA CM 2025","initials":"DF"},
-{"text":"Le Sésame de Droit Pénal est exceptionnel. Complet, structuré, et parfaitement adapté au concours de Magistrature.","author":"N'Guessan C.","role":"Candidate Magistrature","initials":"NC"}
-];
-
 const FAQ=[
 {"q":"Comment passer une commande ?","a":"Vous pouvez ajouter vos ouvrages au panier puis envoyer votre commande via WhatsApp, ou cliquer directement sur le bouton WhatsApp de chaque ouvrage. Notre équipe vous confirmera la disponibilité et les modalités de livraison."},
 {"q":"Quels sont les modes de paiement acceptés ?","a":"Nous acceptons les paiements par Mobile Money (Orange Money, MTN MoMo, Wave et Moov Money) et en espèces à la livraison pour Abidjan. Pour les autres villes, le paiement se fait avant expédition."},

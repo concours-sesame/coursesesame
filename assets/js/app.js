@@ -388,11 +388,7 @@
     if (e.target.closest("[data-wa-order]")) openWhatsApp("Bonjour Les Cours Sésame & SAJ, je souhaite obtenir vos ouvrages complets. Merci !");
   });
 
-  /* ---------- Avis et FAQ ---------- */
-  function renderReviews() {
-    if (!$("#reviews")) return;
-    $("#reviews").innerHTML = TEMOIGNAGES.map(t => `<figure class="review"><blockquote>« ${t.text} »</blockquote><figcaption><cite>${t.author}</cite>, <small>${t.role.charAt(0).toLowerCase() + t.role.slice(1)}</small></figcaption></figure>`).join("");
-  }
+  /* ---------- FAQ ---------- */
   function wireFAQ() {
     const items = $$(".faq-item");
     items.forEach(d => d.addEventListener("toggle", () => { if (d.open) items.forEach(o => { if (o !== d) o.open = false; }); }));
@@ -624,6 +620,104 @@
     peindre();
   }
 
+  /* ---------- Taille du texte des pages de lecture ---------- */
+  // Fiches, sujets corrigés, méthodes et fiches de l'espace abonnés : trois boutons (réduire, normal, agrandir)
+  // placés en tête du texte. Le choix vaut pour tout le site et reste mémorisé dans le navigateur.
+  const LECTURE_CLE = "sesame-taille-texte";
+  const LECTURE_PAS = [0.9, 1, 1.15, 1.3];
+  const LECTURE_ZONES = ".fiche-libre, .sujet-main, article.fiche, .ea-fiche";
+  function lectureNiveau() {
+    let n = 1;
+    try { n = parseInt(localStorage.getItem(LECTURE_CLE), 10); } catch (e) { /* stockage indisponible */ }
+    return LECTURE_PAS[n] ? n : 1;
+  }
+  function lectureAppliquer(n) {
+    document.documentElement.style.setProperty("--lecture", LECTURE_PAS[n]);
+    $$(".lecture-taille").forEach(g => {
+      $("[data-taille='-1']", g).disabled = n === 0;
+      $("[data-taille='1']", g).disabled = n === LECTURE_PAS.length - 1;
+      $("[data-taille='0']", g).setAttribute("aria-pressed", n === 1);
+    });
+  }
+  function lectureBoutons(zone) {
+    if (zone.dataset.lecture) return;
+    zone.dataset.lecture = "1";
+    // Page Méthodes : une seule rangée de boutons, avant la première fiche
+    const prec = zone.previousElementSibling;
+    if (prec && prec.matches("article.fiche")) return;
+    const g = document.createElement("div");
+    g.className = "lecture-taille";
+    g.setAttribute("role", "group");
+    g.setAttribute("aria-label", "Taille du texte");
+    g.innerHTML = `<span aria-hidden="true">Taille du texte</span><button type="button" data-taille="-1" aria-label="Réduire le texte">A<small>−</small></button><button type="button" data-taille="0" aria-label="Taille normale du texte">A</button><button type="button" data-taille="1" aria-label="Agrandir le texte">A<small>+</small></button>`;
+    zone.prepend(g);
+    lectureAppliquer(lectureNiveau());
+  }
+  function initLecture() {
+    lectureAppliquer(lectureNiveau());
+    $$(LECTURE_ZONES).forEach(lectureBoutons);
+    document.addEventListener("click", e => {
+      const b = e.target.closest(".lecture-taille button");
+      if (!b) return;
+      const d = +b.dataset.taille;
+      const n = d === 0 ? 1 : Math.min(LECTURE_PAS.length - 1, Math.max(0, lectureNiveau() + d));
+      try { localStorage.setItem(LECTURE_CLE, n); } catch (err) { /* stockage indisponible */ }
+      lectureAppliquer(n);
+    });
+    // Espace abonnés : les fiches s'affichent après le chargement de la page
+    if ("MutationObserver" in window && location.pathname.includes("espace-abonnes") && $("main")) {
+      new MutationObserver(() => $$(".ea-fiche").forEach(lectureBoutons)).observe($("main"), { childList: true, subtree: true });
+    }
+  }
+
+  /* ---------- Page Ouvrages : recherche et filtre par concours ---------- */
+  // Tant qu'une recherche ou un concours est choisi, toutes les rubriques s'ouvrent et seules les cartes
+  // correspondantes restent visibles. Sans filtre, la page retrouve ses onglets et ses listes repliées.
+  function initOuvragesFiltre() {
+    const champ = $("#ouvQ"), box = $("#ouvFiltre"), liste = $("#liste");
+    if (!champ || !box || !liste) return;
+    const norm = t => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+    const cartes = $$(".book[data-texte]", liste);
+    const groupes = $$("[data-rubrique]", liste);
+    const nav = $("[data-rubriques]", liste), compte = $("#ouvCompte"), vide = $("#ouvVide");
+    let filtre = "tous", avant = null;
+    const appliquer = () => {
+      const mots = norm(champ.value).split(/\s+/).filter(Boolean);
+      const actif = mots.length > 0 || filtre !== "tous";
+      liste.classList.toggle("filtrage", actif);
+      $$(".chip", box).forEach(b => b.setAttribute("aria-pressed", b.dataset.f === filtre));
+      if (actif && !avant) {
+        // État de départ (onglet ouvert, cartes repliées), rétabli quand le filtre est retiré
+        avant = [...cartes, ...groupes, ...$$(".repli-suite", liste)].map(el => [el, el.hidden]);
+      }
+      if (!actif) {
+        if (avant) avant.forEach(([el, h]) => { el.hidden = h; });
+        avant = null;
+        nav.hidden = false; compte.hidden = true; vide.hidden = true;
+        return;
+      }
+      nav.hidden = true;
+      $$(".repli-suite", liste).forEach(el => { el.hidden = true; });
+      const vus = new Set();
+      let n = 0;
+      cartes.forEach(c => {
+        // Un même ouvrage peut figurer dans deux rubriques : on ne l'affiche qu'une fois
+        const cle = c.dataset.texte;
+        const bon = (filtre === "tous" || c.dataset.concours.split(" ").includes(filtre)) && mots.every(m => cle.includes(m)) && !vus.has(cle);
+        if (bon) { vus.add(cle); n++; }
+        c.hidden = !bon;
+      });
+      groupes.forEach(g => { g.hidden = !$$(".book[data-texte]", g).some(c => !c.hidden); });
+      compte.hidden = n === 0;
+      compte.textContent = n > 1 ? `${n} ouvrages trouvés` : n ? "1 ouvrage trouvé" : "";
+      vide.hidden = n > 0;
+    };
+    let minuterie;
+    champ.addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(appliquer, 120); });
+    $("#ouvRecherche").addEventListener("submit", e => { e.preventDefault(); appliquer(); champ.blur(); liste.scrollIntoView({ behavior: "smooth" }); });
+    $$(".chip", box).forEach(b => b.addEventListener("click", () => { filtre = b.dataset.f; appliquer(); }));
+  }
+
   /* ---------- Listes longues : affichage par tranches et par rubrique ---------- */
   // [data-repli="N"] : seuls les N premiers éléments s'affichent, un bouton découvre les autres.
   // Sans JavaScript, toute la liste reste visible.
@@ -780,6 +874,30 @@
     });
   }
 
+  /* ---------- Accueil : compte à rebours jusqu'à la prochaine étape officielle d'un concours ---------- */
+  // Les dates viennent du calendrier publié par l'administrateur (fonction calendrier_publie), chacune avec sa source.
+  // Sans date à venir, le bandeau reste caché.
+  function initRebours() {
+    const zone = $("#rebours");
+    if (!zone || typeof ESPACE_CONFIG === "undefined" || !window.fetch) return;
+    const NOMS = { infj: "Magistrature", greffe: "Greffe", penitentiaire: "Administration pénitentiaire", eppjej: "EPPJEJ", ena: "ENA" };
+    const esc = t => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const jour = d => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+    const maintenant = new Date();
+    const auj = Date.UTC(maintenant.getFullYear(), maintenant.getMonth(), maintenant.getDate());
+    fetch(ESPACE_CONFIG.url + "/rest/v1/rpc/calendrier_publie", {
+      method: "POST", headers: { apikey: ESPACE_CONFIG.cle, "Content-Type": "application/json" }, body: "{}"
+    }).then(r => r.ok ? r.json() : []).then(lignes => {
+      if (!Array.isArray(lignes)) return;
+      const prochaine = lignes.filter(l => l.debut && jour(l.debut) > auj).sort((a, b) => jour(a.debut) - jour(b.debut))[0];
+      if (!prochaine) return;
+      const n = Math.round((jour(prochaine.debut) - auj) / 864e5);
+      const date = new Date(jour(prochaine.debut)).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      $("#reboursTexte").innerHTML = `<b>${esc(NOMS[prochaine.concours] || prochaine.intitule)}</b>, ${esc(prochaine.etape.charAt(0).toLowerCase() + prochaine.etape.slice(1))} <span class="rebours-n">${n > 1 ? `dans ${n} jours` : "demain"}</span>, le ${date}.`;
+      zone.hidden = false;
+    }).catch(() => { /* hors ligne : le bandeau reste caché */ });
+  }
+
   /* ---------- Accueil : témoignages d'admis publiés (table temoignages_admis, validés par l'administrateur) ---------- */
   function initReussites() {
     const zone = $("#reussite");
@@ -845,13 +963,15 @@
   renderMethodo();
   renderSujets();
   $$(".paper-static").forEach(wireCorrige);
-  renderReviews();
   wireFAQ();
   initConseiller();
   initQCM();
   initEssai();
   initReussites();
+  initRebours();
   initSujetsFiltre();
+  initOuvragesFiltre();
+  initLecture();
   initRubriques();
   initReplis();
   initVideos();

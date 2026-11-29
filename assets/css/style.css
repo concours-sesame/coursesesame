@@ -3,7 +3,7 @@
    les pages de lecture sur papier clair ; l'or est le seul signal. Titres, lecture longue et nom de la marque en
    Source Serif 4, texte courant et boutons en Mona Sans (direction « Édition », en fin de fichier). Polices hébergées sur le site (licence SIL OFL : assets/fonts/). */
 
-@font-face{font-family:"Mona Sans";font-style:normal;font-weight:200 900;font-stretch:75% 125%;font-display:swap;src:url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2-variations"),url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2")}
+@font-face{font-family:"Mona Sans";font-style:normal;font-weight:400 800;font-stretch:100%;font-display:swap;src:url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2-variations"),url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2")}
 
 @font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/source-serif-4-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/source-serif-4-latin-600-normal.woff2) format("woff2")}
@@ -2327,3 +2327,87 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
   .ea-biblio-tete .chips{flex-wrap:wrap;overflow:visible}
   .ea-outils{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 }
+
+/* Page Ouvrages : recherche et filtre par concours, dans l'en-tête de page sur la nuit marine */
+.ouv-recherche{max-width:560px}
+.ouv-recherche input{width:100%;height:50px;padding:0 1rem 0 2.8rem;border:1.5px solid var(--nuit-filet-2);border-radius:var(--r-sm);background:var(--nuit-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23c9d2e3' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat .9rem 50%;color:var(--clair);font:inherit;font-size:1rem}
+.ouv-recherche input::placeholder{color:var(--brume);opacity:1}
+.ouv-recherche input:focus{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+.hero-sub .ouv-chips{margin-top:12px;flex-wrap:wrap}
+.hero-sub .ouv-chips .chip{background:transparent;border-color:var(--nuit-filet-2);color:var(--clair)}
+.hero-sub .ouv-chips .chip:hover{border-color:var(--clair-2)}
+.hero-sub .ouv-chips .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--nuit)}
+.hero-sub:has(.ouv-recherche) .hero-ctas{display:block}
+.ouv-compte{margin:0 0 1rem;font-weight:600;color:var(--navy)}
+.ouv-vide{margin:0 0 1rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:var(--r);background:var(--cream)}
+.ouv-vide a{font-weight:600;text-decoration:underline}
+@media (max-width:640px){
+  .hero-sub:has(.ouv-recherche){padding:18px 0 20px}
+  .hero-sub:has(.ouv-recherche) .sub-h1{margin-bottom:.5rem}
+  .hero-sub:has(.ouv-recherche) .lead{font-size:1rem;margin-bottom:.9rem}
+  .hero-sub .ouv-chips{flex-wrap:nowrap}
+  #liste:has(.ouv-compte){padding-top:20px}
+}
+.filtrage .group-title small{display:none}
+
+/* Page Concours : cartes dans l'en-tête, puis une présentation par concours */
+.hero-sub .concours-grid{margin-top:.4rem;width:100%}
+.hero-sub:has(.concours-grid) .hero-ctas{display:block}
+.hero-sub .concours-card{min-height:0}
+.cc-details{display:grid;gap:clamp(20px,3vw,32px);max-width:860px}
+.cc-detail{padding-bottom:clamp(20px,3vw,32px);border-bottom:1px solid var(--line)}
+.cc-detail .h-sub{margin:0 0 .6rem}
+.cc-detail .h-sub a{color:inherit;text-decoration:none}
+.cc-detail .h-sub a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.cc-epreuves{color:var(--ink)}
+.cc-liens{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:0}
+.cc-liens .cal-lien{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
+.cc-outils{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cc-outils a{display:flex;flex-direction:column;gap:.25rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--cream);text-decoration:none;color:var(--ink)}
+.cc-outils a:hover{border-color:var(--navy)}
+.cc-outils b{color:var(--navy)}
+.cc-outils span{font-size:.95rem;color:var(--muted)}
+
+/* Téléphone : accès à l'espace abonnés visible dans l'en-tête, liste des vidéos du jour raccourcie */
+@media (max-width:480px){
+  .header-actions .icon-espace{display:inline-flex}
+  .header-actions{gap:0}
+}
+@media (max-width:389px){.header-actions .icon-espace{display:none}}
+@media (max-width:640px){.vj-liste li:nth-child(n+4){display:none}}
+
+/* Accueil : bandeau du compte à rebours, sous l'en-tête de la page */
+.rebours{background:var(--gold);color:var(--nuit)}
+.rebours-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1.2rem;padding-block:.8rem}
+.rebours p{margin:0;font-size:1rem}
+.rebours-n{font-weight:700;white-space:nowrap}
+.rebours a{color:var(--nuit);font-weight:700;text-decoration:underline}
+.rebours a:focus-visible{outline-color:var(--nuit)}
+.rebours p,.accueil main .rebours p,.rebours p b{color:var(--nuit)}
+.menu-espace{display:flex;align-items:center;gap:.6rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid rgba(255,255,255,.25);border-radius:var(--r-sm);color:#fff;font-weight:600;text-decoration:none}
+.menu-espace svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+
+/* Pages de lecture : taille du texte réglable (app.js, initLecture). zoom agrandit le texte et ses marges ensemble. */
+:is(.fiche-libre,.sujet-main,article.fiche,.ea-fiche){zoom:var(--lecture,1)}
+.lecture-taille{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.lecture-taille span{margin-right:.4rem}
+.lecture-taille button{min-width:44px;height:40px;padding:0 .5rem;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);color:var(--navy);font:inherit;font-weight:700;font-size:1rem;cursor:pointer}
+.lecture-taille button small{font-size:.85em;margin-left:1px}
+.lecture-taille button[aria-pressed="true"]{border-color:var(--navy)}
+.lecture-taille button:hover:not(:disabled){border-color:var(--navy)}
+.lecture-taille button:disabled{opacity:.4;cursor:default}
+.lecture-taille{zoom:calc(1 / var(--lecture,1))}
+
+/* Recherche du site : icône de l'en-tête (cachée sur téléphone, où le menu porte le lien) et page de résultats */
+@media (max-width:640px){.header-actions .icon-recherche{display:none}}
+.menu-espace + .menu-espace{margin-top:-.4rem}
+.recherche-zone{max-width:860px}
+.recherche-res{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.recherche-res a{display:block;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);text-decoration:none;color:var(--ink)}
+.recherche-res a:hover,.recherche-res a:focus-visible{border-color:var(--navy)}
+.recherche-res small{display:block;font-size:.85rem;font-weight:600;color:var(--gold-ink);text-transform:none}
+.recherche-res b{display:block;margin:.15rem 0 .25rem;font-family:var(--display);font-size:1.15rem;line-height:1.25;color:var(--navy)}
+.recherche-res span{display:block;font-size:.95rem;color:var(--muted)}
+.recherche-res mark{background:rgba(232,166,43,.28);color:inherit;padding:0 1px;border-radius:2px}
+.recherche-aide a{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
+.hero-sub .ouv-chips .chip[aria-pressed="true"] .n{opacity:1}
