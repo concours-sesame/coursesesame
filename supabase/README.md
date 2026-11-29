@@ -207,3 +207,10 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 - L'e-mail des nouveautés part le jeudi à partir de 9 h et regroupe les mises en ligne depuis la dernière annonce ; le récapitulatif part le lundi.
 - La relance d'inactivité garde sa règle : elle ne part que les jours sans aucune nouveauté depuis la dernière annonce.
 - E-mail « Un accès offert dans votre espace abonnés » (type `acces_offert`, fonction `emails_file_offert`, migration `20261117160000_email_acces_offert.sql`) : il part dans les 15 minutes qui suivent l'ouverture d'un accès offert, avec la liste des ouvrages ouverts.
+
+## Audit de sécurité du 29 novembre 2026 (migration `20261129120000_audit_securite.sql`)
+
+- Quinze scénarios d'attaque testés avec l'identité d'un abonné ordinaire : aucune lecture des données d'un autre compte, aucune écriture hors de ses propres réglages, aucune fonction d'administration ouverte, aucun fichier réservé lisible sans droit.
+- Dépôt des copies VIP limité aux fichiers `.pdf`, `.jpg`, `.jpeg` et `.png`.
+- Droits d'écriture retirés aux rôles publics sur `acces_particuliers`, et `TRUNCATE` retiré sur toutes les tables du schéma public.
+- Le montant d'une demande d'activation est déclaré par l'abonné : l'administration affiche désormais le prix de la formule quand il diffère.

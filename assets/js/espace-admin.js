@@ -101,7 +101,11 @@
   const nomFormule = k => { const b = String(k || "").replace(/^vip-/, ""); return NOM_FORMULE[b] ? (b !== k ? "VIP, " : "") + NOM_FORMULE[b] : k; };
   const demandeDe = uid => demandes.find(d => d.user_id === uid && d.statut === "en_attente") || null;
   const demandesEnAttente = () => demandes.filter(d => d.statut === "en_attente");
-  const detailDemande = d => `${esc(nomFormule((d.vip ? "vip-" : "") + d.formule))}${d.montant != null ? `, ${fcfa(d.montant)}` : ""}, ${esc(d.moyen)}, référence <b>${esc(d.reference)}</b>`;
+  // Le montant d'une demande est déclaré par l'abonné : il est comparé au prix de la formule (tarifs de data.js),
+  // et un écart s'affiche en alerte pour être vérifié dans l'application Mobile Money avant de valider
+  const prixAttendu = d => { const p = Number(PRIX[(d.vip ? "vip-" : "") + d.formule]); return p > 0 ? p : null; };
+  const ecartMontant = d => { const p = prixAttendu(d); return p != null && d.montant != null && Number(d.montant) !== p ? p : null; };
+  const detailDemande = d => `${esc(nomFormule((d.vip ? "vip-" : "") + d.formule))}${d.montant != null ? `, ${fcfa(d.montant)}` : ""}${ecartMontant(d) != null ? ` <span class="ad-badge ad-ecart" title="Montant déclaré par l'abonné, différent du prix de la formule">Prix de la formule : ${fcfa(ecartMontant(d))}</span>` : ""}, ${esc(d.moyen)}, référence <b>${esc(d.reference)}</b>`;
   // Compte inscrit depuis plus de 30 jours sans aucun paiement : faux compte ou inscription abandonnée
   const jamaisActive = a => !Number(a.nb_paiements) && !a.fin && joursJusqua(String(a.inscrit_le).slice(0, 10)) < -30;
   // Période en cours (ou, à défaut, prochaine période) d'un compte, d'après l'historique des paiements
