@@ -352,7 +352,7 @@ function page({ prefix, title, description, url, body, ld, bodyAttrs = "", image
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${attr(description)}">
-<meta name="theme-color" content="#0f2a5c">${url ? `\n<link rel="canonical" href="${url}">` : ""}${robots ? `\n<meta name="robots" content="${robots}">` : ""}
+<meta name="theme-color" content="#002c5f">${url ? `\n<link rel="canonical" href="${url}">` : ""}${robots ? `\n<meta name="robots" content="${robots}">` : ""}
 <link rel="icon" href="${prefix}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${prefix}assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${prefix}assets/img/apple-touch-icon.png">
@@ -367,7 +367,7 @@ ${headApp(prefix)}
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="${prefix}assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${prefix}assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${prefix}assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? "\n" + STATS + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
 ${ld.map(jsonld).join("\n")}
 </head>
@@ -1954,7 +1954,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Pour TikTok, la connexion est faite une seule fois par l'éditeur, avec son propre compte. Nous ne recevons de TikTok que ce qui sert à publier sur ce compte : son identifiant, son nom affiché et les jetons d'accès qui autorisent la publication. Ils sont conservés chez Supabase en Europe, ne sont jamais affichés sur le site et sont effacés si la connexion est retirée, ce que l'éditeur peut faire à tout moment depuis les réglages de TikTok. Aucune donnée des visiteurs du site ni des autres utilisateurs de TikTok n'est collectée par ce moyen, et rien n'est vendu ni transmis à des tiers.</p>
 
     <h2 id="credits">Crédits</h2>
-    <p>Les polices Source Serif 4 et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
+    <p>Les polices Lora et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
 
     <p class="legal-date">Mise à jour en novembre 2026.</p>
   </div>
