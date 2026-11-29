@@ -2306,3 +2306,6 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
   .header-actions .btn-navy{font-size:0;gap:0;width:44px;min-height:44px;padding:0}
   .header-actions .btn-navy svg{width:20px;height:20px}
 }
+
+/* Administration : montant déclaré par l'abonné différent du prix de la formule (detailDemande de espace-admin.js) */
+.ad-badge.ad-ecart{background:#fdeeee;color:#7a1c1c;border:1px solid #e0a0a0}
