@@ -22,6 +22,7 @@ const vm = require("vm");
 
 const DIR = path.resolve(__dirname, "..");
 const SITE = "https://coursesesame.com/";
+const TIKTOK_URL = "https://www.tiktok.com/@sesamesaj";
 const OG_IMAGE = SITE + "assets/img/og-image.png";
 // Mesure d'audience GoatCounter (sans cookies) : tableau de bord sur https://<code>.goatcounter.com
 const GOATCOUNTER = "coursesesame";
@@ -352,7 +353,7 @@ function page({ prefix, title, description, url, body, ld, bodyAttrs = "", image
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${attr(description)}">
-<meta name="theme-color" content="#0f2a5c">${url ? `\n<link rel="canonical" href="${url}">` : ""}${robots ? `\n<meta name="robots" content="${robots}">` : ""}
+<meta name="theme-color" content="#002c5f">${url ? `\n<link rel="canonical" href="${url}">` : ""}${robots ? `\n<meta name="robots" content="${robots}">` : ""}
 <link rel="icon" href="${prefix}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${prefix}assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${prefix}assets/img/apple-touch-icon.png">
@@ -367,7 +368,7 @@ ${headApp(prefix)}
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="${prefix}assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${prefix}assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${prefix}assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? "\n" + STATS + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
 ${ld.map(jsonld).join("\n")}
 </head>
@@ -1052,7 +1053,9 @@ ${lettreHTML(prefix, { titre: "Recevez les prochains sujets corrigés", lead: "C
 
 ${contactCTA(prefix)}`;
 
-  const description = `${corrigeLabel(x.epreuve)[0].toUpperCase() + corrigeLabel(x.epreuve).slice(1)} en ${x.matiere.toLowerCase().replace("ohada", "OHADA").replace("opeaj", "OPEAJ").replace("pecos", "PECOS")}, concours ${courts(x.concours).replace(/ · /g, ", ")}${x.reserve ? " (corrigé intégral réservé aux abonnés)" : ""}. ${x.resume}`;
+  // Le résumé propre au sujet vient en tête : si la description doit être coupée, il reste (descriptions toutes différentes)
+  const etiquette = `${corrigeLabel(x.epreuve)[0].toUpperCase() + corrigeLabel(x.epreuve).slice(1)} en ${x.matiere.toLowerCase().replace("ohada", "OHADA").replace("opeaj", "OPEAJ").replace("pecos", "PECOS")}, concours ${courts(x.concours).replace(/ · /g, ", ")}${x.reserve ? " (corrigé intégral réservé aux abonnés)" : ""}.`;
+  const description = (x.resume + " " + etiquette).length <= DESC_MAX ? `${etiquette} ${x.resume}` : `${x.resume} ${etiquette}`;
   write(`sujets/${x.adresse}/index.html`, page({
     prefix, url, body, description, ogType: "article", image: o ? imageOuvrage(o) : OG_IMAGE,
     title: [/^(Commentaire|Trois cas)|questions/i.test(x.titre) ? `${x.titre} (corrigé)` : `${x.titre} : ${corrigeLabel(x.epreuve)}`, `${x.titre} (corrigé)`, x.titre, TITRES_SUJETS[x.adresse] || x.titre],
@@ -1954,7 +1957,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Pour TikTok, la connexion est faite une seule fois par l'éditeur, avec son propre compte. Nous ne recevons de TikTok que ce qui sert à publier sur ce compte : son identifiant, son nom affiché et les jetons d'accès qui autorisent la publication. Ils sont conservés chez Supabase en Europe, ne sont jamais affichés sur le site et sont effacés si la connexion est retirée, ce que l'éditeur peut faire à tout moment depuis les réglages de TikTok. Aucune donnée des visiteurs du site ni des autres utilisateurs de TikTok n'est collectée par ce moyen, et rien n'est vendu ni transmis à des tiers.</p>
 
     <h2 id="credits">Crédits</h2>
-    <p>Les polices Source Serif 4 et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
+    <p>Les polices Lora et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
 
     <p class="legal-date">Mise à jour en novembre 2026.</p>
   </div>
@@ -2114,6 +2117,17 @@ index = index.replace(/(data-count-from="ouvrages">)[^<]*(<)/g, `$1${LIVRES.leng
 index = inject(index, "stats", (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS + '<script defer src="assets/js/visite.js"></script>');
 index = inject(index, "jsonld", "\n" + [
   { "@context": "https://schema.org", "@type": "WebSite", name: "Les Cours Sésame et SAJ", url: SITE, inLanguage: "fr" },
+  // Identité de la maison pour les moteurs de recherche : seules des informations déjà publiques sur le site
+  {
+    "@context": "https://schema.org", "@type": "EducationalOrganization", name: "Les Cours Sésame et SAJ", url: SITE,
+    logo: SITE + "assets/img/icone-512.png", image: OG_IMAGE, slogan: "Votre réussite est notre mission",
+    description: "Ouvrages, sujets corrigés et préparation en ligne aux concours de l'INFJ (magistrature, greffe, administration pénitentiaire, EPPJEJ) et de l'ENA en Côte d'Ivoire.",
+    email: "infos@coursesesame.com", telephone: "+" + WA,
+    address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" },
+    areaServed: { "@type": "Country", name: "Côte d'Ivoire" },
+    contactPoint: [WA, ctx.D.WA2].map(n => ({ "@type": "ContactPoint", telephone: "+" + n, contactType: "customer service", availableLanguage: "fr" })),
+    sameAs: [TIKTOK_URL]
+  },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ...VIDS.map(videoLD)
 ].map(jsonld).join("\n") + "\n");

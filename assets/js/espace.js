@@ -114,7 +114,7 @@
   function poserFiligrane(zone, marque) {
     const t = texteFiligrane(marque).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));
     // Une signature entière par motif (760 x 360), pour qu'elle ne soit jamais coupée par le bord du motif
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360"><text x="380" y="180" text-anchor="middle" transform="rotate(-24 380 180)" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="rgba(15,42,92,0.10)">${t}</text></svg>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360"><text x="380" y="180" text-anchor="middle" transform="rotate(-24 380 180)" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="rgba(0,44,95,0.10)">${t}</text></svg>`;
     zone.classList.add("ea-filigrane");
     zone.style.backgroundImage = `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
   }
@@ -1878,11 +1878,11 @@
     if (!w) { toast("Autorisez les fenêtres de ce site pour ouvrir l'attestation."); return; }
     w.document.write(`<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>Attestation de préparation, ${esc(nom)}</title>
 <style>@page{size:A4;margin:0}body{margin:0;font-family:Georgia,serif;color:#141c2e;background:#fff}
-.page{box-sizing:border-box;width:210mm;min-height:297mm;padding:22mm 20mm;border:10px solid #0f2a5c;outline:2px solid #c9962b;outline-offset:-18px;display:flex;flex-direction:column}
-.tete{text-align:center}.tete img{width:72px;height:72px}.tete h1{margin:8px 0 2px;font-size:26px;color:#0f2a5c}
+.page{box-sizing:border-box;width:210mm;min-height:297mm;padding:22mm 20mm;border:10px solid #002c5f;outline:2px solid #c9962b;outline-offset:-18px;display:flex;flex-direction:column}
+.tete{text-align:center}.tete img{width:72px;height:72px}.tete h1{margin:8px 0 2px;font-size:26px;color:#002c5f}
 .base{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.16em;color:#c9962b}
-h2{margin:36px 0 6px;text-align:center;font-size:30px;color:#0f2a5c;letter-spacing:.04em}.filet{width:120px;height:3px;background:#c9962b;margin:0 auto 30px}
-p{font-size:16px;line-height:1.7;text-align:justify}.nom{font-size:24px;font-weight:700;color:#0f2a5c;text-align:center;margin:18px 0}
+h2{margin:36px 0 6px;text-align:center;font-size:30px;color:#002c5f;letter-spacing:.04em}.filet{width:120px;height:3px;background:#c9962b;margin:0 auto 30px}
+p{font-size:16px;line-height:1.7;text-align:justify}.nom{font-size:24px;font-weight:700;color:#002c5f;text-align:center;margin:18px 0}
 ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:13px}
 .mention{font:12px/1.5 Arial,sans-serif;color:#566074;margin-top:28px}</style></head><body><div class="page">
 <div class="tete"><img src="${racineSite}assets/img/icone-192.png" alt=""><h1>Les Cours Sésame et SAJ</h1><div class="base">FORMATION JURIDIQUE · CONCOURS &amp; EXCELLENCE</div></div>
