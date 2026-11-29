@@ -606,7 +606,7 @@ for (const c of CONCOURS) {
   const description = `${plural(items.length, "ouvrage")} pour le ${c.nom} : résumés, annales corrigées et méthode. Fiches méthode, sujets corrigés, commande sur WhatsApp.`;
 
   const body = `${subHero({
-    crumbs: [["Accueil", prefix], ["Concours", prefix + "#concours"], [c.court, ""]],
+    crumbs: [["Accueil", prefix], ["Concours", prefix + "concours/"], [c.court, ""]],
     h1: `Concours ${nomCourt}&nbsp;: ouvrages et méthode`,
     lead: m ? m.conseil : "",
     ctas: `<a href="#ouvrages" class="btn btn-gold">Voir les ${items.length} ouvrages${arrow}</a><a href="${WA_URL}" target="_blank" rel="noopener" class="btn btn-ghost">${waIcon}Conseil personnalisé</a>`,
@@ -674,7 +674,7 @@ ${contactCTA(prefix)}`;
 
   write(`concours/${c.slug}/index.html`, page({
     prefix, title, description, url, body, bodyAttrs: ` data-cat="${c.id}"`,
-    ld: [breadcrumb([["Accueil", SITE], ["Concours " + c.court, url]]), productList(items), ...vids.map(videoLD)]
+    ld: [breadcrumb([["Accueil", SITE], ["Concours", SITE + "concours/"], [c.court, url]]), productList(items), ...vids.map(videoLD)]
   }));
   urls.push(url);
 }
@@ -869,6 +869,49 @@ ${contactCTA(prefix)}`;
     prefix, url, body, description, ogType: "product", image: imageOuvrage(o),
     title: [o.titre, titreCourt, titreCourt.replace(/^(Les?|La) |^L'/, ""), TITRES_COURTS[o.titre] || titreCourt],
     ld: [breadcrumb([["Accueil", SITE], ["Ouvrages", SITE + "ouvrages/"], [titreCourt, url]]), Object.assign({ "@context": "https://schema.org" }, productLD(o, url)), ...vids.map(videoLD)]
+  }));
+  urls.push(url);
+}
+
+// Page d'ensemble des concours préparés (concours/), qui mène aux pages de chaque concours
+{
+  const prefix = "../";
+  R.setRoot(prefix);
+  const url = SITE + "concours/";
+  const ligne = c => {
+    const m = METHODO.find(x => x.concours === c.long) || METHODO.find(x => x.concours.includes(c.court));
+    const epreuves = m ? m.epreuves.split(",").map(e => e.trim()).filter(Boolean) : [];
+    return `<article class="cc-detail" id="${c.slug}">
+        <h2 class="h-sub"><a href="${prefix}concours/${c.slug}/">${c.id === "ena" ? c.long : "Concours " + c.court + " de l'INFJ"}</a></h2>
+        ${epreuves.length ? `<p class="cc-epreuves"><b>Épreuves principales.</b> ${epreuves.join(", ")}.</p>` : ""}
+        ${m && m.conseil ? `<p>${m.conseil}</p>` : ""}
+        <p class="cc-liens"><a class="btn btn-navy btn-sm" href="${prefix}concours/${c.slug}/">Ouvrages et méthode${arrow}</a><a class="cal-lien" href="${prefix}concours-blancs/">Concours blancs</a></p>
+      </article>`;
+  };
+  const body = `${subHero({
+    crumbs: [["Accueil", prefix], ["Concours", ""]],
+    h1: `Les concours que nous préparons`,
+    lead: `Les quatre concours de l'INFJ et celui de l'ENA. Choisissez le vôtre pour voir ses épreuves, la méthode attendue et les ouvrages conseillés.`,
+    ctas: `<div class="concours-grid">${CONCOURS.map((c, i) => concoursCard(c, i, prefix)).join("")}</div>`
+  })}
+
+<section class="section">
+  <div class="wrap cc-details">
+      ${CONCOURS.map(ligne).join("\n      ")}
+    <div class="cc-outils">
+      <a href="${prefix}calendrier-des-concours/"><b>Calendrier des concours</b><span>Les dates officielles, dès leur publication.</span></a>
+      <a href="${prefix}test-de-niveau/"><b>Test de niveau</b><span>Une note sur 20 pour savoir où vous en êtes.</span></a>
+      <a href="${prefix}sujets/"><b>Sujets corrigés</b><span>Des sujets de chaque concours, corrigés en entier.</span></a>
+    </div>
+  </div>
+</section>
+
+${contactCTA(prefix)}`;
+  write("concours/index.html", page({
+    prefix, url, body,
+    title: "Concours de l'INFJ et de l'ENA en Côte d'Ivoire : épreuves et préparation",
+    description: "Magistrature, Greffe, Administration pénitentiaire, EPPJEJ et ENA : les épreuves de chaque concours, la méthode attendue et les ouvrages pour s'y préparer.",
+    ld: [breadcrumb([["Accueil", SITE], ["Concours", url]])]
   }));
   urls.push(url);
 }

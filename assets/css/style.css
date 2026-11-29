@@ -2349,3 +2349,40 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
   #liste:has(.ouv-compte){padding-top:20px}
 }
 .filtrage .group-title small{display:none}
+
+/* Page Concours : cartes dans l'en-tête, puis une présentation par concours */
+.hero-sub .concours-grid{margin-top:.4rem;width:100%}
+.hero-sub:has(.concours-grid) .hero-ctas{display:block}
+.hero-sub .concours-card{min-height:0}
+.cc-details{display:grid;gap:clamp(20px,3vw,32px);max-width:860px}
+.cc-detail{padding-bottom:clamp(20px,3vw,32px);border-bottom:1px solid var(--line)}
+.cc-detail .h-sub{margin:0 0 .6rem}
+.cc-detail .h-sub a{color:inherit;text-decoration:none}
+.cc-detail .h-sub a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.cc-epreuves{color:var(--ink)}
+.cc-liens{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:0}
+.cc-liens .cal-lien{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
+.cc-outils{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cc-outils a{display:flex;flex-direction:column;gap:.25rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--cream);text-decoration:none;color:var(--ink)}
+.cc-outils a:hover{border-color:var(--navy)}
+.cc-outils b{color:var(--navy)}
+.cc-outils span{font-size:.95rem;color:var(--muted)}
+
+/* Téléphone : accès à l'espace abonnés visible dans l'en-tête, liste des vidéos du jour raccourcie */
+@media (max-width:480px){
+  .header-actions .icon-espace{display:inline-flex}
+  .header-actions{gap:0}
+}
+@media (max-width:389px){.header-actions .icon-espace{display:none}}
+@media (max-width:640px){.vj-liste li:nth-child(n+4){display:none}}
+
+/* Accueil : bandeau du compte à rebours, sous l'en-tête de la page */
+.rebours{background:var(--gold);color:var(--nuit)}
+.rebours-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1.2rem;padding-block:.8rem}
+.rebours p{margin:0;font-size:1rem}
+.rebours-n{font-weight:700;white-space:nowrap}
+.rebours a{color:var(--nuit);font-weight:700;text-decoration:underline}
+.rebours a:focus-visible{outline-color:var(--nuit)}
+.rebours p,.accueil main .rebours p,.rebours p b{color:var(--nuit)}
+.menu-espace{display:flex;align-items:center;gap:.6rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid rgba(255,255,255,.25);border-radius:var(--r-sm);color:#fff;font-weight:600;text-decoration:none}
+.menu-espace svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}

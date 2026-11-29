@@ -824,6 +824,30 @@
     });
   }
 
+  /* ---------- Accueil : compte à rebours jusqu'à la prochaine étape officielle d'un concours ---------- */
+  // Les dates viennent du calendrier publié par l'administrateur (fonction calendrier_publie), chacune avec sa source.
+  // Sans date à venir, le bandeau reste caché.
+  function initRebours() {
+    const zone = $("#rebours");
+    if (!zone || typeof ESPACE_CONFIG === "undefined" || !window.fetch) return;
+    const NOMS = { infj: "Magistrature", greffe: "Greffe", penitentiaire: "Administration pénitentiaire", eppjej: "EPPJEJ", ena: "ENA" };
+    const esc = t => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const jour = d => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+    const maintenant = new Date();
+    const auj = Date.UTC(maintenant.getFullYear(), maintenant.getMonth(), maintenant.getDate());
+    fetch(ESPACE_CONFIG.url + "/rest/v1/rpc/calendrier_publie", {
+      method: "POST", headers: { apikey: ESPACE_CONFIG.cle, "Content-Type": "application/json" }, body: "{}"
+    }).then(r => r.ok ? r.json() : []).then(lignes => {
+      if (!Array.isArray(lignes)) return;
+      const prochaine = lignes.filter(l => l.debut && jour(l.debut) > auj).sort((a, b) => jour(a.debut) - jour(b.debut))[0];
+      if (!prochaine) return;
+      const n = Math.round((jour(prochaine.debut) - auj) / 864e5);
+      const date = new Date(jour(prochaine.debut)).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      $("#reboursTexte").innerHTML = `<b>${esc(NOMS[prochaine.concours] || prochaine.intitule)}</b>, ${esc(prochaine.etape.charAt(0).toLowerCase() + prochaine.etape.slice(1))} <span class="rebours-n">${n > 1 ? `dans ${n} jours` : "demain"}</span>, le ${date}.`;
+      zone.hidden = false;
+    }).catch(() => { /* hors ligne : le bandeau reste caché */ });
+  }
+
   /* ---------- Accueil : témoignages d'admis publiés (table temoignages_admis, validés par l'administrateur) ---------- */
   function initReussites() {
     const zone = $("#reussite");
@@ -894,6 +918,7 @@
   initQCM();
   initEssai();
   initReussites();
+  initRebours();
   initSujetsFiltre();
   initOuvragesFiltre();
   initRubriques();
