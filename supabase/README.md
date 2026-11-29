@@ -220,3 +220,4 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 - L'abonné demande la suppression dans « Mon compte » (`demander_suppression_compte`, table `demandes_suppression`) et peut l'annuler (`annuler_suppression_compte`).
 - L'administrateur la voit en tête de l'onglet Demandes et l'exécute (`admin_supprimer_compte_demande`) au plus tard 30 jours après, comme le promet la politique de confidentialité : les fichiers `copies/<abonné>/` sont effacés par l'interface de stockage, puis le compte et tout ce qui s'y rattache, par cascade.
 - Les paiements sont d'abord recopiés dans `paiements_archives`, sans nom, sans coordonnées et sans identifiant, pour la comptabilité.
+- Alerte e-mail à l'administrateur à chaque nouvelle demande de suppression (type `alerte_suppression`, migration `20261129140000_alerte_suppression.sql`, modèle `alerteSuppression` de la fonction `emails`, version 21).
