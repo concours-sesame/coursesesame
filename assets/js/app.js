@@ -388,11 +388,7 @@
     if (e.target.closest("[data-wa-order]")) openWhatsApp("Bonjour Les Cours Sésame & SAJ, je souhaite obtenir vos ouvrages complets. Merci !");
   });
 
-  /* ---------- Avis et FAQ ---------- */
-  function renderReviews() {
-    if (!$("#reviews")) return;
-    $("#reviews").innerHTML = TEMOIGNAGES.map(t => `<figure class="review"><blockquote>« ${t.text} »</blockquote><figcaption><cite>${t.author}</cite>, <small>${t.role.charAt(0).toLowerCase() + t.role.slice(1)}</small></figcaption></figure>`).join("");
-  }
+  /* ---------- FAQ ---------- */
   function wireFAQ() {
     const items = $$(".faq-item");
     items.forEach(d => d.addEventListener("toggle", () => { if (d.open) items.forEach(o => { if (o !== d) o.open = false; }); }));
@@ -845,7 +841,6 @@
   renderMethodo();
   renderSujets();
   $$(".paper-static").forEach(wireCorrige);
-  renderReviews();
   wireFAQ();
   initConseiller();
   initQCM();

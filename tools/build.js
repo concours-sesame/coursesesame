@@ -44,7 +44,7 @@ const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(DIR, f)), { recurs
 /* ---------- Données ---------- */
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(read("assets/js/data.js") + "\n;globalThis.D={WA,WA2,OUVRAGES,TEMOIGNAGES,FAQ,METHODO,EPREUVES,SUJETS,QCM,VIDEOS,VIDEOS_ABONNES,TARIFS_ABONNEMENT,TARIFS_VIP,ESSAI_GRATUIT:typeof ESSAI_GRATUIT!=='undefined'?ESSAI_GRATUIT:null};", ctx);
+vm.runInContext(read("assets/js/data.js") + "\n;globalThis.D={WA,WA2,OUVRAGES,FAQ,METHODO,EPREUVES,SUJETS,QCM,VIDEOS,VIDEOS_ABONNES,TARIFS_ABONNEMENT,TARIFS_VIP,ESSAI_GRATUIT:typeof ESSAI_GRATUIT!=='undefined'?ESSAI_GRATUIT:null};", ctx);
 vm.runInContext(read("assets/js/render.js"), ctx);
 const { WA, OUVRAGES, FAQ, METHODO, EPREUVES, SUJETS, VIDEOS, VIDEOS_ABONNES } = ctx.D;
 const R = ctx.SESAME;
