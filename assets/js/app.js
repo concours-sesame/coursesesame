@@ -620,6 +620,56 @@
     peindre();
   }
 
+  /* ---------- Taille du texte des pages de lecture ---------- */
+  // Fiches, sujets corrigés, méthodes et fiches de l'espace abonnés : trois boutons (réduire, normal, agrandir)
+  // placés en tête du texte. Le choix vaut pour tout le site et reste mémorisé dans le navigateur.
+  const LECTURE_CLE = "sesame-taille-texte";
+  const LECTURE_PAS = [0.9, 1, 1.15, 1.3];
+  const LECTURE_ZONES = ".fiche-libre, .sujet-main, article.fiche, .ea-fiche";
+  function lectureNiveau() {
+    let n = 1;
+    try { n = parseInt(localStorage.getItem(LECTURE_CLE), 10); } catch (e) { /* stockage indisponible */ }
+    return LECTURE_PAS[n] ? n : 1;
+  }
+  function lectureAppliquer(n) {
+    document.documentElement.style.setProperty("--lecture", LECTURE_PAS[n]);
+    $$(".lecture-taille").forEach(g => {
+      $("[data-taille='-1']", g).disabled = n === 0;
+      $("[data-taille='1']", g).disabled = n === LECTURE_PAS.length - 1;
+      $("[data-taille='0']", g).setAttribute("aria-pressed", n === 1);
+    });
+  }
+  function lectureBoutons(zone) {
+    if (zone.dataset.lecture) return;
+    zone.dataset.lecture = "1";
+    // Page Méthodes : une seule rangée de boutons, avant la première fiche
+    const prec = zone.previousElementSibling;
+    if (prec && prec.matches("article.fiche")) return;
+    const g = document.createElement("div");
+    g.className = "lecture-taille";
+    g.setAttribute("role", "group");
+    g.setAttribute("aria-label", "Taille du texte");
+    g.innerHTML = `<span aria-hidden="true">Taille du texte</span><button type="button" data-taille="-1" aria-label="Réduire le texte">A<small>−</small></button><button type="button" data-taille="0" aria-label="Taille normale du texte">A</button><button type="button" data-taille="1" aria-label="Agrandir le texte">A<small>+</small></button>`;
+    zone.prepend(g);
+    lectureAppliquer(lectureNiveau());
+  }
+  function initLecture() {
+    lectureAppliquer(lectureNiveau());
+    $$(LECTURE_ZONES).forEach(lectureBoutons);
+    document.addEventListener("click", e => {
+      const b = e.target.closest(".lecture-taille button");
+      if (!b) return;
+      const d = +b.dataset.taille;
+      const n = d === 0 ? 1 : Math.min(LECTURE_PAS.length - 1, Math.max(0, lectureNiveau() + d));
+      try { localStorage.setItem(LECTURE_CLE, n); } catch (err) { /* stockage indisponible */ }
+      lectureAppliquer(n);
+    });
+    // Espace abonnés : les fiches s'affichent après le chargement de la page
+    if ("MutationObserver" in window && location.pathname.includes("espace-abonnes") && $("main")) {
+      new MutationObserver(() => $$(".ea-fiche").forEach(lectureBoutons)).observe($("main"), { childList: true, subtree: true });
+    }
+  }
+
   /* ---------- Page Ouvrages : recherche et filtre par concours ---------- */
   // Tant qu'une recherche ou un concours est choisi, toutes les rubriques s'ouvrent et seules les cartes
   // correspondantes restent visibles. Sans filtre, la page retrouve ses onglets et ses listes repliées.
@@ -921,6 +971,7 @@
   initRebours();
   initSujetsFiltre();
   initOuvragesFiltre();
+  initLecture();
   initRubriques();
   initReplis();
   initVideos();

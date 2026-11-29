@@ -3,7 +3,7 @@
    les pages de lecture sur papier clair ; l'or est le seul signal. Titres, lecture longue et nom de la marque en
    Source Serif 4, texte courant et boutons en Mona Sans (direction « Édition », en fin de fichier). Polices hébergées sur le site (licence SIL OFL : assets/fonts/). */
 
-@font-face{font-family:"Mona Sans";font-style:normal;font-weight:200 900;font-stretch:75% 125%;font-display:swap;src:url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2-variations"),url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2")}
+@font-face{font-family:"Mona Sans";font-style:normal;font-weight:400 800;font-stretch:100%;font-display:swap;src:url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2-variations"),url(../fonts/mona-sans-latin-wdth-normal.woff2) format("woff2")}
 
 @font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/source-serif-4-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/source-serif-4-latin-600-normal.woff2) format("woff2")}
@@ -2386,3 +2386,14 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .rebours p,.accueil main .rebours p,.rebours p b{color:var(--nuit)}
 .menu-espace{display:flex;align-items:center;gap:.6rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid rgba(255,255,255,.25);border-radius:var(--r-sm);color:#fff;font-weight:600;text-decoration:none}
 .menu-espace svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+
+/* Pages de lecture : taille du texte réglable (app.js, initLecture). zoom agrandit le texte et ses marges ensemble. */
+:is(.fiche-libre,.sujet-main,article.fiche,.ea-fiche){zoom:var(--lecture,1)}
+.lecture-taille{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.lecture-taille span{margin-right:.4rem}
+.lecture-taille button{min-width:44px;height:40px;padding:0 .5rem;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);color:var(--navy);font:inherit;font-weight:700;font-size:1rem;cursor:pointer}
+.lecture-taille button small{font-size:.85em;margin-left:1px}
+.lecture-taille button[aria-pressed="true"]{border-color:var(--navy)}
+.lecture-taille button:hover:not(:disabled){border-color:var(--navy)}
+.lecture-taille button:disabled{opacity:.4;cursor:default}
+.lecture-taille{zoom:calc(1 / var(--lecture,1))}
