@@ -2430,3 +2430,21 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .ea-page{box-shadow:none;border:1px solid var(--line)}
 .c-mini{background:#fff;border-color:#E4DED0}.c-mini::after{background:#002C5F;border-block-color:#EAA726}
 .footer-social{margin-top:.8rem}.footer-social a{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
+.drawer-note{margin:.2rem 0 .9rem;font-size:.88rem;line-height:1.45;color:var(--muted)}
+
+/* ---------- Dégradés et formes décoratives ----------
+   Exception à la charte demandée par le propriétaire le 29 novembre 2026, pour le site seulement : fonds en dégradé
+   et formes arrondies, toujours en bleu nuit et or. Le logo, les couvertures et les boutons restent en aplats. */
+.accueil main .hero-home{overflow:hidden;background:radial-gradient(55% 60% at 86% 18%,rgba(234,167,38,.17),rgba(234,167,38,0) 70%),radial-gradient(60% 70% at 4% 96%,rgba(11,61,120,.9),rgba(11,61,120,0) 70%),linear-gradient(165deg,#002C5F 0%,#001E42 78%)}
+.accueil main .hero-home::before,.accueil main .hero-home::after{content:"";position:absolute;pointer-events:none;aspect-ratio:1;background-repeat:no-repeat;background-size:contain}
+.accueil main .hero-home::before{width:min(640px,85vw);top:-16%;right:-12%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200'%3E%3Cpath fill='%230B3D78' fill-opacity='.75' stroke='%23EAA726' stroke-opacity='.55' stroke-width='.6' d='M44.5-61.2C56.9-52.1 65.4-37.6 70.1-21.7 74.8-5.8 75.7 11.5 69.2 25.6 62.7 39.7 48.8 50.6 33.6 58.8 18.4 67 1.9 72.5-15.9 71.4-33.7 70.3-52.8 62.6-63.5 48.6-74.2 34.6-76.5 14.3-73.3-4.5-70.1-23.3-61.4-40.6-48-49.9-34.6-59.2-17.3-60.5-.4-60 16.6-59.4 32.1-70.3 44.5-61.2Z'/%3E%3C/svg%3E")}
+.accueil main .hero-home::after{width:min(520px,75vw);bottom:-24%;left:-16%;opacity:.85;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200'%3E%3Cpath fill='%230B3D78' d='M39.9-52.6C51.4-45.6 60.2-33.6 65.4-19.6 70.6-5.6 72.2 10.4 66.8 23.5 61.4 36.6 49 46.8 35.2 55.6 21.4 64.4 6.2 71.8-9.8 72.5-25.8 73.2-42.6 67.2-53.9 56-65.2 44.8-71 28.4-71.9 12.1-72.8-4.2-68.8-20.4-60-32.9-51.2-45.4-37.6-54.2-23.6-60.6-9.6-67-4.8-71.2 9.2-68.4 23.2-65.6 28.4-59.6 39.9-52.6Z'/%3E%3C/svg%3E")}
+.accueil main .hero-home>.wrap{position:relative;z-index:1}
+.accueil .essai{background:linear-gradient(160deg,#0B3D78 0%,#002C5F 70%)}
+.accueil main .concours-card{background:linear-gradient(160deg,#0B3D78 0%,#002C5F 80%)}
+.accueil main .annonce-accueil{background:linear-gradient(135deg,#0B3D78 0%,#002C5F 50%,#001E42 100%)}
+.accueil main .abonnement-section{background:radial-gradient(45% 60% at 100% 0%,rgba(234,167,38,.13),rgba(234,167,38,0) 70%),linear-gradient(180deg,#002C5F 0%,#001E42 100%)}
+.hero-sub{background:radial-gradient(50% 90% at 94% 8%,rgba(234,167,38,.12),rgba(234,167,38,0) 70%),linear-gradient(165deg,#002C5F 0%,#001E42 80%)}
+.rebours{background:linear-gradient(90deg,#EAA726 0%,#F2BC52 100%)}
+.footer{background:linear-gradient(180deg,#001E42 0%,#00152F 100%)}
+@media (max-width:640px){.accueil main .hero-home::before{width:110vw;top:-30%;right:-62%}.accueil main .hero-home::after{bottom:-12%;left:-30%}}

@@ -23,6 +23,7 @@ const vm = require("vm");
 const DIR = path.resolve(__dirname, "..");
 const SITE = "https://coursesesame.com/";
 const TIKTOK_URL = "https://www.tiktok.com/@sesamesaj";
+const FACEBOOK_URL = "https://www.facebook.com/share/186gQxk9Nx/";
 const OG_IMAGE = SITE + "assets/img/og-image.png";
 // Mesure d'audience GoatCounter (sans cookies) : tableau de bord sur https://<code>.goatcounter.com
 const GOATCOUNTER = "coursesesame";
@@ -415,7 +416,7 @@ function contactCTA(prefix) {
     </div>
     <ul class="contact-list">
       <li><b>WhatsApp et téléphone</b><a class="nowrap" href="tel:+${WA}">${telAff(WA)}</a>, <a class="nowrap" href="tel:+${WA2}">${telAff(WA2)}</a></li>
-      <li><b>Livraison</b>À Abidjan sous 24 à 48 heures, dans les autres villes sous 3 à 5 jours ouvrables.</li>
+      <li><b>Livraison</b>À Abidjan sous 24 à 48 heures, dans les autres villes sous 3 à 5 jours ouvrables. Frais selon le lieu, annoncés avant tout paiement.</li>
       <li><b>Paiement</b>Orange Money, MTN MoMo, Wave et Moov Money, ou en espèces à la livraison à Abidjan.</li>
     </ul>
   </div>
@@ -870,7 +871,7 @@ ${lettreHTML(prefix, { titre: "Pas encore décidé ?", lead: "Recevez nos consei
 ${contactCTA(prefix)}`;
 
   const fin = o.papier ? ` ${o.prix} FCFA en version numérique, ${o.papier} FCFA en version papier${o.extrait ? ", extrait gratuit" : ""}.`
-    : ` ${o.prix} FCFA${o.numerique ? ", version numérique" : ", livraison en Côte d'Ivoire"}${o.extrait ? ", extrait gratuit" : ""}.`;
+    : ` ${o.prix} FCFA${o.numerique ? ", version numérique" : ", livraison en Côte d'Ivoire (frais selon le lieu)"}${o.extrait ? ", extrait gratuit" : ""}.`;
   // Si la présentation ne tient pas en entier, on garde le prix et on retire la mention de livraison
   const finCourte = o.papier ? ` ${o.prix} FCFA en numérique, ${o.papier} FCFA en papier.` : ` ${o.prix} FCFA${o.numerique ? ", version numérique" : ""}${o.extrait ? ", extrait gratuit" : ""}.`;
   const entier = d => !d.endsWith("…");
@@ -1994,13 +1995,13 @@ ${contactCTA(prefix)}`;
     <p>Les prix sont indiqués en francs CFA sur le site. La remise de 10 % s'applique automatiquement dès 3 ouvrages dans le panier. Le prix retenu est celui affiché au moment de la commande, et le total vous est confirmé avant tout paiement.</p>
 
     <h2 id="commande">Commande d'ouvrages</h2>
-    <p>Vous commandez sur WhatsApp, depuis le panier ou depuis la page d'un ouvrage. Nous vous répondons pour confirmer la disponibilité, le total et les modalités de livraison. La commande est ferme une fois cette confirmation donnée et le paiement convenu effectué.</p>
+    <p>Vous commandez sur WhatsApp, depuis le panier ou depuis la page d'un ouvrage. Nous vous répondons pour confirmer la disponibilité, les frais de livraison et le total à payer. La commande est ferme une fois cette confirmation donnée et le paiement convenu effectué.</p>
 
     <h2 id="paiement">Paiement</h2>
     <p>Le paiement se fait par Orange Money, MTN MoMo, Wave ou Moov Money. À Abidjan, il peut aussi se faire en espèces à la livraison. Pour les autres villes, le paiement se fait avant l'expédition.</p>
 
     <h2 id="livraison">Livraison</h2>
-    <p>Nous livrons dans toute la Côte d'Ivoire : à Abidjan sous 24 à 48 heures, dans les autres villes sous 3 à 5 jours ouvrables par transporteur. Ces délais sont indicatifs et courent à partir de la confirmation de la commande. Les ouvrages proposés en version numérique vous sont remis selon les modalités indiquées lors de la confirmation.</p>
+    <p>Nous livrons dans toute la Côte d'Ivoire : à Abidjan sous 24 à 48 heures, dans les autres villes sous 3 à 5 jours ouvrables par transporteur. Ces délais sont indicatifs et courent à partir de la confirmation de la commande. Les frais de livraison des ouvrages papier s'ajoutent au prix des ouvrages. Ils dépendent du lieu de livraison et vous sont indiqués sur WhatsApp, avec le total à payer, avant tout paiement. Vous restez libre de ne pas donner suite si ce total ne vous convient pas. Les ouvrages proposés en version numérique vous sont remis selon les modalités indiquées lors de la confirmation.</p>
 
     <h2 id="incident">Colis non reçu, abîmé ou erroné</h2>
     <p>Si votre colis n'arrive pas dans les délais, s'il arrive abîmé ou s'il ne contient pas l'ouvrage commandé, écrivez-nous sur WhatsApp dès que possible, avec une photo si l'ouvrage est abîmé. Nous recherchons le colis auprès du transporteur. S'il est perdu, abîmé ou erroné, nous vous envoyons l'ouvrage commandé sans frais supplémentaires ou, si ce n'est pas possible, nous vous remboursons la somme payée pour cet ouvrage.</p>
@@ -2126,7 +2127,7 @@ index = inject(index, "jsonld", "\n" + [
     address: { "@type": "PostalAddress", addressLocality: "Abidjan", addressCountry: "CI" },
     areaServed: { "@type": "Country", name: "Côte d'Ivoire" },
     contactPoint: [WA, ctx.D.WA2].map(n => ({ "@type": "ContactPoint", telephone: "+" + n, contactType: "customer service", availableLanguage: "fr" })),
-    sameAs: [TIKTOK_URL]
+    sameAs: [FACEBOOK_URL, TIKTOK_URL]
   },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ...VIDS.map(videoLD)

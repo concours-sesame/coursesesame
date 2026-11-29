@@ -148,7 +148,7 @@
     let msg = "Bonjour Les Cours Sésame & SAJ,\n\nJe souhaite commander les ouvrages suivants :\n\n";
     cart.forEach((i, k) => { const o = OUVRAGES[i]; msg += `${k + 1}. ${o.titre}${o.numerique || o.papier ? " (version numérique)" : ""}\n   ${o.concours} · ${o.prix} FCFA\n\n`; });
     if (t.promo) msg += `🎁 Remise 10% (3+ ouvrages) : -${fmt(t.disc)} FCFA\n`;
-    msg += `\n💰 Total : ${fmt(t.total)} FCFA\n\nMerci !`;
+    msg += `\n💰 Total des ouvrages : ${fmt(t.total)} FCFA, hors frais de livraison\n\nMerci de m'indiquer les frais de livraison et le total à payer.`;
     openWhatsApp(msg);
   });
 
