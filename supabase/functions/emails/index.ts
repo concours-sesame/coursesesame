@@ -5,7 +5,7 @@
 //                                 annonce des nouveautés le jeudi, récapitulatif du lundi, passage en VIP
 //                                 (emails_file_vip), accès offert sans VIP (emails_file_offert), relance des inscrits jamais abonnés (2 et 10 jours après
 //                                 l'inscription, emails_file_relances), alertes à l'administrateur (nouvelle demande
-//                                 d'activation, nouveau compte), et suivi des contacts qui ont accepté les conseils et
+//                                 d'activation, nouveau compte, demande de suppression de compte), et suivi des contacts qui ont accepté les conseils et
 //                                 offres (fiche offerte, test de niveau : 1, 3 et 7 jours après, emails_file_prospects)
 //   { action: "etat" }            administrateur : envoi ouvert ou fermé, clé Brevo enregistrée ou non
 //   { action: "essai" }           administrateur : e-mail d'essai envoyé à sa propre adresse
@@ -126,6 +126,7 @@ async function planif(service: SupabaseClient) {
       : l.type === "relance_inscrit" ? relanceInscrit(l.prenom, l.donnees)
       : l.type === "alerte_demande" ? alerteDemande(l.donnees)
       : l.type === "alerte_compte" ? alerteCompte(l.donnees)
+      : l.type === "alerte_suppression" ? alerteSuppression(l.donnees)
       : l.type === "nouveautes" ? nouveautes(l.prenom, l.donnees.contenus as Contenu[], String(l.donnees.jeton ?? ""))
       : null;
     if (!m) {
@@ -445,6 +446,17 @@ function alerteCompte(d: Record<string, unknown>) {
   const corps = `<p>Un nouveau compte vient d'être créé sur l'espace abonnés.</p><ul>${lignes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
 ${bouton("Voir dans l'administration", `${SITE}/espace-abonnes/admin/`)}`;
   const texte = `Un nouveau compte vient d'être créé sur l'espace abonnés.\n\n${lignes.join("\n")}\n\n${SITE}/espace-abonnes/admin/`;
+  return { sujet, html: gabarit(sujet, corps, piedAdmin), texte };
+}
+
+// Demande de suppression de compte envoyée par un abonné depuis « Mon compte » : à exécuter dans les 30 jours
+function alerteSuppression(d: Record<string, unknown>) {
+  const sujet = `Demande de suppression de compte, ${d.client}`;
+  const lignes = [`Abonné : ${d.client} (${d.telephone})`, `Demande du ${dateFr(d.demande_le)}`, `À supprimer au plus tard le ${dateFr(d.limite)}`, ...(d.motif ? [`Motif : ${d.motif}`] : [])];
+  const corps = `<p>Un abonné demande la suppression de son compte depuis la rubrique « Mon compte » de l'espace abonnés.</p><ul>${lignes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+<p>La politique de confidentialité promet de la faire au plus tard 30 jours après la demande. L'abonné peut l'annuler d'ici là. Pour l'exécuter, ouvrez l'onglet Demandes de l'administration.</p>
+${bouton("Ouvrir l'administration", `${SITE}/espace-abonnes/admin/`)}`;
+  const texte = `Un abonné demande la suppression de son compte depuis la rubrique « Mon compte » de l'espace abonnés.\n\n${lignes.join("\n")}\n\nLa politique de confidentialité promet de la faire au plus tard 30 jours après la demande. Pour l'exécuter, ouvrez l'onglet Demandes de l'administration : ${SITE}/espace-abonnes/admin/`;
   return { sujet, html: gabarit(sujet, corps, piedAdmin), texte };
 }
 
