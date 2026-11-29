@@ -332,7 +332,16 @@ const SKIP_LINK = `<a class="skip-link" href="#top">Aller au contenu</a>`;
 const headApp = prefix => `<link rel="manifest" href="${prefix}manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Sésame et SAJ">`;
 
+// Index de la recherche du site (assets/recherche.json) : chaque page publiée et indexable y entre
+// avec son titre complet, sa description et son adresse. La recherche se fait dans le navigateur.
+const INDEX_RECHERCHE = [];
+const RUBRIQUES_RECHERCHE = { fiches: "Fiche de révision", sujets: "Sujet corrigé", ouvrages: "Ouvrage", qcm: "QCM", "qcm-du-jour": "QCM", concours: "Concours", lexique: "Lexique", methodes: "Méthode", videos: "Vidéos", "concours-blancs": "Concours blancs", "calendrier-des-concours": "Calendrier", "test-de-niveau": "Test de niveau", "espace-abonnes": "Abonnement" };
 function page({ prefix, title, description, url, body, ld, bodyAttrs = "", image = OG_IMAGE, ogType = "website", scripts = [], robots = "", stats = true }) {
+  if (url && url.startsWith(SITE) && url !== SITE && !/noindex/.test(robots)) {
+    const u = url.slice(SITE.length);
+    const rubrique = RUBRIQUES_RECHERCHE[u.split("/")[0]];
+    if (rubrique && !INDEX_RECHERCHE.some(x => x.u === u)) INDEX_RECHERCHE.push({ t: stripTags([].concat(title)[0]), d: stripTags(couper(description)), u, r: rubrique });
+  }
   body = cleanHTML(body);
   title = titreSEO(title);
   description = couper(description);
@@ -1893,7 +1902,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2 id="confidentialite">Politique de confidentialité</h2>
     <p>Cette partie décrit les données personnelles que nous recueillons, pourquoi, combien de temps nous les gardons, à qui elles sont confiées, et comment exercer vos droits. Le responsable de ces données est l'éditeur du site, Les Cours Sésame et SAJ, joignable aux numéros indiqués plus haut.</p>
     <p>En dehors de l'espace abonnés et des formulaires de la fiche offerte, du test de niveau et de la lettre d'information, présentés plus bas, ce site ne comporte ni compte client ni formulaire enregistré sur un serveur.</p>
-    <p>Votre panier est conservé uniquement dans votre navigateur, sur votre appareil, pour que vous le retrouviez à votre prochaine visite. Nous n'y avons pas accès. Pour le supprimer, videz-le ou effacez les données du site dans votre navigateur.</p>
+    <p>Votre panier et la taille de texte choisie pour la lecture sont conservés uniquement dans votre navigateur, sur votre appareil, pour que vous les retrouviez à votre prochaine visite. Nous n'y avons pas accès. La recherche du site se fait elle aussi dans votre navigateur, sans que vos questions nous soient transmises. Pour supprimer ces réglages, videz le panier ou effacez les données du site dans votre navigateur.</p>
     <p>Quand vous commandez, les informations que vous saisissez (prénom, nom, téléphone, ville, message) sont placées dans un message WhatsApp que vous envoyez vous-même. Nous ne les utilisons que pour traiter votre commande et vous livrer.</p>
     <p>Le site n'utilise aucun cookie. Les polices de caractères sont hébergées sur le site lui-même. Aucune image n'est chargée depuis un autre site, et l'hébergeur GitHub enregistre l'adresse IP des visiteurs pour la sécurité de son service.</p>
     <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>
@@ -2197,6 +2206,38 @@ self.addEventListener("notificationclick", e => {
 });
 `);
 }
+
+// Page de recherche (non indexée par Google : ses résultats changent avec la question)
+{
+  const prefix = "../";
+  R.setRoot(prefix);
+  const body = `${subHero({
+    crumbs: [["Accueil", prefix], ["Rechercher", ""]],
+    h1: "Rechercher sur le site",
+    lead: `Fiches de révision, sujets corrigés, ouvrages, QCM et pages des concours : ${INDEX_RECHERCHE.length} pages en accès libre.`,
+    ctas: `<form class="ouv-recherche" role="search" id="rechercheForm" action="./">
+      <label class="sr-only" for="rechercheQ">Rechercher sur le site</label>
+      <input id="rechercheQ" name="q" type="search" placeholder="Une notion, un article, un ouvrage" autocomplete="off" enterkeyhint="search">
+    </form>`
+  })}
+
+<section class="section">
+  <div class="wrap recherche-zone">
+    <p class="ouv-compte" id="rechercheEtat" aria-live="polite"></p>
+    <ol class="recherche-res" id="rechercheRes"></ol>
+    <p class="recherche-aide" id="rechercheAide">Essayez par exemple <a href="?q=légitime défense">légitime défense</a>, <a href="?q=fonction publique">fonction publique</a> ou <a href="?q=note de synthèse">note de synthèse</a>.</p>
+  </div>
+</section>
+
+${contactCTA(prefix)}`;
+  write("recherche/index.html", page({
+    prefix, url: SITE + "recherche/", body, robots: "noindex, follow", ld: [],
+    scripts: ["assets/js/recherche.js"],
+    title: ["Rechercher sur le site", "Rechercher"],
+    description: "Recherchez une notion, un sujet corrigé, une fiche de révision ou un ouvrage parmi les pages des Cours Sésame et SAJ."
+  }));
+}
+write("assets/recherche.json", JSON.stringify(INDEX_RECHERCHE));
 
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

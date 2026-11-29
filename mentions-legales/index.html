@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=8a4c89971d">
+<link rel="stylesheet" href="../assets/css/style.css?v=7da21e1158">
 <script defer src="../assets/js/essai.js?v=e5946c41ac"></script>
 <script data-goatcounter="https://coursesesame.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script defer src="../assets/js/visite.js?v=d40d9eada2"></script>
@@ -54,6 +54,7 @@
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
@@ -84,6 +85,7 @@
         <a href="../videos/" class="nav-opt">Vidéos</a>
       </nav>
       <div class="header-actions">
+        <a class="icon-btn icon-recherche" href="../recherche/" aria-label="Rechercher sur le site" title="Rechercher"><svg><use href="#i-search"/></svg></a>
         <a class="icon-btn icon-espace" href="../espace-abonnes/" aria-label="Espace abonnés" title="Espace abonnés"><svg><use href="#i-user"/></svg></a>
         <button class="icon-btn" id="cartBtn" aria-label="Ouvrir le panier"><svg><use href="#i-cart"/></svg><span class="cart-count" id="cartCount">0</span></button>
         <a class="btn btn-navy btn-sm" href="https://wa.me/2250160860537" target="_blank" rel="noopener"><svg fill="currentColor"><use href="#i-wa"/></svg>WhatsApp</a>
@@ -98,6 +100,7 @@
     <a href="../" class="brand"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">Les Cours Sésame et SAJ</span></span></a>
     <button class="icon-btn" id="menuClose" aria-label="Fermer le menu"><svg><use href="#i-x"/></svg></button>
   </div>
+  <a class="menu-espace" href="../recherche/"><svg aria-hidden="true"><use href="#i-search"/></svg>Rechercher sur le site</a>
   <a class="menu-espace" href="../espace-abonnes/"><svg aria-hidden="true"><use href="#i-user"/></svg>Espace abonnés, se connecter</a>
   <nav>
     <a href="../concours/">Concours</a>
@@ -147,7 +150,7 @@
     <h2 id="confidentialite">Politique de confidentialité</h2>
     <p>Cette partie décrit les données personnelles que nous recueillons, pourquoi, combien de temps nous les gardons, à qui elles sont confiées, et comment exercer vos droits. Le responsable de ces données est l'éditeur du site, Les Cours Sésame et SAJ, joignable aux numéros indiqués plus haut.</p>
     <p>En dehors de l'espace abonnés et des formulaires de la fiche offerte, du test de niveau et de la lettre d'information, présentés plus bas, ce site ne comporte ni compte client ni formulaire enregistré sur un serveur.</p>
-    <p>Votre panier est conservé uniquement dans votre navigateur, sur votre appareil, pour que vous le retrouviez à votre prochaine visite. Nous n'y avons pas accès. Pour le supprimer, videz-le ou effacez les données du site dans votre navigateur.</p>
+    <p>Votre panier et la taille de texte choisie pour la lecture sont conservés uniquement dans votre navigateur, sur votre appareil, pour que vous les retrouviez à votre prochaine visite. Nous n'y avons pas accès. La recherche du site se fait elle aussi dans votre navigateur, sans que vos questions nous soient transmises. Pour supprimer ces réglages, videz le panier ou effacez les données du site dans votre navigateur.</p>
     <p>Quand vous commandez, les informations que vous saisissez (prénom, nom, téléphone, ville, message) sont placées dans un message WhatsApp que vous envoyez vous-même. Nous ne les utilisons que pour traiter votre commande et vous livrer.</p>
     <p>Le site n'utilise aucun cookie. Les polices de caractères sont hébergées sur le site lui-même. Aucune image n'est chargée depuis un autre site, et l'hébergeur GitHub enregistre l'adresse IP des visiteurs pour la sécurité de son service.</p>
     <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>

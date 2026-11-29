@@ -2397,3 +2397,17 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .lecture-taille button:hover:not(:disabled){border-color:var(--navy)}
 .lecture-taille button:disabled{opacity:.4;cursor:default}
 .lecture-taille{zoom:calc(1 / var(--lecture,1))}
+
+/* Recherche du site : icône de l'en-tête (cachée sur téléphone, où le menu porte le lien) et page de résultats */
+@media (max-width:640px){.header-actions .icon-recherche{display:none}}
+.menu-espace + .menu-espace{margin-top:-.4rem}
+.recherche-zone{max-width:860px}
+.recherche-res{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.recherche-res a{display:block;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);text-decoration:none;color:var(--ink)}
+.recherche-res a:hover,.recherche-res a:focus-visible{border-color:var(--navy)}
+.recherche-res small{display:block;font-size:.85rem;font-weight:600;color:var(--gold-ink);text-transform:none}
+.recherche-res b{display:block;margin:.15rem 0 .25rem;font-family:var(--display);font-size:1.15rem;line-height:1.25;color:var(--navy)}
+.recherche-res span{display:block;font-size:.95rem;color:var(--muted)}
+.recherche-res mark{background:rgba(232,166,43,.28);color:inherit;padding:0 1px;border-radius:2px}
+.recherche-aide a{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
+.hero-sub .ouv-chips .chip[aria-pressed="true"] .n{opacity:1}
