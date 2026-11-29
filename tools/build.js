@@ -889,17 +889,26 @@ ${contactCTA(prefix)}`;
     ls.forEach(l => placed.add(l));
     return [nom, ls];
   }).filter(([, ls]) => ls.length);
-  const card = l => R.bookHTML(horsConcours(l), OUVRAGES.indexOf(l.items[0]), false);
+  // Chaque carte porte ses concours et un texte sans accents, pour la recherche et les filtres de la page (app.js)
+  const sansAccents = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const card = l => R.bookHTML(horsConcours(l), OUVRAGES.indexOf(l.items[0]), false)
+    .replace('<article class="book">', `<article class="book" data-concours="${[...new Set(l.items.map(o => o.categorie))].join(" ")}" data-texte="${attr(sansAccents(l.titre + " " + l.items[0].desc + " " + l.items.map(o => o.concours).join(" ")))}">`);
+  const nbConcours = id => LIVRES.filter(l => l.items.some(o => o.categorie === id)).length;
   const body = `${subHero({
     crumbs: [["Accueil", prefix], ["Ouvrages", ""]],
     h1: `Tous nos ouvrages`,
-    lead: `${plural(LIVRES.length, "ouvrage")} pour préparer les concours de la Magistrature, du Greffe, de l'Administration pénitentiaire, de l'EPPJEJ et de l'ENA en Côte d'Ivoire. Ouvrez un ouvrage pour lire sa présentation, feuilleter l'extrait gratuit et le commander.`,
-    ctas: `<a href="#liste" class="btn btn-gold">Voir les ouvrages${arrow}</a><a href="${WA_URL}" target="_blank" rel="noopener" class="btn btn-ghost">${waIcon}Conseil personnalisé</a>`,
-    facts: [`<b>${LIVRES.length}</b> ouvrages`, `<b>${OUVRAGES.filter((o, i) => o.extrait && OUVRAGES.findIndex(x => x.titre === o.titre) === i).length}</b> avec un extrait gratuit`, `<b>-10 %</b> dès 3 ouvrages`]
+    lead: `${plural(LIVRES.length, "ouvrage")} pour les concours de l'INFJ et de l'ENA. Touchez un ouvrage pour lire son extrait gratuit.`,
+    ctas: `<form class="ouv-recherche" role="search" id="ouvRecherche">
+      <label class="sr-only" for="ouvQ">Rechercher un ouvrage</label>
+      <input id="ouvQ" type="search" placeholder="Rechercher un titre, une matière" autocomplete="off" enterkeyhint="search">
+    </form>
+    <div class="chips ouv-chips" id="ouvFiltre" role="group" aria-label="Filtrer par concours"><button class="chip" type="button" data-f="tous" aria-pressed="true">Tous<span class="n">${LIVRES.length}</span></button>${R.CONCOURS.map(c => `<button class="chip" type="button" data-f="${c.id}" aria-pressed="false">${c.court}<span class="n">${nbConcours(c.id)}</span></button>`).join("")}</div>`
   })}
 
 <section class="section" id="liste">
   <div class="wrap">
+    <p class="ouv-compte" id="ouvCompte" aria-live="polite" hidden></p>
+    <p class="ouv-vide" id="ouvVide" hidden>Aucun ouvrage ne correspond à cette recherche. <a href="${WA_URL}" target="_blank" rel="noopener">Demandez-nous conseil sur WhatsApp</a>.</p>
     <nav class="pills rubriques" aria-label="Collections" data-rubriques>${groups.map(([nom, ls]) => `<a class="pill" href="#${slugify(nom.split(" :")[0])}">${nom.split(" :")[0]} <small>${ls.length}</small></a>`).join("")}<a class="pill" href="#toutes">Tous <small>${LIVRES.length}</small></a></nav>
     ${groups.map(([nom, ls]) => `<div class="rubrique" id="${slugify(nom.split(" :")[0])}" data-rubrique><h2 class="group-title">${nom}<small>${plural(ls.length, "ouvrage")}</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages">${ls.map(card).join("")}</div></div>`).join("\n    ")}
   </div>

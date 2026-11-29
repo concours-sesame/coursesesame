@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=9f4ee61788">
+<link rel="stylesheet" href="../assets/css/style.css?v=c5110c8dcc">
 <script defer src="../assets/js/essai.js?v=e5946c41ac"></script>
 <script data-goatcounter="https://coursesesame.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script defer src="../assets/js/visite.js?v=d40d9eada2"></script>
@@ -120,16 +120,22 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a><span aria-hidden="true">›</span><span aria-current="page">Ouvrages</span></nav>
     <h1 class="sub-h1">Tous nos ouvrages</h1>
-    <p class="lead">45 ouvrages pour préparer les concours de la Magistrature, du Greffe, de l'Administration pénitentiaire, de l'EPPJEJ et de l'ENA en Côte d'Ivoire. Ouvrez un ouvrage pour lire sa présentation, feuilleter l'extrait gratuit et le commander.</p>
-    <div class="hero-ctas"><a href="#liste" class="btn btn-gold">Voir les ouvrages</a><a href="https://wa.me/2250160860537" target="_blank" rel="noopener" class="btn btn-ghost"><svg fill="currentColor"><use href="#i-wa"/></svg>Conseil personnalisé</a></div>
-    <ul class="hero-facts"><li><b>45</b> ouvrages</li><li><b>30</b> avec un extrait gratuit</li><li><b>-10 %</b> dès 3 ouvrages</li></ul>
+    <p class="lead">45 ouvrages pour les concours de l'INFJ et de l'ENA. Touchez un ouvrage pour lire son extrait gratuit.</p>
+    <div class="hero-ctas"><form class="ouv-recherche" role="search" id="ouvRecherche">
+      <label class="sr-only" for="ouvQ">Rechercher un ouvrage</label>
+      <input id="ouvQ" type="search" placeholder="Rechercher un titre, une matière" autocomplete="off" enterkeyhint="search">
+    </form>
+    <div class="chips ouv-chips" id="ouvFiltre" role="group" aria-label="Filtrer par concours"><button class="chip" type="button" data-f="tous" aria-pressed="true">Tous<span class="n">45</span></button><button class="chip" type="button" data-f="infj" aria-pressed="false">Magistrature<span class="n">28</span></button><button class="chip" type="button" data-f="greffe" aria-pressed="false">Greffe<span class="n">15</span></button><button class="chip" type="button" data-f="penitentiaire" aria-pressed="false">Pénitentiaire<span class="n">14</span></button><button class="chip" type="button" data-f="eppjej" aria-pressed="false">EPPJEJ<span class="n">9</span></button><button class="chip" type="button" data-f="ena" aria-pressed="false">ENA<span class="n">13</span></button></div></div>
+    
   </div>
 </section>
 
 <section class="section" id="liste">
   <div class="wrap">
+    <p class="ouv-compte" id="ouvCompte" aria-live="polite" hidden></p>
+    <p class="ouv-vide" id="ouvVide" hidden>Aucun ouvrage ne correspond à cette recherche. <a href="https://wa.me/2250160860537" target="_blank" rel="noopener">Demandez-nous conseil sur WhatsApp</a>.</p>
     <nav class="pills rubriques" aria-label="Collections" data-rubriques><a class="pill" href="#ecrit-de-la-magistrature">Écrit de la magistrature <small>22</small></a><a class="pill" href="#preselection-de-la-magistrature">Présélection de la magistrature <small>6</small></a><a class="pill" href="#concours-administratifs">Concours administratifs <small>17</small></a><a class="pill" href="#toutes">Tous <small>45</small></a></nav>
-    <div class="rubrique" id="ecrit-de-la-magistrature" data-rubrique><h2 class="group-title">Écrit de la magistrature<small>22 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book">
+    <div class="rubrique" id="ecrit-de-la-magistrature" data-rubrique><h2 class="group-title">Écrit de la magistrature<small>22 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book" data-concours="infj" data-texte="les annales des anciens sujets corriges magistrature recueil des sujets des sessions precedentes du concours de la magistrature, accompagnes de leurs corriges. infj magistrature">
       <button class="book-cover-btn" data-open="6" aria-label="Voir le détail : Les Annales des Anciens Sujets Corrigés Magistrature"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Annales corrigées</span><span class="cover-title">Magistrature</span></div>
@@ -144,7 +150,7 @@
           <button class="add-btn" data-add="6"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="les annales des anciens sujets corriges de sog aux concours administratifs recueil des sujets de sog tombes aux sessions precedentes, integralement corriges et commentes. l'outil indispensable pour comprendre les attentes des correcteurs. infj magistrature">
       <button class="book-cover-btn" data-open="7" aria-label="Voir le détail : Les Annales des Anciens Sujets Corrigés de SOG aux Concours Administratifs"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Annales corrigées</span><span class="cover-title">SOG</span></div>
@@ -159,7 +165,7 @@
           <button class="add-btn" data-add="7"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le guide methodologique magistrature, edition 2027 toutes les methodes pour reussir le cas pratique, la dissertation et le commentaire d'arret au concours de magistrature. structuration, argumentation et redaction expliquees pas a pas. infj magistrature">
       <button class="book-cover-btn" data-open="8" aria-label="Voir le détail : Le Guide Méthodologique Magistrature, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Guide méthodologique</span><span class="cover-title">Magistrature</span></div>
@@ -174,7 +180,7 @@
           <button class="add-btn" data-add="8"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj ena" data-texte="le guide methodologique de la note de synthese, edition 2027 la methode complete de la note de synthese, de la lecture de la commande a la relecture, la methode des colonnes, la construction du plan, l'introduction, les chapeaux, les transitions et le style administratif, avec les dix erreurs sanctionnees par le jury. 162 pages avec vingt-trois dossiers entierement corriges, dont un grand dossier dans les conditions de l'epreuve, des exercices cibles et une banque de formules. infj magistrature ena">
       <button class="book-cover-btn" data-open="9" aria-label="Voir le détail : Le Guide Méthodologique de la Note de Synthèse, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Guide méthodologique</span><span class="cover-title">de la Note de Synthèse</span></div>
@@ -189,7 +195,7 @@
           <button class="add-btn" data-add="9"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le resume de droit civil au concours de la magistrature synthese du droit civil pour preparer les epreuves ecrites du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="10" aria-label="Voir le détail : Le Résumé de Droit Civil au Concours de la Magistrature"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Civil</span></div>
@@ -204,7 +210,7 @@
           <button class="add-btn" data-add="10"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le resume de droit commercial au concours de la magistrature synthese du droit commercial pour preparer les epreuves ecrites du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="11" aria-label="Voir le détail : Le Résumé de Droit Commercial au Concours de la Magistrature"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Commercial</span></div>
@@ -219,7 +225,7 @@
           <button class="add-btn" data-add="11"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le sesame de droit penal au concours de la magistrature cours complet de droit penal general et special adapte aux concours. code penal 2019, procedure penale, infractions cles et methodologie du cas pratique penal. infj magistrature">
       <button class="book-cover-btn" data-open="12" aria-label="Voir le détail : Le Sésame de Droit Pénal au Concours de la Magistrature"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Sésame</span><span class="cover-title">Droit Pénal</span></div>
@@ -234,7 +240,7 @@
           <button class="add-btn" data-add="12"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe penitentiaire" data-texte="le code de procedure penale commente ouvrage vvip de 1 419 pages : le texte integral du code de procedure penale ivoirien, article par article, avec commentaire, jurisprudence, pieges et points de vigilance, syntheses et plans de dissertation. infj magistrature infj greffe infj penitentiaire">
       <button class="book-cover-btn" data-open="13" aria-label="Voir le détail : Le Code de Procédure Pénale Commenté"><div class="cover cover-made cover-or">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Le Code de Procédure Pénale Commenté</span></div>
@@ -249,7 +255,7 @@
           <button class="add-btn" data-add="13"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe penitentiaire" data-texte="le code penal commente ouvrage vvip de 1 288 pages : le texte integral du code penal ivoirien a jour de la loi de 2024, chaque article suivi de sa note, avec commentaire section par section, jurisprudence, pieges et points de vigilance, syntheses et plans de dissertation. infj magistrature infj greffe infj penitentiaire">
       <button class="book-cover-btn" data-open="14" aria-label="Voir le détail : Le Code Pénal Commenté"><div class="cover cover-made cover-or">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Le Code Pénal Commenté</span></div>
@@ -264,7 +270,7 @@
           <button class="add-btn" data-add="14"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe" data-texte="le code des personnes et de la famille commente ouvrage vvip de 1 239 pages : le texte integral des quinze lois ivoiriennes sur les personnes, la famille, les successions et les liberalites, a jour de la loi de 2025 sur l'etat civil, chaque article suivi de sa note, avec commentaire chapitre par chapitre, pieges et points de vigilance, syntheses et plans de dissertation, et six decrets d'application en annexe. infj magistrature infj greffe">
       <button class="book-cover-btn" data-open="15" aria-label="Voir le détail : Le Code des Personnes et de la Famille Commenté"><div class="cover cover-made cover-or">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Le Code des Personnes et de la Famille Commenté</span></div>
@@ -279,7 +285,7 @@
           <button class="add-btn" data-add="15"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe" data-texte="le code civil commente ouvrage vvip de 1 643 pages : le texte integral des 1001 articles du code civil en vigueur en cote d'ivoire sur les biens, les obligations, la responsabilite civile, les contrats speciaux et la prescription, chaque article suivi de sa note, avec commentaire section par section, jurisprudence ivoirienne et comparee, pieges et points de vigilance, syntheses et plans de dissertation. infj magistrature infj greffe">
       <button class="book-cover-btn" data-open="16" aria-label="Voir le détail : Le Code Civil Commenté"><div class="cover cover-made cover-or">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Le Code Civil Commenté</span></div>
@@ -294,7 +300,7 @@
           <button class="add-btn" data-add="16"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe" data-texte="le code de procedure civile commente ouvrage vvip de 507 pages, avec le texte integral des 313 articles en vigueur du code de procedure civile, commerciale et administrative (loi n° 72-833 du 21 decembre 1972 modifiee), du titre i au titre viii, chaque article suivi de sa note, avec commentaire, jurisprudence, pieges et points de vigilance, syntheses et plans de dissertation, bibliographie, table de la jurisprudence citee et index des notions. infj magistrature infj greffe">
       <button class="book-cover-btn" data-open="17" aria-label="Voir le détail : Le Code de Procédure Civile Commenté"><div class="cover cover-made cover-or">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Le Code de Procédure Civile Commenté</span></div>
@@ -309,7 +315,7 @@
           <button class="add-btn" data-add="17"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="les 50 cas pratiques corriges de la magistrature, edition 2026 50 cas pratiques integralement corriges en droit civil, droit commercial ohada, droit penal et droit administratif, selon le syllogisme juridique et, en droit penal, le quadriptyque. textes en vigueur en 2026. infj magistrature">
       <button class="book-cover-btn" data-open="18" aria-label="Voir le détail : Les 50 Cas Pratiques Corrigés de la Magistrature, Édition 2026"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Magistrature</span><span class="cover-title">50 Cas Pratiques Corrigés</span></div>
@@ -324,7 +330,7 @@
           <button class="add-btn" data-add="18"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le resume de droit administratif au concours de la magistrature les fondamentaux du droit administratif ivoirien en fiches. organisation administrative, actes administratifs, contentieux administratif et jurisprudences essentielles. infj magistrature">
       <button class="book-cover-btn" data-open="19" aria-label="Voir le détail : Le Résumé de Droit Administratif au Concours de la Magistrature"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Administratif</span></div>
@@ -339,7 +345,7 @@
           <button class="add-btn" data-add="19"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj ena" data-texte="le resume de droit constitutionnel aux concours administratifs, edition 2026 la constitution ivoirienne du 8 novembre 2016 et le droit constitutionnel general expliques partie par partie. constitution et controle de constitutionnalite, l'etat et ses formes, separation des pouvoirs et regimes politiques, institutions de la republique, souverainete et modes de scrutin. 122 pages avec neuf sujets corriges, quatre cas pratiques, trente questions a reponse courte, fiches recapitulatives, lexique et chronologie. infj magistrature ena">
       <button class="book-cover-btn" data-open="20" aria-label="Voir le détail : Le Résumé de Droit Constitutionnel aux Concours Administratifs, Édition 2026"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Constitutionnel</span></div>
@@ -354,7 +360,7 @@
           <button class="add-btn" data-add="20"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe ena" data-texte="les fiches d'arrets de droit administratif, edition 2026 315 fiches d'arrets classees en huit themes : jurisprudence ivoirienne et grands arrets francais applicables en cote d'ivoire. pour chaque decision, les references, les faits, la solution et la portee. infj magistrature infj greffe ena">
       <button class="book-cover-btn" data-open="21" aria-label="Voir le détail : Les Fiches d'Arrêts de Droit Administratif, Édition 2026"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Fiches d'arrêts</span><span class="cover-title">Droit Administratif</span></div>
@@ -369,7 +375,7 @@
           <button class="add-btn" data-add="21"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj ena" data-texte="le droit administratif en 125 dissertations corrigees, tome i tome i, sujets n° 1 a 69 : notions generales, organisation administrative, administration territoriale, principe de legalite, service public et police administrative. chaque sujet traite en trois rubriques : analyse, textes et jurisprudence, devoir redige. infj magistrature ena">
       <button class="book-cover-btn" data-open="22" aria-label="Voir le détail : Le Droit Administratif en 125 Dissertations Corrigées, Tome I"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">125 dissertations, Droit administratif</span><span class="cover-title">Tome I</span></div>
@@ -384,7 +390,7 @@
           <button class="add-btn" data-add="22"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj ena" data-texte="le droit administratif en 125 dissertations corrigees, tome ii tome ii, sujets n° 70 a 125 : acte et contrat administratifs, responsabilite administrative, contentieux administratif, fonction publique et sujets transversaux. chaque sujet traite en trois rubriques : analyse, textes et jurisprudence, devoir redige. infj magistrature ena">
       <button class="book-cover-btn" data-open="23" aria-label="Voir le détail : Le Droit Administratif en 125 Dissertations Corrigées, Tome II"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">125 dissertations, Droit administratif</span><span class="cover-title">Tome II</span></div>
@@ -399,7 +405,7 @@
           <button class="add-btn" data-add="23"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj greffe penitentiaire eppjej ena" data-texte="le resume de sog aux concours administratifs synthese complete des themes de culture generale les plus frequents aux concours. fiches structurees, arguments cles et exemples d'actualite pour construire des dissertations solides. infj magistrature infj greffe infj penitentiaire infj eppjej ena">
       <button class="book-cover-btn" data-open="24" aria-label="Voir le détail : Le Résumé de SOG aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">SOG</span></div>
@@ -414,7 +420,7 @@
           <button class="add-btn" data-add="24"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le concours de la magistrature en 1200 dissertations corrigees 1200 sujets de dissertation couvrant le programme de l'ecrit, chacun accompagne de son plan detaille integral : problematique, annonce de plan, parties et sous-parties argumentees. disponible uniquement en version numerique en raison du volume. infj magistrature">
       <button class="book-cover-btn" data-open="25" aria-label="Voir le détail : Le Concours de la Magistrature en 1200 Dissertations Corrigées"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Magistrature</span><span class="cover-title">1200 Dissertations Corrigées</span></div>
@@ -429,7 +435,7 @@
           <button class="add-btn" data-add="25"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le concours de la magistrature en 2000 articles commentes 2000 articles commentes pour s'entrainer aux epreuves ecrites du concours de la magistrature. disponible uniquement en version numerique en raison du volume. infj magistrature">
       <button class="book-cover-btn" data-open="26" aria-label="Voir le détail : Le Concours de la Magistrature en 2000 Articles Commentés"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Magistrature</span><span class="cover-title">2000 Articles Commentés</span></div>
@@ -444,7 +450,7 @@
           <button class="add-btn" data-add="26"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="1000 fiches de cours pour reussir l'ecrit de la magistrature 1000 fiches de cours pour reviser l'ensemble du programme de l'ecrit de la magistrature. disponible uniquement en version numerique en raison du volume. infj magistrature">
       <button class="book-cover-btn" data-open="27" aria-label="Voir le détail : 1000 Fiches de Cours pour Réussir l'Écrit de la Magistrature"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Écrit de la magistrature</span><span class="cover-title">1000 Fiches de Cours</span></div>
@@ -460,7 +466,7 @@
         </div>
       </div>
     </article></div></div>
-    <div class="rubrique" id="preselection-de-la-magistrature" data-rubrique><h2 class="group-title">Présélection de la magistrature<small>6 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book">
+    <div class="rubrique" id="preselection-de-la-magistrature" data-rubrique><h2 class="group-title">Présélection de la magistrature<small>6 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book" data-concours="infj" data-texte="le petit manuel de droit civil manuel synthetique de droit civil pour preparer la phase de preselection du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="0" aria-label="Voir le détail : Le Petit Manuel de Droit Civil"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Petit Manuel</span><span class="cover-title">Droit Civil</span></div>
@@ -475,7 +481,7 @@
           <button class="add-btn" data-add="0"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le petit manuel de droit commercial manuel synthetique de droit commercial pour preparer la phase de preselection du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="1" aria-label="Voir le détail : Le Petit Manuel de Droit Commercial"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Petit Manuel</span><span class="cover-title">Droit Commercial</span></div>
@@ -490,7 +496,7 @@
           <button class="add-btn" data-add="1"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le petit manuel de droit penal manuel synthetique de droit penal pour preparer la phase de preselection du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="2" aria-label="Voir le détail : Le Petit Manuel de Droit Pénal"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Petit Manuel</span><span class="cover-title">Droit Pénal</span></div>
@@ -505,7 +511,7 @@
           <button class="add-btn" data-add="2"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le petit manuel de droit administratif manuel synthetique de droit administratif pour preparer la phase de preselection du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="3" aria-label="Voir le détail : Le Petit Manuel de Droit Administratif"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Petit Manuel</span><span class="cover-title">Droit Administratif</span></div>
@@ -520,7 +526,7 @@
           <button class="add-btn" data-add="3"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="le petit manuel d'organisation judiciaire et informatique manuel synthetique d'organisation judiciaire et d'informatique pour preparer la phase de preselection du concours de la magistrature. infj magistrature">
       <button class="book-cover-btn" data-open="4" aria-label="Voir le détail : Le Petit Manuel d'Organisation Judiciaire et Informatique"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Petit Manuel</span><span class="cover-title">Organisation Judiciaire et Informatique</span></div>
@@ -535,7 +541,7 @@
           <button class="add-btn" data-add="4"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="infj" data-texte="les qcm de la preselection magistrature, edition 2027 1000 affirmations vrai ou faux, corrigees et justifiees, reparties entre les sept matieres de la preselection : organisation judiciaire, droit administratif, droit civil, droit commercial ohada, droit penal general et special, procedure penale et culture numerique. pour chaque affirmation, la bonne reponse et l'article du texte qui pose la regle, a jour des reformes recentes, une grille des reponses par chapitre et la methode pour dejouer les pieges du vrai ou faux. 96 pages au format a4, sur une colonne. infj magistrature">
       <button class="book-cover-btn" data-open="5" aria-label="Voir le détail : Les QCM de la Présélection Magistrature, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Les QCM de la Présélection</span><span class="cover-title">Magistrature</span></div>
@@ -551,7 +557,7 @@
         </div>
       </div>
     </article></div></div>
-    <div class="rubrique" id="concours-administratifs" data-rubrique><h2 class="group-title">Concours administratifs : Greffe, Pénitentiaire, EPPJEJ et ENA<small>17 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book">
+    <div class="rubrique" id="concours-administratifs" data-rubrique><h2 class="group-title">Concours administratifs : Greffe, Pénitentiaire, EPPJEJ et ENA<small>17 ouvrages</small></h2><div class="books" data-repli="8" data-repli-mobile="4" data-repli-nom="ouvrages"><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="les annales des anciens sujets corriges infj, edition 2027 compilation des sujets des sessions passees pour toutes les epreuves du concours de greffe, avec corriges detailles et conseils methodologiques. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="28" aria-label="Voir le détail : Les Annales des Anciens Sujets Corrigés INFJ, Édition 2027"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Annales corrigées</span><span class="cover-title">INFJ</span></div>
@@ -566,7 +572,7 @@
           <button class="add-btn" data-add="28"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="les annales infj, organisation judiciaire, opeaj et droit administratif, edition 2025-2026 129 sujets corriges en un volume de 175 pages au format a4, sur une colonne. 23 sujets d'organisation judiciaire et 6 sujets d'opeaj des concours de l'infj, avec leurs corriges, et 100 dissertations de droit administratif corrigees. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="29" aria-label="Voir le détail : Les Annales INFJ, Organisation Judiciaire, OPEAJ et Droit Administratif, Édition 2025-2026"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">Les Annales INFJ, Organisation Judiciaire, OPEAJ et Droit Administratif, Édition 2025-2026</span></div>
@@ -581,7 +587,7 @@
           <button class="add-btn" data-add="29"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire" data-texte="le guide methodologique infj, edition 2026 guide pratique des methodes de redaction pour chaque type d'epreuve aux concours infj. plans types, erreurs a eviter et strategies de gestion du temps. infj greffe infj penitentiaire">
       <button class="book-cover-btn" data-open="30" aria-label="Voir le détail : Le Guide Méthodologique INFJ, Édition 2026"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Guide méthodologique</span><span class="cover-title">INFJ</span></div>
@@ -596,7 +602,7 @@
           <button class="add-btn" data-add="30"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="le resume d'organisation judiciaire aux concours administratifs presentation synthetique de l'appareil judiciaire ivoirien. juridictions de droit commun, juridictions specialisees, competences et composition des tribunaux. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="31" aria-label="Voir le détail : Le Résumé d'Organisation Judiciaire aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Organisation Judiciaire</span></div>
@@ -611,7 +617,7 @@
           <button class="add-btn" data-add="31"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="le resume des droits de l'enfant aux concours administratifs cours condense sur la protection juridique de l'enfant en droit ivoirien et international. conventions, lois nationales et mecanismes de protection. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="33" aria-label="Voir le détail : Le Résumé des Droits de l'Enfant aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droits de l'Enfant</span></div>
@@ -626,7 +632,7 @@
           <button class="add-btn" data-add="33"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej ena" data-texte="le resume de droit administratif aux concours administratifs fiches de droit administratif adaptees au concours de greffe. notions essentielles, jurisprudences de reference et exercices d'application. infj greffe infj penitentiaire infj eppjej ena">
       <button class="book-cover-btn" data-open="34" aria-label="Voir le détail : Le Résumé de Droit Administratif aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Administratif</span></div>
@@ -641,7 +647,7 @@
           <button class="add-btn" data-add="34"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="le resume d'informatique aux concours administratifs l'essentiel de l'informatique generale pour les epreuves des concours. materiel, logiciels, reseaux, securite et bureautique traites de facon accessible. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="36" aria-label="Voir le détail : Le Résumé d'Informatique aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Informatique</span></div>
@@ -656,7 +662,7 @@
           <button class="add-btn" data-add="36"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="greffe penitentiaire eppjej" data-texte="le resume d'opeaj aux concours administratifs synthese sur l'organisation, le personnel et les etablissements de l'administration judiciaire. statuts, organigrammes et fonctionnement des services. infj greffe infj penitentiaire infj eppjej">
       <button class="book-cover-btn" data-open="37" aria-label="Voir le détail : Le Résumé d'OPEAJ aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">OPEAJ</span></div>
@@ -671,7 +677,7 @@
           <button class="add-btn" data-add="37"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="penitentiaire" data-texte="le resume de droit penitentiaire aux concours administratifs, edition 2027 le decret n° 2023-239 du 5 avril 2023 explique chapitre par chapitre, avec le code de procedure penale. etablissements, regime de la detention, discipline, droits du detenu, liberation conditionnelle et travail d'interet general. 167 pages avec douze cas pratiques, six dissertations, trois commentaires et quarante questions de cours corriges. infj penitentiaire">
       <button class="book-cover-btn" data-open="43" aria-label="Voir le détail : Le Résumé de Droit Pénitentiaire aux Concours Administratifs, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit Pénitentiaire</span></div>
@@ -686,7 +692,7 @@
           <button class="add-btn" data-add="43"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="penitentiaire" data-texte="le guide methodologique de droit penitentiaire ivoirien, edition 2027 le droit penitentiaire ivoirien a jour du decret n° 2023-239 du 5 avril 2023 modifie en 2024 : l'administration penitentiaire et les categories d'etablissements, l'execution des peines et la detention preventive, les droits des detenus et le regime disciplinaire, la liberation conditionnelle, la rehabilitation et le travail d'interet general. la methode de la dissertation, du cas pratique et du commentaire, une dissertation et cinq cas pratiques corriges, les textes de reference reproduits en integralite et un glossaire. 76 pages au format a4, sur une colonne. infj penitentiaire">
       <button class="book-cover-btn" data-open="44" aria-label="Voir le détail : Le Guide Méthodologique de Droit Pénitentiaire Ivoirien, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Guide méthodologique</span><span class="cover-title">de Droit Pénitentiaire Ivoirien</span></div>
@@ -701,7 +707,7 @@
           <button class="add-btn" data-add="44"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="penitentiaire" data-texte="l'etude et le resume de texte aux concours administratifs, edition 2027 les quatre exercices de l'etude de texte expliques pas a pas, la comprehension, le vocabulaire, le resume et la production ecrite. regles du resume, techniques de reduction, methode du paragraphe argumentatif et fautes de langue a eviter. 154 pages avec vingt sujets complets entierement corriges, des resumes modeles au nombre de mots verifie, des exercices cibles et une copie annotee par le correcteur. infj penitentiaire">
       <button class="book-cover-btn" data-open="45" aria-label="Voir le détail : L'Étude et le Résumé de Texte aux Concours Administratifs, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-title">L'Étude et le Résumé de Texte</span></div>
@@ -716,7 +722,7 @@
           <button class="add-btn" data-add="45"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="eppjej ena" data-texte="le resume de droit de la fonction publique aux concours administratifs, edition 2027 la loi n° 2023-892 du 23 novembre 2023 portant statut general de la fonction publique et ses decrets du 26 fevrier 2025, expliques chapitre par chapitre. recrutement, positions, droits, deontologie et corruption, carriere, conges, discipline et fin de carriere. 173 pages avec vingt cas pratiques, huit dissertations, quatre commentaires et soixante questions de cours corriges. infj eppjej ena">
       <button class="book-cover-btn" data-open="57" aria-label="Voir le détail : Le Résumé de Droit de la Fonction Publique aux Concours Administratifs, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Droit de la Fonction Publique</span></div>
@@ -731,7 +737,7 @@
           <button class="add-btn" data-add="57"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="ena" data-texte="les qcm de la preselection ena, edition 2027 1000 qcm a quatre propositions, corriges et justifies, dans les deux domaines de la preselection : l'aptitude verbale (vocabulaire, paronymes, orthographe, conjugaison, accords, expressions, analogies) et la logique (calcul, pourcentages, suites, calendrier, probabilites, denombrement, raisonnement), chacune a trois niveaux, cycle moyen, cycle moyen superieur et cycle superieur. pour chaque question, la bonne reponse et la regle ou le calcul qui la fonde, une grille des reponses par chapitre et la methode pour dejouer les leurres. 96 pages au format a4, sur une colonne. ena">
       <button class="book-cover-btn" data-open="67" aria-label="Voir le détail : Les QCM de la Présélection ENA, Édition 2027"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Les QCM de la Présélection</span><span class="cover-title">ENA</span></div>
@@ -746,7 +752,7 @@
           <button class="add-btn" data-add="67"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="ena" data-texte="la logique aux concours administratifs entrainement complet aux tests de logique et de raisonnement. series numeriques, analogies, syllogismes et exercices chronometres avec corriges. ena">
       <button class="book-cover-btn" data-open="68" aria-label="Voir le détail : La Logique aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Entraînement</span><span class="cover-title">Logique</span></div>
@@ -761,7 +767,7 @@
           <button class="add-btn" data-add="68"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="ena" data-texte="le resume d'aptitude verbale aux concours administratifs preparation aux epreuves de comprehension et d'expression verbale. vocabulaire, synonymes, antonymes, textes a trous et exercices de redaction. ena">
       <button class="book-cover-btn" data-open="69" aria-label="Voir le détail : Le Résumé d'Aptitude Verbale aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">Aptitude Verbale</span></div>
@@ -776,7 +782,7 @@
           <button class="add-btn" data-add="69"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="ena" data-texte="les annales des anciens sujets corriges de sog sujets de sog des sessions precedentes corriges et analyses pour le concours de l'ena. comprendre les attentes et affiner sa methode. ena">
       <button class="book-cover-btn" data-open="71" aria-label="Voir le détail : Les Annales des Anciens Sujets Corrigés de SOG"><div class="cover cover-made cover-marine">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Annales corrigées</span><span class="cover-title">SOG</span></div>
@@ -791,7 +797,7 @@
           <button class="add-btn" data-add="71"><svg ><use href="#i-plus"/></svg>Panier</button>
         </div>
       </div>
-    </article><article class="book">
+    </article><article class="book" data-concours="ena" data-texte="le resume de pecos aux concours administratifs problemes economiques, commerciaux et sociaux synthetises pour l'ena. donnees chiffrees, analyses et enjeux economiques contemporains. ena">
       <button class="book-cover-btn" data-open="72" aria-label="Voir le détail : Le Résumé de PECOS aux Concours Administratifs"><div class="cover cover-made cover-papier">
       <div class="cover-top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band"><span class="cover-series">Le Résumé</span><span class="cover-title">PECOS</span></div>
@@ -907,6 +913,6 @@
 
 <script src="../assets/js/data.js?v=582c7d92f1"></script>
 <script src="../assets/js/render.js?v=2ae7ab63a2"></script>
-<script src="../assets/js/app.js?v=c979119572"></script>
+<script src="../assets/js/app.js?v=093f3dd1af"></script>
 </body>
 </html>

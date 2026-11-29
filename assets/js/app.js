@@ -620,6 +620,54 @@
     peindre();
   }
 
+  /* ---------- Page Ouvrages : recherche et filtre par concours ---------- */
+  // Tant qu'une recherche ou un concours est choisi, toutes les rubriques s'ouvrent et seules les cartes
+  // correspondantes restent visibles. Sans filtre, la page retrouve ses onglets et ses listes repliées.
+  function initOuvragesFiltre() {
+    const champ = $("#ouvQ"), box = $("#ouvFiltre"), liste = $("#liste");
+    if (!champ || !box || !liste) return;
+    const norm = t => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+    const cartes = $$(".book[data-texte]", liste);
+    const groupes = $$("[data-rubrique]", liste);
+    const nav = $("[data-rubriques]", liste), compte = $("#ouvCompte"), vide = $("#ouvVide");
+    let filtre = "tous", avant = null;
+    const appliquer = () => {
+      const mots = norm(champ.value).split(/\s+/).filter(Boolean);
+      const actif = mots.length > 0 || filtre !== "tous";
+      liste.classList.toggle("filtrage", actif);
+      $$(".chip", box).forEach(b => b.setAttribute("aria-pressed", b.dataset.f === filtre));
+      if (actif && !avant) {
+        // État de départ (onglet ouvert, cartes repliées), rétabli quand le filtre est retiré
+        avant = [...cartes, ...groupes, ...$$(".repli-suite", liste)].map(el => [el, el.hidden]);
+      }
+      if (!actif) {
+        if (avant) avant.forEach(([el, h]) => { el.hidden = h; });
+        avant = null;
+        nav.hidden = false; compte.hidden = true; vide.hidden = true;
+        return;
+      }
+      nav.hidden = true;
+      $$(".repli-suite", liste).forEach(el => { el.hidden = true; });
+      const vus = new Set();
+      let n = 0;
+      cartes.forEach(c => {
+        // Un même ouvrage peut figurer dans deux rubriques : on ne l'affiche qu'une fois
+        const cle = c.dataset.texte;
+        const bon = (filtre === "tous" || c.dataset.concours.split(" ").includes(filtre)) && mots.every(m => cle.includes(m)) && !vus.has(cle);
+        if (bon) { vus.add(cle); n++; }
+        c.hidden = !bon;
+      });
+      groupes.forEach(g => { g.hidden = !$$(".book[data-texte]", g).some(c => !c.hidden); });
+      compte.hidden = n === 0;
+      compte.textContent = n > 1 ? `${n} ouvrages trouvés` : n ? "1 ouvrage trouvé" : "";
+      vide.hidden = n > 0;
+    };
+    let minuterie;
+    champ.addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(appliquer, 120); });
+    $("#ouvRecherche").addEventListener("submit", e => { e.preventDefault(); appliquer(); champ.blur(); liste.scrollIntoView({ behavior: "smooth" }); });
+    $$(".chip", box).forEach(b => b.addEventListener("click", () => { filtre = b.dataset.f; appliquer(); }));
+  }
+
   /* ---------- Listes longues : affichage par tranches et par rubrique ---------- */
   // [data-repli="N"] : seuls les N premiers éléments s'affichent, un bouton découvre les autres.
   // Sans JavaScript, toute la liste reste visible.
@@ -847,6 +895,7 @@
   initEssai();
   initReussites();
   initSujetsFiltre();
+  initOuvragesFiltre();
   initRubriques();
   initReplis();
   initVideos();

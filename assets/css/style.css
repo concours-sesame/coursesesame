@@ -2327,3 +2327,25 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
   .ea-biblio-tete .chips{flex-wrap:wrap;overflow:visible}
   .ea-outils{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 }
+
+/* Page Ouvrages : recherche et filtre par concours, dans l'en-tête de page sur la nuit marine */
+.ouv-recherche{max-width:560px}
+.ouv-recherche input{width:100%;height:50px;padding:0 1rem 0 2.8rem;border:1.5px solid var(--nuit-filet-2);border-radius:var(--r-sm);background:var(--nuit-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23c9d2e3' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat .9rem 50%;color:var(--clair);font:inherit;font-size:1rem}
+.ouv-recherche input::placeholder{color:var(--brume);opacity:1}
+.ouv-recherche input:focus{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+.hero-sub .ouv-chips{margin-top:12px;flex-wrap:wrap}
+.hero-sub .ouv-chips .chip{background:transparent;border-color:var(--nuit-filet-2);color:var(--clair)}
+.hero-sub .ouv-chips .chip:hover{border-color:var(--clair-2)}
+.hero-sub .ouv-chips .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--nuit)}
+.hero-sub:has(.ouv-recherche) .hero-ctas{display:block}
+.ouv-compte{margin:0 0 1rem;font-weight:600;color:var(--navy)}
+.ouv-vide{margin:0 0 1rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:var(--r);background:var(--cream)}
+.ouv-vide a{font-weight:600;text-decoration:underline}
+@media (max-width:640px){
+  .hero-sub:has(.ouv-recherche){padding:18px 0 20px}
+  .hero-sub:has(.ouv-recherche) .sub-h1{margin-bottom:.5rem}
+  .hero-sub:has(.ouv-recherche) .lead{font-size:1rem;margin-bottom:.9rem}
+  .hero-sub .ouv-chips{flex-wrap:nowrap}
+  #liste:has(.ouv-compte){padding-top:20px}
+}
+.filtrage .group-title small{display:none}
