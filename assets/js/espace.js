@@ -739,7 +739,7 @@
     if (v.error) throw v.error;
     if (v.data === false) { await ecarterAppareil(); return { session: null }; }
     const uid = session.user.id;
-    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv] = await Promise.all([
+    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv, sup] = await Promise.all([
       client.from("profils").select("prenom, nom, telephone, concours, date_concours, emails_nouveautes, code_parrain").eq("id", uid).maybeSingle(),
       client.rpc("mon_abonnement"),
       client.from("admins").select("user_id").eq("user_id", uid).maybeSingle(),
@@ -751,7 +751,9 @@
       client.rpc("mon_essai"),
       // Accès particuliers ouverts par l'administrateur à un abonné en formule normale (table acces_particuliers)
       client.rpc("acces_particulier", { p_droit: "copies" }),
-      client.rpc("acces_particulier", { p_droit: "ouvrages" })
+      client.rpc("acces_particulier", { p_droit: "ouvrages" }),
+      // Demande de suppression du compte en attente (rubrique « Mon compte »)
+      client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle()
     ]);
     if (p.error || a.error) throw p.error || a.error;
     const profil = p.data || { prenom: "", nom: "", telephone: "" };
@@ -776,7 +778,8 @@
       // Copie corrigée du mois : VIP, ou accès particulier
       copies: !!adm.data || vip.data === true || pCop.data === true,
       // Ouvrages complets, sauf ceux réservés au VIP (reserveVip), par accès particulier
-      ouvragesPart: pOuv.data === true
+      ouvragesPart: pOuv.data === true,
+      suppression: (!sup.error && sup.data) || null
     };
   }
 
@@ -1080,7 +1083,31 @@
           <label class="ea-accord full"><input type="checkbox" name="nouveautes"${profil.emails_nouveautes === false ? "" : " checked"}><span>Recevoir par e-mail l'annonce des nouveaux contenus (un e-mail le jeudi, seulement s'il y a des nouveautés dans la semaine) et un rappel si vous ne passez pas pendant quelques jours (une fois par semaine au plus)</span></label>
           <p class="ea-msg" role="alert"></p>
         </form>
+        ${dansOnglet && !admin ? suppressionHTML() : ""}
       </div>`;
+  }
+  // Suppression du compte à la demande de l'abonné : la demande est enregistrée (demander_suppression_compte), puis
+  // exécutée par l'administrateur au plus tard 30 jours après, comme l'annonce la politique de confidentialité
+  function suppressionHTML() {
+    const s = etat.suppression;
+    if (s) {
+      const limite = new Date(new Date(s.cree_le).getTime() + 30 * 864e5).toISOString().slice(0, 10);
+      return `<section class="ea-suppression" id="eaSuppression">
+          <h4>Suppression du compte demandée</h4>
+          <p>Votre demande du ${dateFr(String(s.cree_le).slice(0, 10))} est enregistrée. Votre compte et les informations qui s'y rattachent seront effacés au plus tard le ${dateFr(limite)}. Jusque-là, vous pouvez changer d'avis.</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-suppression="annuler">Annuler ma demande</button>
+        </section>`;
+    }
+    return `<details class="ea-suppression" id="eaSuppression">
+        <summary>Supprimer mon compte</summary>
+        <p>La suppression efface votre compte, votre profil, votre progression, vos lectures et vos copies. Elle met fin à l'accès à l'espace abonnés ; un abonnement en cours n'est pas remboursé (conditions de vente). Seuls les montants et les dates de vos paiements sont gardés pour notre comptabilité, sans votre nom ni vos coordonnées.</p>
+        <p>Votre demande est traitée au plus tard dans les 30 jours. Voir notre <a href="${ROOT}mentions-legales/#confidentialite">politique de confidentialité</a>.</p>
+        <form class="form ea-form" id="eaSuppressionForm" novalidate>
+          <div class="field full"><label for="mSupMotif">Motif (facultatif)</label><textarea id="mSupMotif" rows="2" maxlength="500"></textarea></div>
+          <p class="ea-msg" role="alert"></p>
+          <button class="btn btn-ghost btn-sm ea-danger" type="submit">Demander la suppression de mon compte</button>
+        </form>
+      </details>`;
   }
 
   let contenus = [], filtre = "tous";
@@ -2448,6 +2475,19 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
   racine.addEventListener("submit", e => {
     if (e.target.id === "eaTextesForm") { e.preventDefault(); chercherTextes($("#eaTextesQ").value); return; }
     if (e.target.id === "eaPaiement") { e.preventDefault(); envoyerDemande(e.target); return; }
+    if (e.target.id === "eaSuppressionForm") {
+      e.preventDefault();
+      const f = e.target, msg = $(".ea-msg", f), b = $("button[type=submit]", f);
+      if (!confirm("Demander la suppression définitive de votre compte ?\n\nVotre compte et vos données seront effacés au plus tard dans les 30 jours. Un abonnement en cours n'est pas remboursé.")) return;
+      b.disabled = true;
+      client.rpc("demander_suppression_compte", { p_motif: $("#mSupMotif").value.trim() || null }).then(async ({ error }) => {
+        b.disabled = false;
+        if (error) { msg.textContent = messageErreur(error); return; }
+        toast("Demande de suppression enregistrée.");
+        await afficher();
+      });
+      return;
+    }
     if (e.target.id === "eaCopieForm") { e.preventDefault(); deposerCopie(e.target); return; }
     if (e.target.id === "eaDateForm") {
       e.preventDefault();
@@ -2492,6 +2532,13 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       const { error } = await client.from("echeances").delete().eq("id", Number(ds.dataset.dateSuppr));
       toast(error ? messageErreur(error) : "Date retirée.");
       majDates();
+      return;
+    }
+    if (e.target.closest("[data-suppression=annuler]")) {
+      const { error } = await client.rpc("annuler_suppression_compte");
+      if (error) { toast(messageErreur(error)); return; }
+      toast("Demande de suppression annulée.");
+      await afficher();
       return;
     }
     const nb = e.target.closest("[data-notif]");

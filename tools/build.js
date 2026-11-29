@@ -1815,7 +1815,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
   const waLink = n => `<a class="nowrap" href="https://wa.me/${n}" target="_blank" rel="noopener">${tel(n)}</a>`;
   const body = `${subHero({
     crumbs: [["Accueil", prefix], ["Mentions légales", ""]],
-    h1: `Mentions légales et données personnelles`,
+    h1: `Mentions légales et politique de confidentialité`,
     lead: "Qui édite ce site, qui l'héberge, et ce que deviennent les informations que vous nous confiez.",
     ctas: `<a href="${WA_URL}" target="_blank" rel="noopener" class="btn btn-gold">${waIcon}Nous écrire</a><a href="${prefix}#faq" class="btn btn-ghost">Questions fréquentes</a>`
   })}
@@ -1838,12 +1838,13 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2>Commandes</h2>
     <p>Les commandes se passent sur WhatsApp, depuis le panier ou depuis la page d'un ouvrage. Les prix sont affichés en francs CFA. Le prix, le paiement, la livraison, les incidents de livraison et les abonnements sont régis par nos <a href="${prefix}conditions-de-vente/">conditions de vente et d'abonnement</a>.</p>
 
-    <h2>Données personnelles</h2>
+    <h2 id="confidentialite">Politique de confidentialité</h2>
+    <p>Cette partie décrit les données personnelles que nous recueillons, pourquoi, combien de temps nous les gardons, à qui elles sont confiées, et comment exercer vos droits. Le responsable de ces données est l'éditeur du site, Les Cours Sésame et SAJ, joignable aux numéros indiqués plus haut.</p>
     <p>En dehors de l'espace abonnés et des formulaires de la fiche offerte, du test de niveau et de la lettre d'information, présentés plus bas, ce site ne comporte ni compte client ni formulaire enregistré sur un serveur.</p>
     <p>Votre panier est conservé uniquement dans votre navigateur, sur votre appareil, pour que vous le retrouviez à votre prochaine visite. Nous n'y avons pas accès. Pour le supprimer, videz-le ou effacez les données du site dans votre navigateur.</p>
     <p>Quand vous commandez, les informations que vous saisissez (prénom, nom, téléphone, ville, message) sont placées dans un message WhatsApp que vous envoyez vous-même. Nous ne les utilisons que pour traiter votre commande et vous livrer.</p>
     <p>Le site n'utilise aucun cookie. Les polices de caractères sont hébergées sur le site lui-même. Aucune image n'est chargée depuis un autre site, et l'hébergeur GitHub enregistre l'adresse IP des visiteurs pour la sécurité de son service.</p>
-    <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp.</p>
+    <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>
 
     <h2 id="mesure-audience">Mesure d'audience</h2>
     <p>Pour connaître la fréquentation du site, nous utilisons GoatCounter, un outil de mesure d'audience qui ne dépose aucun cookie et n'enregistre rien dans votre navigateur.</p>
@@ -1873,13 +1874,19 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Pour voir le résultat du test de niveau gratuit, vous indiquez votre prénom et une adresse e-mail ou un numéro WhatsApp. Nous enregistrons aussi le concours choisi, votre résultat (la note et le nombre de bonnes réponses par matière), la date et l'adresse de la page ; votre adresse IP est notée pour limiter les abus, puis effacée au bout d'un jour. Ces informations servent à vous afficher votre résultat et, si vous avez indiqué une adresse, à vous l'envoyer par un e-mail de notre prestataire Brevo. Pour le reste, les règles de la fiche offerte ci-dessus s'appliquent : conseils et offres seulement si vous cochez la case, conservation chez Supabase, effacement sur simple demande et au plus tard trois ans après votre dernier échange avec nous.</p>
 
     <h2 id="emails">E-mails</h2>
-    <p>Nous envoyons aux abonnés, depuis l'adresse infos@coursesesame.com, trois sortes d'e-mails liés à leur abonnement. Le premier souhaite la bienvenue lors du premier abonnement, le deuxième rappelle la fin prochaine d'un abonnement trois jours avant son terme lorsqu'il n'a pas été prolongé, le troisième annonce les contenus mis en ligne dans l'espace abonnés, au plus une fois par jour. L'annonce des nouveautés n'est adressée qu'aux abonnés en cours ; chacun peut la refuser à tout moment, par le lien figurant dans chaque annonce ou dans la rubrique « Mon compte » de l'espace abonnés. Nous n'envoyons d'offres commerciales par e-mail qu'aux personnes qui l'ont accepté en demandant une fiche offerte.</p>
+    <p>Nous envoyons, depuis l'adresse infos@coursesesame.com, des e-mails liés au compte et à l'abonnement : la bienvenue lors du premier abonnement ; une invitation à renouveler dix jours avant la fin d'un abonnement, puis un rappel sept et trois jours avant ; un message à l'ouverture de l'espace VIP ou d'un accès offert ; un récapitulatif de la semaine le lundi ; une relance si vous ne passez plus dans l'espace pendant plusieurs jours ; deux relances, deux puis dix jours après l'inscription, si vous avez créé un compte sans vous abonner ; et l'annonce des contenus mis en ligne, regroupée une fois par semaine, le jeudi. L'annonce des nouveautés n'est adressée qu'aux abonnés en cours ; chacun peut la refuser à tout moment, par le lien figurant dans chaque annonce ou dans la rubrique « Mon compte » de l'espace abonnés, qui arrête aussi le récapitulatif, l'invitation à renouveler et les relances. Hors de l'espace abonnés, nous n'envoyons d'offres commerciales par e-mail qu'aux personnes qui l'ont accepté en demandant une fiche offerte, en passant le test de niveau ou en s'inscrivant à la lettre d'information.</p>
     <p>Ces e-mails sont envoyés par notre prestataire Brevo (société Sendinblue SAS, établie en France), qui reçoit à cette fin votre adresse e-mail, votre prénom et le contenu du message. Nous gardons la date, la nature et le résultat de chaque envoi, effacés avec votre compte.</p>
 
     <h2 id="agent-revision">Agent de révision</h2>
     <p>L'agent de révision de l'espace abonnés rédige des corrigés et corrige des copies à l'aide d'un service d'intelligence artificielle fourni par la société Anthropic, PBC, établie aux États-Unis. Lorsque vous l'utilisez, le texte de votre sujet et, le cas échéant, de votre copie lui sont transmis, avec des extraits de nos ouvrages, pour rédiger la réponse. Votre nom, votre numéro de téléphone et votre adresse e-mail ne lui sont pas transmis. Selon ses conditions commerciales, Anthropic n'utilise pas les données reçues par ce service pour entraîner ses modèles.</p>
     <p>N'écrivez donc aucune information personnelle, ni la vôtre ni celle d'un tiers, dans le sujet ou dans la copie. Vos demandes et les réponses sont conservées dans votre compte, chez Supabase en Europe, pour que vous puissiez les relire ; elles nous servent aussi à suivre la qualité et le coût du service, et sont effacées avec votre compte.</p>
-    <p>Vous pouvez demander à tout moment la correction de vos informations ou la suppression de votre compte en nous écrivant sur WhatsApp. La suppression d'un compte efface les informations qui s'y rattachent.</p>
+    <h2 id="notifications">Notifications et copie corrigée du mois</h2>
+    <p>Si vous activez les notifications dans l'espace abonnés, votre navigateur nous remet une adresse technique d'envoi, propre à cet appareil, que nous gardons pour vous prévenir de la sortie des vidéos du jour. La notification passe par le service de votre navigateur (Google, Apple ou Mozilla, selon l'appareil), qui ne reçoit que son texte. Vous pouvez les désactiver à tout moment dans l'espace ou dans les réglages du navigateur ; l'adresse est alors effacée.</p>
+    <p>Si vous déposez une copie pour la correction du mois, nous gardons son texte ou ses fichiers (photos ou PDF), le sujet traité, puis la note et la correction, dans un dossier réservé à votre compte. Seuls vous et le correcteur y avez accès. Ils sont effacés avec votre compte.</p>
+
+    <h2 id="suppression">Durée de conservation et suppression du compte</h2>
+    <p>Les informations de votre compte sont gardées tant que le compte existe. Vous pouvez demander à tout moment la correction de vos informations, sur WhatsApp ou dans la rubrique « Mon compte », et la suppression de votre compte, par le bouton « Supprimer mon compte » de cette même rubrique ou sur WhatsApp. La suppression est faite au plus tard 30 jours après la demande, et vous pouvez l'annuler jusque-là.</p>
+    <p>La suppression efface votre compte et tout ce qui s'y rattache : profil, connexions, lectures, progression, téléchargements, copies, notifications et e-mails envoyés. Seuls les dates, montants et moyens de vos paiements sont gardés pour notre comptabilité, sans votre nom, sans vos coordonnées et sans aucun identifiant. Un abonnement en cours prend fin avec le compte et n'est pas remboursé, comme le prévoient les conditions de vente.</p>
 
     <h2 id="reseaux-sociaux">Réseaux sociaux (Facebook et TikTok)</h2>
     <p>Nous publions nos vidéos et nos annonces sur nos propres pages Facebook et TikTok, par les interfaces officielles de ces services (Graph API de Meta, Login Kit et Content Posting API de TikTok). Ces publications partent de notre espace d'administration, à l'heure que nous avons programmée.</p>
@@ -1888,14 +1895,14 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2 id="credits">Crédits</h2>
     <p>Les polices Source Serif 4 et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
 
-    <p class="legal-date">Mise à jour en octobre 2026.</p>
+    <p class="legal-date">Mise à jour en novembre 2026.</p>
   </div>
 </section>
 
 ${contactCTA(prefix)}`;
   write("mentions-legales/index.html", page({
     prefix, url, body,
-    title: "Mentions légales et données personnelles",
+    title: "Mentions légales et politique de confidentialité",
     description: "Éditeur, hébergement, propriété intellectuelle et données personnelles du site des Cours Sésame et SAJ, éditeur indépendant d'ouvrages pour les concours.",
     ld: [breadcrumb([["Accueil", SITE], ["Mentions légales", url]])]
   }));

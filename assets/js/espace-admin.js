@@ -76,6 +76,8 @@
   // Jours restants (aujourd'hui compris) ; pendant une suspension, jours gardés en réserve
   // Accès offert (sans VIP) : copie du mois et ouvrages, sauf ceux réservés au VIP (table acces_particuliers)
   let accesOfferts = new Map();
+  // Demandes de suppression de compte envoyées par les abonnés (« Mon compte »), à exécuter sous 30 jours
+  let suppressions = [];
   const accesOffert = a => { const x = accesOfferts.get(a.user_id); return x && (!x.jusqu_au || x.jusqu_au >= auj()) ? x : null; };
   const boutonOffert = a => estVipAbonne(a) ? "" : accesOffert(a)
     ? `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-offert" title="Copie du mois et ouvrages, sauf ceux réservés au VIP${accesOffert(a).jusqu_au ? `, jusqu'au ${dateFr(accesOffert(a).jusqu_au)}` : ""}">Retirer l'accès offert</button>`
@@ -234,6 +236,7 @@
     if (err) throw err;
     abonnes = a.data; contenus = c.data;
     try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
+    try { const r = await client.from("demandes_suppression").select("id, user_id, cree_le, motif").eq("statut", "en_attente").order("cree_le"); suppressions = r.error ? [] : r.data; } catch (e) { suppressions = []; }
     // Périodes VIP (admin_periodes_vip) : marque vip sur chaque paiement
     const vips = new Set((pvip.data || []).map(x => x.id));
     paiements = p.data.map(x => Object.assign(x, { vip: vips.has(x.id) }));
@@ -648,7 +651,7 @@
   }
   // Quatre rubriques, chacune avec ses onglets ; le nombre entre parenthèses signale ce qui attend une action
   const GROUPES = () => [
-    ["abonnes", "Abonnés", [["direct", "En direct"], ["abonnes", `Abonnés (${abonnes.length})`], ["demandes", `Demandes${demandesEnAttente().length ? ` (${demandesEnAttente().length})` : ""}`],
+    ["abonnes", "Abonnés", [["direct", "En direct"], ["abonnes", `Abonnés (${abonnes.length})`], ["demandes", `Demandes${demandesEnAttente().length + suppressions.length ? ` (${demandesEnAttente().length + suppressions.length})` : ""}`],
       ["relances", `Relances${nbRelances() ? ` (${nbRelances()})` : ""}`], ["paiements", "Paiements"], ["commandes", `Commandes${commandesATraiter() ? ` (${commandesATraiter()})` : ""}`]], demandesEnAttente().length + nbRelances() + commandesATraiter()],
     ["contenus", "Contenus", [["contenus", `Contenus (${contenus.length})`], ["copies", `Copies VIP${copiesACorriger().length ? ` (${copiesACorriger().length})` : ""}`], ["blancs", "Concours blancs"], ["telechargements", "Téléchargements"]], copiesACorriger().length],
     ["communication", "Communication", [["emails", "E-mails"], ["tiktok", "TikTok"], ["agent", "Agent"]], 0],
@@ -709,6 +712,13 @@
     const att = demandesEnAttente(), autres = demandes.filter(d => d.statut !== "en_attente");
     const nomStatut = { validee: ["actif", "Validée"], refusee: ["partage", "Refusée"] };
     return `<p class="ad-note">Les abonnés envoient leur demande depuis leur espace, avec la formule choisie et la référence de leur paiement Mobile Money. Vérifiez le paiement dans votre application avant de valider. Une demande est marquée « Validée » dès qu'une période d'abonnement est enregistrée pour le compte.</p>
+      ${suppressions.length ? `<section class="ad-bloc"><h3>Suppressions de compte demandées <span class="n">${suppressions.length}</span></h3>
+        <p class="ad-note">L'abonné a demandé, depuis « Mon compte », la suppression de son compte. La politique de confidentialité promet de la faire au plus tard 30 jours après la demande. La suppression efface le compte, le profil, les lectures, la progression et les copies du mois ; les paiements sont gardés pour la comptabilité, sans nom ni coordonnées.</p>
+        <div class="ad-liste">${suppressions.map(x => { const a = abonnes.find(y => y.user_id === x.user_id); const limite = new Date(new Date(x.cree_le).getTime() + 30 * 864e5).toISOString().slice(0, 10); return `<article class="ad-ligne">
+          <div class="ad-ident"><div class="ad-nom"><b>${a ? `${esc(a.prenom)} ${esc(a.nom)}` : "Compte"}</b> <span class="ad-badge ad-ecart">À supprimer avant le ${dateFr(limite)}</span></div>
+          <small>Demande du ${dateFr(String(x.cree_le).slice(0, 10))}${a ? ` · ${esc(a.email || "")} · ${esc(a.telephone || "")}` : ""}${x.motif ? ` · motif : ${esc(x.motif)}` : ""}</small></div>
+          <div class="ad-actions"><button class="btn btn-ghost btn-sm ad-danger" type="button" data-action="suppression-executer" data-uid="${esc(x.user_id)}">Supprimer le compte</button></div>
+        </article>`; }).join("")}</div></section>` : ""}
       <section class="ad-bloc"><h3>En attente <span class="n">${att.length}</span></h3>${att.length ? `<div class="ad-liste">${att.map(ligneDemande).join("")}</div>` : `<p class="ea-vide">Aucune demande en attente.</p>`}</section>
       <section class="ad-bloc"><h3>Traitées <span class="n">${autres.length}</span></h3>${autres.length ? `<div class="ad-tableau" role="region" aria-label="Demandes traitées" tabindex="0"><table>
         <thead><tr><th>Envoyée le</th><th>Abonné</th><th>Demande</th><th>État</th><th>Traitée le</th></tr></thead>
@@ -2056,6 +2066,21 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (b.dataset.periodev) { periodeVentes = Number(b.dataset.periodev); entonnoir = null; $("#adPanneau").innerHTML = panneauVentes(); return; }
     const act = b.dataset.action;
     if (act && act.startsWith("tiktok-")) { await actionTiktok(act, b); return; }
+    if (act === "suppression-executer") {
+      const uid = b.dataset.uid, a = abonnes.find(y => y.user_id === uid);
+      if (!confirm(`Supprimer définitivement le compte${a ? ` de ${a.prenom} ${a.nom}` : ""}, à sa demande ?\n\nLe compte, le profil, les lectures, la progression et les copies du mois sont effacés. Les paiements sont gardés pour la comptabilité, sans nom. Cette action est irréversible.`)) return;
+      b.disabled = true;
+      // Fichiers des copies du mois (dossier copies/<abonné>/), effacés par l'interface de stockage avant le compte
+      try {
+        const { data: f } = await client.storage.from("exclusif").list(`copies/${uid}`, { limit: 1000 });
+        if (f && f.length) await client.storage.from("exclusif").remove(f.map(x => `copies/${uid}/${x.name}`));
+      } catch (e) { /* aucun fichier */ }
+      const { error } = await client.rpc("admin_supprimer_compte_demande", { p_user: uid });
+      b.disabled = false;
+      if (error) return toast(messageErreur(error));
+      recharger("Compte supprimé à la demande de l'abonné.");
+      return;
+    }
     if (act === "sortir") { debrancherDirect(); await client.auth.signOut(); connexion(); return; }
     if (act === "masquer-retour") { retourAFaire = ""; redessiner(); return; }
     if (act === "essai-basculer" || act === "essai-terminer") {
