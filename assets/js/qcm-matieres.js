@@ -271,7 +271,7 @@ const QCM_MATIERES = [
   "slug": "culture-generale", "titre": "QCM de culture générale", "nom": "Culture générale", "concours": ["infj","greffe","penitentiaire","eppjej","ena"],
   "intro": "Indépendance, symboles de la République, grandes organisations africaines et internationales : dix questions de culture générale pour les concours ivoiriens. Chaque réponse renvoie à sa source.",
   "approfondir": "L'épreuve de culture générale se prépare surtout avec le sujet d'ordre général (SOG) : méthode, sujets corrigés et repères.",
-  "ouvrages": ["Le Résumé de SOG aux Concours Administratifs", "Les Annales des Anciens Sujets Corrigés de SOG aux Concours Administratifs"],
+  "ouvrages": ["Le Résumé de SOG aux Concours Administratifs, Édition 2027", "Les Annales des Anciens Sujets Corrigés de SOG aux Concours Administratifs"],
   "sources": [
     {"nom": "APA News : le 7 août 1960, proclamation de l'indépendance", "url": "https://fr.apanews.net/news/cote-divoire-le-7-aout-1960-proclamation-de-lindependance/"},
     {"nom": "Wikipédia : Yamoussoukro", "url": "https://fr.wikipedia.org/wiki/Yamoussoukro"},
