@@ -8716,5 +8716,1378 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 315,
+  "slug": "315-la-non-retroactivite-de-la-loi-le-deni-de-justice-et-l-ordre-public",
+  "titre": "La non-rétroactivité de la loi, le déni de justice et l'ordre public",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 2, 4, 5 et 6.",
+  "essentiel": [
+   "Le titre préliminaire du Code civil pose quatre règles de base : la loi ne dispose que pour l'avenir, le juge doit juger même si la loi se tait, il ne peut pas statuer par voie générale, et les conventions ne peuvent déroger à l'ordre public et aux bonnes moeurs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La non-rétroactivité (article 2)",
+   "L'obligation de juger (article 4)",
+   "L'interdiction des arrêts de règlement (article 5)",
+   "L'ordre public et les bonnes moeurs (article 6)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 316,
+  "slug": "316-la-classification-des-contrats",
+  "titre": "La classification des contrats",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1101 à 1107.",
+  "essentiel": [
+   "Le Code civil définit le contrat comme une convention créatrice d'obligations et le classe selon la réciprocité des engagements (synallagmatique ou unilatéral), l'équivalence des prestations (commutatif ou aléatoire) et la présence d'une contrepartie (onéreux ou de bienfaisance)."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La définition (article 1101)",
+   "Les classifications du Code",
+   "Les intérêts pratiques",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 317,
+  "slug": "317-la-capacite-de-contracter-et-l-objet-du-contrat",
+  "titre": "La capacité de contracter et l'objet du contrat",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1123 et 1126 à 1130.",
+  "essentiel": [
+   "La capacité est la règle et l'incapacité l'exception légale ; l'objet du contrat doit exister ou pouvoir exister, être dans le commerce et être déterminé au moins quant à son espèce."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La capacité (article 1123)",
+   "L'objet",
+   "La limite des choses futures",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 318,
+  "slug": "318-la-cause-de-l-obligation",
+  "titre": "La cause de l'obligation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1108 et 1131 à 1133.",
+  "essentiel": [
+   "L'obligation doit avoir une cause, et une cause licite : sans cause, sur fausse cause ou sur cause illicite, elle ne peut produire aucun effet, même si la cause n'est pas exprimée dans l'acte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois vices de la cause (article 1131)",
+   "La double fonction enseignée",
+   "La preuve (article 1132)",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 319,
+  "slug": "319-le-porte-fort-et-la-stipulation-pour-autrui",
+  "titre": "Le porte-fort et la stipulation pour autrui",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1119 à 1122 et 1165.",
+  "essentiel": [
+   "On ne s'engage en principe que pour soi-même, mais le Code civil admet deux techniques qui font intervenir un tiers : la promesse de porte-fort, qui engage seulement le promettant, et la stipulation pour autrui, qui fait naître un droit au profit du tiers."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La promesse de porte-fort (article 1120)",
+   "La stipulation pour autrui (article 1121)",
+   "Le lien avec l'effet relatif",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 320,
+  "slug": "320-la-force-obligatoire-du-contrat-et-la-bonne-foi",
+  "titre": "La force obligatoire du contrat et la bonne foi",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1134 et 1135.",
+  "essentiel": [
+   "Le contrat légalement formé tient lieu de loi aux parties : il ne peut être révoqué que d'un commun accord ou pour une cause légale, il doit être exécuté de bonne foi et il oblige à toutes les suites que l'équité, l'usage ou la loi y attachent."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La force obligatoire (alinéa 1er)",
+   "L'irrévocabilité unilatérale (alinéa 2)",
+   "La bonne foi (alinéa 3)",
+   "Les suites du contrat (article 1135)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 321,
+  "slug": "321-l-effet-relatif-des-contrats-et-l-action-oblique",
+  "titre": "L'effet relatif des contrats et l'action oblique",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1121, 1122, 1165 et 1166.",
+  "essentiel": [
+   "Le contrat ne crée de droits et d'obligations qu'entre les parties et leurs ayants cause, sauf la stipulation pour autrui ; mais le créancier peut, par l'action oblique, exercer les droits que son débiteur néglige d'exercer."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Qui est lié par le contrat ?",
+   "Effet relatif et opposabilité",
+   "L'action oblique (article 1166)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 322,
+  "slug": "322-l-obligation-de-donner-le-transfert-de-propriete-et-les-risques",
+  "titre": "L'obligation de donner, le transfert de propriété et les risques",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1136 à 1138, 1141 et 1583.",
+  "essentiel": [
+   "L'obligation de donner rend le créancier propriétaire par le seul consentement, et la chose est à ses risques dès ce moment, sauf si le débiteur est en demeure de la livrer ; entre deux acquéreurs successifs d'un meuble, celui qui est mis en possession de bonne foi l'emporte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le transfert solo consensu",
+   "Les obligations du débiteur",
+   "Les risques : res perit domino",
+   "Le conflit entre acquéreurs d'un meuble (article 1141)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 323,
+  "slug": "323-l-execution-des-obligations-de-faire-et-de-ne-pas-faire",
+  "titre": "L'exécution des obligations de faire et de ne pas faire",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1142 à 1145.",
+  "essentiel": [
+   "L'inexécution d'une obligation de faire ou de ne pas faire se résout en principe en dommages-intérêts, mais le créancier peut obtenir la destruction de ce qui a été fait en violation de l'engagement ou se faire autoriser à exécuter lui-même aux frais du débiteur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le principe (article 1142)",
+   "Les tempéraments",
+   "La portée",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 324,
+  "slug": "324-la-mise-en-demeure-la-cause-etrangere-et-la-perte-de-la-chose",
+  "titre": "La mise en demeure, la cause étrangère et la perte de la chose",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1139, 1146 à 1148 et 1302.",
+  "essentiel": [
+   "Le débiteur qui n'exécute pas doit des dommages-intérêts, après mise en demeure, sauf s'il prouve que l'inexécution provient d'une cause étrangère qui ne peut lui être imputée, comme la force majeure ou le cas fortuit ; la perte fortuite du corps certain éteint l'obligation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La mise en demeure",
+   "La cause étrangère (articles 1147 et 1148)",
+   "La perte de la chose due (article 1302)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 325,
+  "slug": "325-les-dommages-interets-contractuels",
+  "titre": "Les dommages-intérêts contractuels",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1146, 1149 à 1151, 1154 et 1155.",
+  "essentiel": [
+   "Les dommages-intérêts contractuels réparent la perte subie et le gain manqué, mais seulement dans la limite du dommage prévisible lors du contrat, sauf dol du débiteur, et toujours dans la limite du dommage direct."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments du préjudice (article 1149)",
+   "Les limites",
+   "La condition préalable",
+   "Les intérêts des intérêts (article 1154)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 326,
+  "slug": "326-la-clause-penale",
+  "titre": "La clause pénale",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1226 à 1230.",
+  "essentiel": [
+   "La clause pénale fixe à l'avance la somme due en cas d'inexécution ; accessoire de l'obligation principale, elle tient lieu de dommages-intérêts et n'est encourue qu'après mise en demeure."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La nature de la clause",
+   "Le régime",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 327,
+  "slug": "327-l-interpretation-des-conventions",
+  "titre": "L'interprétation des conventions",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1156 à 1164 et 1602.",
+  "essentiel": [
+   "Le juge interprète le contrat en recherchant la commune intention des parties plutôt que le sens littéral des termes, à l'aide de directives données par le Code ; dans le doute, la convention s'interprète en faveur de celui qui s'oblige."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les directives d'interprétation",
+   "La règle spéciale de la vente",
+   "Le rôle du juge",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 328,
+  "slug": "328-l-obligation-conditionnelle",
+  "titre": "L'obligation conditionnelle",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1168 à 1178.",
+  "essentiel": [
+   "L'obligation est conditionnelle lorsqu'elle dépend d'un événement futur et incertain ; la condition doit être possible et licite, ne pas dépendre de la seule volonté du débiteur, et elle est réputée accomplie quand le débiteur en a empêché la réalisation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les classifications",
+   "Les conditions interdites",
+   "L'accomplissement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 329,
+  "slug": "329-les-effets-de-la-condition-suspensive-et-de-la-condition-resolutoire",
+  "titre": "Les effets de la condition suspensive et de la condition résolutoire",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1179 à 1183.",
+  "essentiel": [
+   "La condition accomplie rétroagit au jour du contrat ; pendant l'attente, le créancier peut faire des actes conservatoires et, sous condition suspensive, les risques restent au débiteur, tandis que la condition résolutoire, une fois réalisée, efface l'obligation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La condition suspensive (articles 1181 et 1182)",
+   "La condition résolutoire (article 1183)",
+   "La rétroactivité (article 1179)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 330,
+  "slug": "330-la-resolution-judiciaire-du-contrat-synallagmatique",
+  "titre": "La résolution judiciaire du contrat synallagmatique",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1184, 1610, 1654 à 1657.",
+  "essentiel": [
+   "Dans les contrats synallagmatiques, la partie victime de l'inexécution peut choisir entre l'exécution forcée et la résolution avec dommages-intérêts, mais la résolution doit être demandée en justice et le juge peut accorder un délai au débiteur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Les pouvoirs du juge",
+   "Les effets",
+   "Les applications dans la vente",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 331,
+  "slug": "331-le-terme",
+  "titre": "Le terme",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1185 à 1188, 1899 à 1901.",
+  "essentiel": [
+   "Le terme est un événement futur et certain qui retarde l'exécution de l'obligation sans en suspendre l'existence ; il est présumé stipulé en faveur du débiteur, qui en perd le bénéfice en cas de faillite ou de diminution des sûretés."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Terme et condition",
+   "Le bénéficiaire du terme (article 1187)",
+   "La déchéance du terme (article 1188)",
+   "Le terme dans le prêt",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 332,
+  "slug": "332-la-solidarite-entre-creanciers-et-entre-debiteurs",
+  "titre": "La solidarité entre créanciers et entre débiteurs",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1197 à 1208.",
+  "essentiel": [
+   "La solidarité permet à chaque créancier d'exiger le tout ou oblige chaque débiteur à payer le tout ; elle ne se présume pas et doit être stipulée expressément, sauf texte de loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La solidarité active (articles 1197 à 1199)",
+   "La solidarité passive : l'obligation à la dette",
+   "Les exceptions opposables (article 1208)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 333,
+  "slug": "333-la-contribution-a-la-dette-entre-codebiteurs-solidaires",
+  "titre": "La contribution à la dette entre codébiteurs solidaires",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1210 à 1216 et 1251.",
+  "essentiel": [
+   "Entre eux, les codébiteurs solidaires ne sont tenus que pour leur part : celui qui a payé le tout recourt contre chacun pour sa part, et la part d'un insolvable se répartit entre tous les autres."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Obligation et contribution",
+   "Le recours du solvens",
+   "La renonciation du créancier à la solidarité",
+   "L'affaire d'un seul (article 1216)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 334,
+  "slug": "334-le-paiement-ses-auteurs-et-ses-destinataires",
+  "titre": "Le paiement, ses auteurs et ses destinataires",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1234 à 1242.",
+  "essentiel": [
+   "Le paiement, premier mode d'extinction des obligations, peut être fait par toute personne intéressée et même par un tiers, mais il doit être fait au créancier ou à son représentant, sauf paiement de bonne foi au possesseur de la créance."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les modes d'extinction (article 1234)",
+   "Qui peut payer ?",
+   "À qui payer ?",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 335,
+  "slug": "335-l-objet-et-l-imputation-du-paiement",
+  "titre": "L'objet et l'imputation du paiement",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1243, 1245, 1246, 1248 et 1253 à 1256.",
+  "essentiel": [
+   "Le débiteur doit payer exactement ce qui est dû, et à ses frais ; lorsqu'il a plusieurs dettes, il choisit celle qu'il acquitte, sous réserve des règles d'imputation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'objet du paiement",
+   "L'imputation des paiements",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 336,
+  "slug": "336-le-paiement-avec-subrogation",
+  "titre": "Le paiement avec subrogation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1249 à 1252.",
+  "essentiel": [
+   "La subrogation transmet au tiers qui paie la créance du créancier payé avec ses accessoires ; elle est conventionnelle, consentie par le créancier ou par le débiteur, ou légale dans les cas prévus par la loi, et ne peut nuire au créancier payé en partie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La subrogation conventionnelle (article 1250)",
+   "La subrogation légale (article 1251)",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 337,
+  "slug": "337-la-novation-et-la-delegation",
+  "titre": "La novation et la délégation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1271 à 1281.",
+  "essentiel": [
+   "La novation éteint une obligation en la remplaçant par une nouvelle, par changement de dette, de débiteur ou de créancier ; elle ne se présume pas, et la délégation n'emporte novation que si le créancier décharge expressément le délégant."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions de la novation",
+   "Les effets",
+   "La délégation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 338,
+  "slug": "338-la-remise-de-dette-et-la-confusion",
+  "titre": "La remise de dette et la confusion",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1282 à 1288, 1300 et 1301.",
+  "essentiel": [
+   "La remise de dette est la renonciation conventionnelle du créancier à sa créance, que la remise volontaire du titre fait présumer ; la confusion éteint la dette lorsque les qualités de créancier et de débiteur se réunissent sur la même personne."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La preuve de la remise",
+   "Les effets à l'égard des coobligés",
+   "La confusion (articles 1300 et 1301)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 339,
+  "slug": "339-la-compensation",
+  "titre": "La compensation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1289 à 1299.",
+  "essentiel": [
+   "Lorsque deux personnes sont réciproquement débitrices, leurs dettes fongibles, liquides et exigibles s'éteignent de plein droit jusqu'à concurrence de la plus faible, sauf exceptions légales et sans préjudice des droits acquis aux tiers."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions de la compensation légale",
+   "Les dettes exclues (article 1293)",
+   "Les effets et les tiers",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 340,
+  "slug": "340-les-offres-reelles-et-la-consignation",
+  "titre": "Les offres réelles et la consignation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1257 à 1264.",
+  "essentiel": [
+   "Le débiteur dont le créancier refuse le paiement peut se libérer en lui faisant des offres réelles, par un officier ministériel, puis en consignant la somme ou la chose : les offres valables suivies de consignation tiennent lieu de paiement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions de validité des offres (article 1258)",
+   "La consignation (article 1259)",
+   "Le retrait",
+   "Le corps certain (article 1264)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 341,
+  "slug": "341-l-action-en-nullite-ou-en-rescision-des-conventions",
+  "titre": "L'action en nullité ou en rescision des conventions",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1117, 1118, 1304 (alinéa 1er), 1311 à 1313.",
+  "essentiel": [
+   "La convention viciée n'est pas nulle de plein droit : elle donne lieu à une action en nullité ou en rescision, qui dure dix ans sauf texte particulier, et la lésion ne vicie les conventions des majeurs que dans les cas prévus par la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Nullité et rescision",
+   "Nullité relative et nullité absolue (doctrine)",
+   "Le délai de dix ans (article 1304)",
+   "La lésion",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 342,
+  "slug": "342-la-charge-de-la-preuve-et-l-acte-authentique",
+  "titre": "La charge de la preuve et l'acte authentique",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1315, 1317 à 1321.",
+  "essentiel": [
+   "Celui qui réclame l'exécution d'une obligation doit la prouver et celui qui se prétend libéré doit prouver le fait libératoire ; l'acte authentique, reçu par un officier public compétent, fait pleine foi entre les parties jusqu'à inscription de faux."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La charge de la preuve (article 1315)",
+   "L'acte authentique",
+   "La force probante",
+   "La contre-lettre (article 1321)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 343,
+  "slug": "343-l-acte-sous-seing-prive",
+  "titre": "L'acte sous seing privé",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1322 à 1328.",
+  "essentiel": [
+   "L'acte sous seing privé reconnu a, entre les parties, la même foi que l'acte authentique, mais il obéit à des formalités propres (double original, mention manuscrite) et n'a date certaine contre les tiers que par l'enregistrement, le décès d'un signataire ou sa constatation dans un acte public."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La seule condition générale : la signature",
+   "Les formalités spéciales",
+   "La reconnaissance d'écriture",
+   "La date à l'égard des tiers (article 1328)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 344,
+  "slug": "344-les-presomptions-et-l-autorite-de-la-chose-jugee",
+  "titre": "Les présomptions et l'autorité de la chose jugée",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1349 à 1353.",
+  "essentiel": [
+   "Les présomptions sont des conséquences tirées d'un fait connu à un fait inconnu ; légales, elles dispensent de preuve celui qui en bénéficie, et l'autorité de la chose jugée, présomption légale, suppose une triple identité d'objet, de cause et de parties."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les présomptions légales (articles 1350 et 1352)",
+   "Les présomptions du fait de l'homme (article 1353)",
+   "L'autorité de la chose jugée (article 1351)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 345,
+  "slug": "345-l-aveu-et-le-serment",
+  "titre": "L'aveu et le serment",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1354 à 1369.",
+  "essentiel": [
+   "L'aveu judiciaire fait pleine foi contre son auteur, ne peut être divisé ni révoqué sauf erreur de fait ; le serment décisoire, déféré par une partie, tranche le litige, tandis que le serment supplétoire, déféré par le juge, complète une preuve imparfaite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'aveu",
+   "Le serment décisoire",
+   "Le serment déféré d'office",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 346,
+  "slug": "346-la-gestion-d-affaires",
+  "titre": "La gestion d'affaires",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1370 à 1375.",
+  "essentiel": [
+   "Celui qui gère volontairement l'affaire d'autrui sans mandat doit la continuer et l'achever avec les soins d'un bon père de famille ; en retour, le maître dont l'affaire a été bien administrée doit exécuter ses engagements et le rembourser de ses dépenses utiles ou nécessaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions enseignées",
+   "Les obligations du gérant",
+   "Les obligations du maître (article 1375)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 347,
+  "slug": "347-la-responsabilite-du-fait-des-choses",
+  "titre": "La responsabilité du fait des choses",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1384, alinéa 1er, 1385 et 1386.",
+  "essentiel": [
+   "On est responsable du dommage causé par les choses que l'on a sous sa garde : de ce texte de principe, la jurisprudence a tiré une responsabilité sans preuve de faute, dont le gardien ne s'exonère que par une cause étrangère."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions (construction jurisprudentielle enseignée)",
+   "Le régime",
+   "Les régimes spéciaux",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 348,
+  "slug": "348-la-responsabilite-du-fait-des-animaux-et-de-la-ruine-des-batiments",
+  "titre": "La responsabilité du fait des animaux et de la ruine des bâtiments",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1385 et 1386.",
+  "essentiel": [
+   "Le propriétaire ou l'utilisateur d'un animal répond du dommage qu'il cause, même égaré ou échappé ; le propriétaire d'un bâtiment répond du dommage causé par sa ruine due au défaut d'entretien ou au vice de construction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le fait des animaux (article 1385)",
+   "La ruine des bâtiments (article 1386)",
+   "Articulation avec l'article 1384",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 349,
+  "slug": "349-la-formation-de-la-vente-la-promesse-de-vente-et-les-arrhes",
+  "titre": "La formation de la vente, la promesse de vente et les arrhes",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1582 à 1593.",
+  "essentiel": [
+   "La vente est parfaite et la propriété transférée dès l'accord sur la chose et le prix, même sans livraison ni paiement ; la promesse réciproque de vente vaut vente, et les arrhes permettent à chacun de se dédire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments essentiels",
+   "Les ventes particulières",
+   "Les arrhes (article 1590)",
+   "Les frais (article 1593)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 350,
+  "slug": "350-l-obligation-de-delivrance-du-vendeur",
+  "titre": "L'obligation de délivrance du vendeur",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1602 à 1615.",
+  "essentiel": [
+   "Le vendeur doit délivrer la chose, c'est-à-dire la mettre en la puissance et possession de l'acheteur, au lieu et au temps convenus, dans son état au jour de la vente et avec ses accessoires ; à défaut, l'acheteur peut demander la résolution ou la mise en possession."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les modes de délivrance",
+   "Le lieu, les frais et l'état",
+   "Le droit de rétention du vendeur",
+   "Les sanctions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 351,
+  "slug": "351-la-garantie-d-eviction",
+  "titre": "La garantie d'éviction",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1625 à 1630.",
+  "essentiel": [
+   "Le vendeur garantit de plein droit à l'acheteur la possession paisible de la chose contre les troubles de droit des tiers et contre son propre fait ; les parties peuvent aménager cette garantie, mais jamais écarter la garantie du fait personnel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux objets de la garantie (article 1625)",
+   "La garantie du fait personnel",
+   "La garantie du fait des tiers",
+   "Les clauses sur la garantie",
+   "Les droits de l'acheteur évincé (article 1630)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 352,
+  "slug": "352-la-garantie-des-vices-caches",
+  "titre": "La garantie des vices cachés",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1641 à 1647 et 1649.",
+  "essentiel": [
+   "Le vendeur garantit les défauts cachés qui rendent la chose impropre à son usage ou en diminuent fortement l'usage ; l'acheteur choisit entre l'action rédhibitoire et l'action estimatoire, et le vendeur de mauvaise foi doit en outre tous les dommages-intérêts."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "Les actions (article 1644)",
+   "L'étendue de la garantie selon la bonne foi",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 353,
+  "slug": "353-les-obligations-de-l-acheteur",
+  "titre": "Les obligations de l'acheteur",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1650 à 1657.",
+  "essentiel": [
+   "L'acheteur doit payer le prix au jour et au lieu convenus, ou à défaut au lieu et au temps de la délivrance, en devant les intérêts dans les cas prévus ; à défaut de paiement, le vendeur peut demander la résolution de la vente."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les intérêts du prix (article 1652)",
+   "La suspension du paiement (article 1653)",
+   "La résolution pour défaut de paiement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 354,
+  "slug": "354-la-rescision-de-la-vente-d-immeuble-pour-lesion",
+  "titre": "La rescision de la vente d'immeuble pour lésion",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1674 à 1684.",
+  "essentiel": [
+   "Le vendeur d'un immeuble lésé de plus de sept douzièmes peut demander la rescision de la vente, même s'il y a renoncé dans le contrat ; la lésion est prouvée par trois experts, et l'acheteur peut garder le bien en payant un supplément de prix."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "La preuve",
+   "Les effets",
+   "Le calcul",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 355,
+  "slug": "355-le-mandat-sa-formation-et-les-obligations-du-mandataire",
+  "titre": "Le mandat, sa formation et les obligations du mandataire",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1984 à 1997.",
+  "essentiel": [
+   "Le mandat est le contrat par lequel le mandant donne au mandataire le pouvoir d'agir pour lui et en son nom ; gratuit sauf convention, il oblige le mandataire à exécuter sa mission dans les limites de ses pouvoirs, à répondre de ses fautes et à rendre compte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La formation",
+   "L'étendue des pouvoirs",
+   "Les obligations du mandataire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 356,
+  "slug": "356-les-obligations-du-mandant-et-la-fin-du-mandat",
+  "titre": "Les obligations du mandant et la fin du mandat",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1998 à 2010.",
+  "essentiel": [
+   "Le mandant exécute les engagements pris dans la limite des pouvoirs conférés, rembourse et indemnise le mandataire ; le mandat prend fin par révocation, renonciation, décès, tutelle ou déconfiture, mais les tiers de bonne foi sont protégés."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les obligations du mandant",
+   "Les causes de fin (article 2003)",
+   "La protection des tiers et du mandataire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 357,
+  "slug": "357-le-pret-a-usage-ou-commodat",
+  "titre": "Le prêt à usage ou commodat",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1874 à 1891.",
+  "essentiel": [
+   "Le commodat est le prêt gratuit d'une chose non consomptible, que l'emprunteur doit conserver en bon père de famille, utiliser selon sa destination et rendre ; le prêteur en reste propriétaire et ne peut la reprendre avant le terme, sauf besoin pressant et imprévu."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les caractères",
+   "Les obligations de l'emprunteur",
+   "Les obligations du prêteur",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 358,
+  "slug": "358-le-pret-de-consommation",
+  "titre": "Le prêt de consommation",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1892 à 1903 et 1905.",
+  "essentiel": [
+   "Le prêt de consommation transfère à l'emprunteur la propriété de choses consomptibles, à charge d'en rendre autant de même espèce et qualité ; le prêt d'argent oblige à rendre la somme numérique énoncée, et des intérêts peuvent être stipulés."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les caractères",
+   "Le nominalisme monétaire (article 1895)",
+   "Le terme de la restitution",
+   "Les intérêts",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 359,
+  "slug": "359-le-depot",
+  "titre": "Le dépôt",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 1915 à 1922, 1925 à 1939, 1942 à 1949 et 1951.",
+  "essentiel": [
+   "Le dépôt est le contrat par lequel on reçoit la chose mobilière d'autrui à charge de la garder et de la restituer en nature ; essentiellement gratuit, il oblige le dépositaire à la garder comme ses propres biens et à la rendre dès que le déposant la réclame."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les caractères",
+   "Les obligations du dépositaire",
+   "Les obligations du déposant",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 360,
+  "slug": "360-la-transaction",
+  "titre": "La transaction",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 2044 et 2046 à 2058.",
+  "essentiel": [
+   "La transaction est le contrat écrit par lequel les parties terminent ou préviennent une contestation ; elle a entre elles l'autorité de la chose jugée en dernier ressort et ne peut être attaquée ni pour erreur de droit ni pour lésion."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments",
+   "Le domaine",
+   "Les effets",
+   "Les causes d'annulation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 361,
+  "slug": "361-la-distinction-des-meubles-et-des-immeubles",
+  "titre": "La distinction des meubles et des immeubles",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 516 à 528.",
+  "essentiel": [
+   "Tous les biens sont meubles ou immeubles : immeubles par nature, par destination ou par l'objet auquel ils s'appliquent ; meubles par nature ou par la détermination de la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les immeubles",
+   "Les récoltes (article 520)",
+   "Les conditions de l'immobilisation par destination",
+   "Les meubles",
+   "L'intérêt de la distinction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 362,
+  "slug": "362-le-droit-de-propriete-et-l-accession",
+  "titre": "Le droit de propriété et l'accession",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 544 à 547 et 550 à 553.",
+  "essentiel": [
+   "La propriété est le droit de jouir et de disposer des choses de la manière la plus absolue, dans les limites des lois et règlements ; nul ne peut en être privé que pour utilité publique et contre une juste et préalable indemnité, et elle s'étend par accession à ce que la chose produit et à ce qui s'y unit."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les attributs et les caractères",
+   "L'accession par production",
+   "L'accession par incorporation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 363,
+  "slug": "363-l-usufruit",
+  "titre": "L'usufruit",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 578 à 586, 589, 599, 600 et 617 à 619.",
+  "essentiel": [
+   "L'usufruit est le droit de jouir comme le propriétaire d'une chose appartenant à autrui, à charge d'en conserver la substance ; droit temporaire, il s'éteint notamment par la mort de l'usufruitier, l'arrivée du terme, la consolidation ou le non-usage pendant trente ans."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La constitution",
+   "Les droits de l'usufruitier",
+   "L'obligation préalable (article 600)",
+   "L'extinction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 364,
+  "slug": "364-les-servitudes",
+  "titre": "Les servitudes",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 637 à 640, 646, 686 à 691, 701, 703 à 706.",
+  "essentiel": [
+   "La servitude est une charge imposée à un fonds pour l'utilité d'un fonds appartenant à un autre propriétaire ; elle naît de la situation des lieux, de la loi ou de la convention, et s'éteint notamment par la réunion des deux fonds ou par le non-usage pendant trente ans."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les sources",
+   "Les classifications",
+   "L'acquisition",
+   "L'exercice et l'extinction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 365,
+  "slug": "365-la-possession-la-prescription-acquisitive-et-la-regle-de-l-article-2279",
+  "titre": "La possession, la prescription acquisitive et la règle de l'article 2279",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 2228 à 2240, 2262, 2265, 2267 à 2269 et 2279.",
+  "essentiel": [
+   "La possession utile, continue, paisible, publique, non équivoque et à titre de propriétaire, permet d'acquérir un immeuble par trente ans, ou par dix ou vingt ans avec juste titre et bonne foi ; pour les meubles, la possession vaut titre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La possession",
+   "La précarité",
+   "Les délais pour les immeubles",
+   "Les meubles (article 2279)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 366,
+  "slug": "366-la-prescription-extinctive-son-interruption-et-sa-suspension",
+  "titre": "La prescription extinctive, son interruption et sa suspension",
+  "matiere": "Droit civil",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code civil, articles 2219 à 2225, 2242 à 2251, 2253, 2257, 2260 à 2262.",
+  "essentiel": [
+   "Les actions se prescrivent en principe par trente ans ; le juge ne peut relever d'office la prescription, qui peut être interrompue par une citation en justice, un commandement, une saisie ou une reconnaissance, et suspendue dans les cas prévus par la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les règles générales",
+   "L'interruption",
+   "La suspension",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
