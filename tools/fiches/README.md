@@ -119,6 +119,7 @@ node tools/build.js
 | 141 à 150 | Banqueroute (AUPC) ; Constitution : droits civils et politiques, droits économiques et sociaux, devoirs, État et souveraineté, Président (élection, pouvoirs), vice-Président, Gouvernement, Parlement | 352 à 361 |
 | 151 à 160 | Constitution : domaine de la loi et lois organiques, ordonnances et état de siège, procédure législative, lois de finances, communication et contrôle, traités, Conseil économique et Médiateur, collectivités territoriales et chefferie ; successions : administration et succession vacante, salaire différé et partage d'ascendant | 555 à 564 |
 | 161 à 164 | OHADA : registre du commerce et du crédit mobilier, entreprenant, intermédiaires de commerce (AUDCG) ; saisies conservatoires (AUPSRVE révisé de 2023) | 578 à 581 |
+| 165 à 191 | Pénal spécial : génocide et crimes contre l'humanité, trahison et espionnage, attentat et complot, bandes armées et insurrection, agression et mercenariat, attroupements et manifestations, groupes de combat, cultes et morts, mendicité et charlatanisme, infractions électorales, abus d'autorité, outrages et violences envers les autorités, rébellion, faux témoignage, usurpation de fonctions, infractions par système d'information, homicide involontaire, infanticide, abandon d'enfant, enlèvement de mineur, séquestration, esclavage, dénonciation calomnieuse et secret professionnel, violation de domicile, abandon de famille et bigamie, extorsion et chantage, destructions et incendies | 582 à 608 |
 
 Les fiches 2, 13, 14 et 16 ont été republiées en version 2 (`fiche-NNNN-v2.pdf`) après correction de l'espace des
 milliers dans `rendu.py` : « 3.000.000 » s'affichait « 3 000.000 ».
@@ -130,6 +131,8 @@ présentait l'article 181 issu de la révision de 2020 comme en vigueur, alors q
 La fiche 148 a été republiée en version 2 (`fiche-0148-v2.pdf`, source dans `textes/sources-fiches-0151-0160.pdf`) :
 l'article 79 issu de la révision de 2020 se poursuit sur la page suivante du Journal officiel et applique au
 vice-Président les articles 60 (déclaration de patrimoine) et 61 (incompatibilités), ce que la version 1 omettait.
+
+Les fiches 165 à 191 citent le Code pénal dans le texte d'origine du Journal officiel et ne citent entre guillemets aucun article modifié en 2021 ou 2024 ; ceux-ci sont seulement signalés (262-1, 285, 393, 424-1). Un projet de loi modifiant le Code pénal (viol, mineurs, environnement, orpaillage), adopté en Conseil des ministres le 23 septembre 2026, était en examen à l'Assemblée nationale lors de leur rédaction : ces thèmes ont été laissés de côté.
 
 ## Banque de plans (espace VIP)
 
