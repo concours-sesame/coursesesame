@@ -4685,5 +4685,766 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 165,
+  "slug": "165-genocide-crimes-contre-l-humanite-et-crimes-de-guerre",
+  "titre": "Génocide, crimes contre l'humanité et crimes de guerre",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 136 à 144.",
+  "essentiel": [
+   "Le Code pénal punit de l'emprisonnement à vie le génocide, les crimes contre l'humanité et les crimes de guerre, retient la responsabilité des chefs militaires et des supérieurs hiérarchiques, et écarte pour ces crimes l'amnistie, les circonstances atténuantes, le sursis et la prescription de la peine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le génocide",
+   "Les crimes contre l'humanité",
+   "Les crimes de guerre",
+   "Les règles communes",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 166,
+  "slug": "166-la-trahison-et-l-espionnage",
+  "titre": "La trahison et l'espionnage",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 145 à 148.",
+  "essentiel": [
+   "Les mêmes actes contre la défense nationale constituent la trahison lorsqu'ils sont commis par un Ivoirien ou un militaire au service de la Côte d'Ivoire, et l'espionnage lorsqu'ils sont commis par un étranger ou un apatride ; dans les deux cas, la peine est l'emprisonnement à vie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'auteur, critère de distinction",
+   "Les actes de trahison en tout temps (article 145)",
+   "Les actes de trahison en temps de guerre (article 146)",
+   "La livraison de secrets (article 147)",
+   "La répression",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 167,
+  "slug": "167-l-attentat-et-le-complot-contre-l-autorite-de-l-etat",
+  "titre": "L'attentat et le complot contre l'autorité de l'État",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 162 à 168.",
+  "essentiel": [
+   "L'attentat est l'acte de violence de nature à mettre en péril les institutions de la République, puni de l'emprisonnement à vie ; le complot est la résolution arrêtée entre plusieurs personnes de commettre un attentat, punie plus ou moins sévèrement selon qu'elle a été suivie ou non d'actes préparatoires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'attentat (article 162)",
+   "Le complot et la proposition de complot",
+   "Les autres atteintes à l'autorité de l'État",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 168,
+  "slug": "168-les-bandes-armees-et-le-mouvement-insurrectionnel",
+  "titre": "Les bandes armées et le mouvement insurrectionnel",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 174 à 178.",
+  "essentiel": [
+   "Le Code pénal réprime la participation aux bandes armées formées pour troubler l'État et aux mouvements insurrectionnels, en punissant de l'emprisonnement à vie les chefs, organisateurs et fournisseurs, et de cinq à vingt ans les simples participants."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les bandes armées",
+   "Le mouvement insurrectionnel",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 169,
+  "slug": "169-le-crime-d-agression-et-le-mercenariat",
+  "titre": "Le crime d'agression et le mercenariat",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 169 à 173.",
+  "essentiel": [
+   "Le crime d'agression vise le dirigeant qui planifie ou exécute un emploi de la force armée d'un État contraire à la Charte des Nations Unies ; le mercenariat vise la personne spécialement recrutée qui combat pour un avantage personnel, et celui qui organise un tel recrutement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le crime d'agression",
+   "Le mercenariat",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 170,
+  "slug": "170-attroupements-manifestations-et-troubles-aux-reunions",
+  "titre": "Attroupements, manifestations et troubles aux réunions",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 191 à 202.",
+  "essentiel": [
+   "L'attroupement, rassemblement sur la voie publique armé ou de nature à troubler l'ordre public, peut être dispersé par la force après deux sommations ; la loi punit ceux qui y restent, ceux qui y portent une arme et ceux qui le provoquent, ainsi que l'organisation ou la participation à une manifestation non déclarée ou interdite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'attroupement",
+   "Les manifestations",
+   "Le trouble aux réunions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 171,
+  "slug": "171-les-groupes-de-combat-et-les-mouvements-dissous",
+  "titre": "Les groupes de combat et les mouvements dissous",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 205 à 212.",
+  "essentiel": [
+   "Le Code pénal punit la participation à un groupe de combat, groupement armé et hiérarchisé susceptible de troubler l'ordre public, son organisation, et le maintien ou la reconstitution d'une association dissoute, avec des peines complémentaires obligatoires et une amende pour les personnes morales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du groupe de combat",
+   "Les infractions",
+   "Les peines complémentaires et les personnes morales",
+   "Le recel de malfaiteurs (article 205)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 172,
+  "slug": "172-les-atteintes-a-la-liberte-des-cultes-et-au-respect-des-morts",
+  "titre": "Les atteintes à la liberté des cultes et au respect des morts",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 221 à 225.",
+  "essentiel": [
+   "Le Code pénal protège la liberté de culte contre la contrainte et le trouble, protège le ministre du culte dans l'exercice de son ministère, et punit les atteintes aux cérémonies funéraires, aux sépultures et aux cadavres."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La liberté des cultes",
+   "Le respect des morts",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 173,
+  "slug": "173-mendicite-jeux-illicites-et-charlatanisme",
+  "titre": "Mendicité, jeux illicites et charlatanisme",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 217 à 220 et 234 à 237.",
+  "essentiel": [
+   "Le Code pénal ne punit pas la simple mendicité mais la mendicité habituelle d'une personne capable de travailler accompagnée de menaces ou d'intrusion, la tenue sans autorisation de jeux de hasard ou d'une maison de prêt sur gage, et les pratiques de charlatanisme, sorcellerie ou magie qui troublent l'ordre public ou portent atteinte aux personnes ou aux biens."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La mendicité",
+   "Les jeux illicites et le prêt sur gage",
+   "Le charlatanisme, la sorcellerie ou la magie",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 174,
+  "slug": "174-les-infractions-electorales",
+  "titre": "Les infractions électorales",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 238 à 246.",
+  "essentiel": [
+   "Le Code pénal protège la sincérité du vote, de l'inscription sur les listes jusqu'au dépouillement, et soumet ces infractions à une prescription très courte de trois mois, sans que la condamnation puisse annuler une élection devenue définitive."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les fraudes à l'inscription et au vote (article 238)",
+   "Les fraudes au dépouillement et l'achat de voix",
+   "Les violences et désordres",
+   "Le régime procédural (article 246)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 175,
+  "slug": "175-les-abus-d-autorite-des-agents-publics",
+  "titre": "Les abus d'autorité des agents publics",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, complétée par la loi n° 2024-358 du 11 juin 2024), articles 256 à 262-1.",
+  "essentiel": [
+   "Le Code pénal punit l'agent public qui se concerte contre la loi ou le service public, viole le domicile hors des cas légaux, refuse de juger, use de violences sans motif légitime, emploie la force publique contre la loi ou prolonge ses fonctions après leur cessation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La coalition d'agents publics (article 256)",
+   "Les abus d'autorité contre les particuliers",
+   "Les abus d'autorité contre la chose publique",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 176,
+  "slug": "176-outrages-violences-et-menaces-envers-les-autorites-publiques",
+  "titre": "Outrages, violences et menaces envers les autorités publiques",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 268 à 281.",
+  "essentiel": [
+   "Le Code pénal gradue la répression des outrages, des violences et des menaces selon le rang de la personne visée, protège l'autorité de la justice contre le discrédit et les pressions, et écarte souvent circonstances atténuantes et sursis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les outrages",
+   "L'atteinte à l'autorité de la justice",
+   "Les violences",
+   "Les menaces",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 177,
+  "slug": "177-la-rebellion",
+  "titre": "La rébellion",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, modifiée par la loi n° 2021-893 du 21 décembre 2021), articles 282 à 286.",
+  "essentiel": [
+   "La rébellion est la résistance opposée par menaces, violences ou voies de fait à l'agent public qui exécute la loi, un ordre de l'autorité ou une décision de justice ; elle est aggravée par l'arme et par la réunion."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les peines",
+   "Rébellion et infractions voisines",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 178,
+  "slug": "178-le-faux-temoignage-la-subornation-et-l-entrave-a-la-justice",
+  "titre": "Le faux témoignage, la subornation et l'entrave à la justice",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 324 à 330.",
+  "essentiel": [
+   "Le Code pénal punit le témoin qui altère sciemment la vérité sous serment pour tromper la justice, l'interprète, le traducteur ou l'expert qui trahit sa mission, celui qui les suborne et celui qui entrave la manifestation de la vérité, tout en récompensant la rétractation spontanée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le faux témoignage",
+   "La subornation (article 327)",
+   "Les autres atteintes",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 179,
+  "slug": "179-l-usurpation-de-fonctions-de-titres-et-de-signes-officiels",
+  "titre": "L'usurpation de fonctions, de titres et de signes officiels",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 331 à 334.",
+  "essentiel": [
+   "Le Code pénal punit celui qui s'immisce sans titre dans une fonction publique, celui qui porte publiquement un uniforme, un insigne ou une décoration réglementés sans droit, celui qui fait usage d'un titre professionnel ou d'un diplôme sans en remplir les conditions, et l'agent d'affaires qui exploite une ancienne qualité de magistrat, d'avocat ou d'officier public."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'usurpation de fonctions (article 331)",
+   "Le port illégal de signes officiels (article 332)",
+   "L'usage illégal de titres (article 333)",
+   "L'exploitation d'une ancienne qualité (article 334)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 180,
+  "slug": "180-les-infractions-commises-par-le-biais-d-un-systeme-d-information",
+  "titre": "Les infractions commises par le biais d'un système d'information",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 365 à 376.",
+  "essentiel": [
+   "Le Code pénal consacre un chapitre aux infractions de contenu commises au moyen d'un système d'information : messages racistes, menaces, injures, négationnisme, données troublant l'ordre public, fausses alertes, incitation au suicide, et trahison ou espionnage informatiques."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les atteintes aux personnes",
+   "Les atteintes à l'ordre public",
+   "Trahison et espionnage informatiques",
+   "La qualification délictuelle",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 181,
+  "slug": "181-l-homicide-et-les-blessures-involontaires",
+  "titre": "L'homicide et les blessures involontaires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 392 et 393.",
+  "essentiel": [
+   "L'homicide et les blessures involontaires supposent une faute non intentionnelle (maladresse, imprudence, inattention, négligence ou inobservation des règlements), un dommage à la personne et un lien de causalité ; les blessures ne sont punies par l'article 392 que si l'incapacité totale de travail dépasse six jours."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les peines (article 392)",
+   "La mise en danger d'autrui (article 393)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 182,
+  "slug": "182-l-infanticide-et-les-violences-sur-mineurs-et-incapables",
+  "titre": "L'infanticide et les violences sur mineurs et incapables",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 420 et 421.",
+  "essentiel": [
+   "L'infanticide est le meurtre d'un enfant dans l'année de sa naissance, puni de l'emprisonnement à vie ; les violences ou privations d'aliments ou de soins infligées à un mineur ou à un incapable sont punies selon leurs suites, plus sévèrement encore lorsque l'auteur est un parent ou une personne ayant autorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'infanticide",
+   "Les violences et privations (article 421)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 183,
+  "slug": "183-l-abandon-d-enfant-ou-d-incapable",
+  "titre": "L'abandon d'enfant ou d'incapable",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, complétée par la loi n° 2024-358 du 11 juin 2024), articles 422 à 424-1.",
+  "essentiel": [
+   "Le Code pénal punit l'exposition ou le délaissement d'un mineur de treize ans ou d'un incapable, plus sévèrement dans un lieu solitaire et selon les suites, ainsi que le trafic d'abandon d'enfants dans un esprit de lucre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du délaissement",
+   "L'échelle des peines",
+   "Le trafic d'abandon (article 424)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 184,
+  "slug": "184-l-enlevement-de-mineur-et-la-non-representation-d-enfant",
+  "titre": "L'enlèvement de mineur et la non-représentation d'enfant",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 430 à 433.",
+  "essentiel": [
+   "L'enlèvement d'un mineur est puni plus sévèrement s'il est commis par fraude ou violences, et de l'emprisonnement à vie en cas de rançon ou de mort ; le parent qui ne représente pas l'enfant à celui qui en a la garde judiciaire commet la non-représentation d'enfant."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'enlèvement avec fraude ou violences (article 430)",
+   "L'enlèvement sans fraude ni violence (article 431)",
+   "La non-représentation d'enfant (article 432)",
+   "Le travail dangereux des enfants (article 433)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 185,
+  "slug": "185-l-arrestation-et-la-sequestration-arbitraires",
+  "titre": "L'arrestation et la séquestration arbitraires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 434 à 438 et 440.",
+  "essentiel": [
+   "Arrêter, détenir ou séquestrer une personne sans ordre des autorités légitimes et hors des cas où la loi ordonne de saisir les auteurs d'infractions est puni de cinq à dix ans ; la peine s'élève avec la durée et les circonstances, et diminue si la victime est libérée avant le dixième jour."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les aggravations (article 435)",
+   "L'atténuation (article 436)",
+   "Les infractions voisines",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 186,
+  "slug": "186-la-reduction-en-esclavage",
+  "titre": "La réduction en esclavage",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 441 à 443.",
+  "essentiel": [
+   "La réduction en esclavage consiste à exercer sur une personne un des attributs du droit de propriété ; elle est punie de dix à vingt ans, son exploitation de cinq à quinze ans, et les deux deviennent passibles de l'emprisonnement à vie en présence d'une victime vulnérable ou d'un auteur en position d'autorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La réduction en esclavage (article 441)",
+   "L'exploitation (article 442)",
+   "L'emprisonnement à vie (article 443)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 187,
+  "slug": "187-la-denonciation-calomnieuse-et-la-revelation-du-secret-professionnel",
+  "titre": "La dénonciation calomnieuse et la révélation du secret professionnel",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 446 à 448.",
+  "essentiel": [
+   "La dénonciation calomnieuse punit celui qui dénonce sciemment un fait faux exposant autrui à une sanction ; la révélation du secret professionnel punit le dépositaire d'un secret qui le révèle hors des cas où la loi l'oblige ou l'autorise à dénoncer."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La dénonciation calomnieuse (article 446)",
+   "Le secret professionnel (article 447)",
+   "Le secret de la procédure (article 448)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 188,
+  "slug": "188-la-violation-de-domicile-et-de-correspondance",
+  "titre": "La violation de domicile et de correspondance",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 449 et 450.",
+  "essentiel": [
+   "Le Code pénal protège le domicile contre l'intrusion ou le maintien contre la volonté de l'occupant, délit poursuivi sur plainte de la victime, et la correspondance contre son ouverture ou sa suppression de mauvaise foi, sous réserve du droit des parents sur les lettres de leurs enfants mineurs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La violation de domicile par un particulier (article 449)",
+   "La violation de correspondance (article 450)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 189,
+  "slug": "189-l-abandon-de-famille-la-bigamie-et-l-adultere",
+  "titre": "L'abandon de famille, la bigamie et l'adultère",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 453 à 456.",
+  "essentiel": [
+   "Le Code pénal sanctionne le débiteur qui ne paie pas pendant plus de deux mois la pension alimentaire ou les subsides fixés par le juge, l'époux qui contracte un second mariage avant la dissolution du premier, et l'adultère, poursuivi seulement sur plainte du conjoint offensé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'abandon pécuniaire de famille (article 453)",
+   "La bigamie (article 455)",
+   "L'adultère (article 456)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 190,
+  "slug": "190-l-extorsion-le-chantage-et-l-abus-de-faiblesse",
+  "titre": "L'extorsion, le chantage et l'abus de faiblesse",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 472 à 476.",
+  "essentiel": [
+   "L'extorsion obtient par la force, la violence ou la contrainte un acte qui atteint le patrimoine de la victime, le chantage l'obtient par la menace de révélations, et l'abus de faiblesse ou l'exploitation d'une situation de gêne en profitent de la vulnérabilité de la victime."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'extorsion (article 474)",
+   "Le chantage (article 475)",
+   "L'abus de faiblesse et l'exploitation de la gêne",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 191,
+  "slug": "191-les-destructions-degradations-et-incendies-volontaires",
+  "titre": "Les destructions, dégradations et incendies volontaires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 485 à 491 et 493 à 495.",
+  "essentiel": [
+   "La destruction ou la dégradation volontaire du bien d'autrui est punie selon la nature du bien et le moyen employé, l'incendie et l'explosif en faisant un crime, et l'emprisonnement à vie étant encouru si elle cause la mort, une maladie ou une infirmité permanente."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La destruction des immeubles et ouvrages (article 485)",
+   "L'incendie et l'explosion (articles 486 à 489)",
+   "Les autres destructions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
  }
 ];
