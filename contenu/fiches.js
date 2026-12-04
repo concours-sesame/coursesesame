@@ -10089,5 +10089,876 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 367,
+  "slug": "367-la-cour-de-cassation-juridiction-supreme-de-l-ordre-judiciaire",
+  "titre": "La Cour de cassation, juridiction suprême de l'ordre judiciaire",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 1 à 6 et 13.",
+  "essentiel": [
+   "La Cour de cassation est la plus haute juridiction de l'ordre judiciaire. Dirigée par un Président, elle siège à Abidjan, a compétence sur tout le territoire et veille à l'application de la loi par les juridictions judiciaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La place de la Cour",
+   "Direction, ressort et siège",
+   "La mission et les attributions",
+   "Le ministère public",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 368,
+  "slug": "368-les-attributions-contentieuses-et-consultatives-de-la-cour-de-cassation",
+  "titre": "Les attributions contentieuses et consultatives de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 13 à 15 et 53.",
+  "essentiel": [
+   "La Cour de cassation statue souverainement sur les pourvois contre les décisions rendues en dernier ressort en matière civile, commerciale, sociale et pénale, connaît de recours particuliers énumérés par la loi et émet des avis sur des questions de droit."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les attributions contentieuses (article 14)",
+   "Les attributions consultatives (article 15)",
+   "Juge du droit",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 369,
+  "slug": "369-le-president-de-la-cour-de-cassation",
+  "titre": "Le Président de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 17 et 28 à 33.",
+  "essentiel": [
+   "Le Président de la Cour de cassation, nommé par le Président de la République pour cinq ans renouvelables une fois, est Président d'institution ; il exerce des fonctions administratives et juridictionnelles et dirige la Cour."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La nomination et le serment",
+   "Les pouvoirs",
+   "La suppléance",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 370,
+  "slug": "370-les-magistrats-du-siege-de-la-cour-de-cassation",
+  "titre": "Les magistrats du siège de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 16 et 18 à 25.",
+  "essentiel": [
+   "La Cour de cassation est composée de magistrats du siège, à savoir le Président, les présidents de chambre, les conseillers, les conseillers référendaires et les auditeurs ; seuls les trois premiers jugent, les référendaires et les auditeurs préparant les rapports sans voix délibérative."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les emplois",
+   "Le recrutement des conseillers (article 19)",
+   "L'ouverture aux docteurs en droit",
+   "Les auditeurs",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 371,
+  "slug": "371-les-principes-statutaires-des-magistrats-de-la-cour-de-cassation",
+  "titre": "Les principes statutaires des magistrats de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 7 à 12 et 26.",
+  "essentiel": [
+   "Les magistrats de la Cour de cassation prêtent serment lors de leur première nomination, sont installés en audience solennelle et restent soumis au Statut de la magistrature pour tout ce que la loi organique ne règle pas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les règles statutaires",
+   "Deux serments différents",
+   "La continuité du service",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 372,
+  "slug": "372-le-secretariat-general-et-le-greffe-de-la-cour-de-cassation",
+  "titre": "Le secrétariat général et le greffe de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 16, 27, 34 et 39 à 41.",
+  "essentiel": [
+   "La Cour de cassation dispose d'un secrétariat général, dirigé par un magistrat hors hiérarchie qui fait fonctionner les services administratifs, et d'un greffe dirigé par un greffier en chef placé sous son autorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le secrétaire général (article 40)",
+   "Le greffier en chef",
+   "Les services administratifs",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 373,
+  "slug": "373-les-chambres-et-le-parquet-general-de-la-cour-de-cassation",
+  "titre": "Les chambres et le parquet général de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 6 et 35 à 37.",
+  "essentiel": [
+   "La Cour de cassation est divisée en chambres civiles, commerciales, pénales et sociales, chacune présidée par un président de chambre et comprenant au moins deux conseillers ; le Procureur général peut obtenir communication de tous les dossiers et conclure dans l'intérêt de la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La composition d'une chambre (article 36)",
+   "La répartition des attributions",
+   "Le nombre impair",
+   "Le parquet général",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 374,
+  "slug": "374-l-audience-solennelle-et-l-assemblee-generale-de-la-cour-de-cassation",
+  "titre": "L'audience solennelle et l'assemblée générale de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 42 à 47.",
+  "essentiel": [
+   "La Cour de cassation se réunit en cinq formations ; l'audience solennelle sert à la rentrée, au serment et à l'installation des membres, l'assemblée générale réunit tous les magistrats pour le règlement intérieur, l'organisation, la discipline et les avis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cinq formations (article 43)",
+   "L'audience solennelle",
+   "L'assemblée générale",
+   "La place du ministère public (article 44)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 375,
+  "slug": "375-l-assemblee-pleniere-et-la-chambre-mixte-de-la-cour-de-cassation",
+  "titre": "L'assemblée plénière et la chambre mixte de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 48 à 51 et 67.",
+  "essentiel": [
+   "L'assemblée plénière statue sur les questions de principe, notamment en cas de solutions divergentes, et sur le second pourvoi ; la chambre mixte tranche les questions relevant de plusieurs chambres qui ont reçu ou peuvent recevoir des solutions divergentes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Tableau comparatif",
+   "Les autres cas d'assemblée plénière",
+   "Le nombre impair",
+   "L'audience ordinaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 376,
+  "slug": "376-le-pourvoi-en-cassation-nature-et-conditions-de-recevabilite",
+  "titre": "Le pourvoi en cassation : nature et conditions de recevabilité",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 52 à 58.",
+  "essentiel": [
+   "Le pourvoi est une voie de recours extraordinaire tendant à l'annulation de la décision attaquée ; il doit viser un cas d'ouverture, préciser la partie critiquée et le grief, être formé par avocat et ne pas soulever de moyens nouveaux."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les formes de saisine",
+   "Les exigences à peine d'irrecevabilité",
+   "Les moyens nouveaux",
+   "L'assistance judiciaire (article 56)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 377,
+  "slug": "377-l-instruction-du-pourvoi-devant-la-cour-de-cassation",
+  "titre": "L'instruction du pourvoi devant la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 57 à 64.",
+  "essentiel": [
+   "Le dossier transmis par la juridiction attaquée est attribué par le Président à une chambre, un rapporteur met l'affaire en état dans un délai de trois mois au plus, puis l'affaire est jugée sur pièces par un arrêt motivé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les étapes",
+   "Le rapporteur",
+   "La clôture des débats écrits",
+   "L'oralité limitée",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 378,
+  "slug": "378-les-effets-du-pourvoi-et-de-l-arret-de-cassation",
+  "titre": "Les effets du pourvoi et de l'arrêt de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 65 à 69.",
+  "essentiel": [
+   "La Cour qui juge le pourvoi fondé casse et renvoie, sauf cassation sans renvoi ; sur un second pourvoi dans la même affaire, l'assemblée plénière statue et, si la cassation est encourue pour les mêmes motifs, évoque et juge définitivement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'effet suspensif",
+   "Cassation avec renvoi",
+   "Cassation sans renvoi (article 68)",
+   "Le second pourvoi",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 379,
+  "slug": "379-l-execution-des-arrets-de-la-cour-de-cassation-et-la-suspension-pour-trouble-a-l-ordre-public",
+  "titre": "L'exécution des arrêts de la Cour de cassation et la suspension pour trouble à l'ordre public",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 70 à 73.",
+  "essentiel": [
+   "Les arrêts sont signifiés par la partie la plus diligente et transcrits sur les registres des juridictions concernées ; le Procureur général peut demander la suspension d'une décision dont l'exécution troublerait gravement l'ordre public, sa requête suspendant provisoirement l'exécution."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La signification (articles 70 et 71)",
+   "La transcription (article 72)",
+   "La procédure de suspension",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 380,
+  "slug": "380-le-reglement-de-juges-le-renvoi-et-la-revision-devant-la-cour-de-cassation",
+  "titre": "Le règlement de juges, le renvoi et la révision devant la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 74 à 77.",
+  "essentiel": [
+   "Le règlement de juges, le renvoi d'une juridiction à une autre et la révision relèvent de l'assemblée plénière de la Cour de cassation, qui statue après réquisitions du ministère public, selon les formes du pourvoi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le règlement de juges (article 75)",
+   "Le renvoi d'une juridiction à une autre (article 76)",
+   "La révision (article 77)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 381,
+  "slug": "381-la-prise-a-partie-et-la-recusation-devant-la-cour-de-cassation",
+  "titre": "La prise à partie et la récusation devant la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 78 et 79.",
+  "essentiel": [
+   "La prise à partie contre les magistrats des cours d'appel et de la Cour de cassation est admise par ordonnance du Président puis jugée par l'assemblée plénière ; la récusation d'un Premier Président de cour d'appel ou d'un juge de la Cour est tranchée par ordonnance du Président."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La prise à partie",
+   "La récusation",
+   "Le cas du Président de la Cour",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 382,
+  "slug": "382-l-inscription-de-faux-et-l-annulation-des-actes-des-juges-pour-exces-de-pouvoir",
+  "titre": "L'inscription de faux et l'annulation des actes des juges pour excès de pouvoir",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 80 et 81.",
+  "essentiel": [
+   "Une pièce produite devant la Cour peut être arguée de faux par requête, la Cour pouvant surseoir à statuer ou passer outre ; le Procureur général peut déférer à l'assemblée plénière les actes par lesquels les juges excèdent leurs pouvoirs, l'annulation valant à l'égard de tous."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'inscription de faux (article 80)",
+   "Quand passer outre ?",
+   "L'annulation pour excès de pouvoir",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 383,
+  "slug": "383-les-recours-contre-les-arrets-de-la-cour-de-cassation",
+  "titre": "Les recours contre les arrêts de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 82 à 86.",
+  "essentiel": [
+   "Les arrêts de la Cour de cassation peuvent faire l'objet d'un recours en rétractation dans trois cas limitativement prévus, d'un recours en rectification d'erreur matérielle, d'une demande en interprétation et d'une tierce opposition."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cas de rétractation (article 82)",
+   "Tableau des recours",
+   "L'interprétation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 384,
+  "slug": "384-l-audience-et-la-police-de-l-audience-devant-la-cour-de-cassation",
+  "titre": "L'audience et la police de l'audience devant la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 87 à 90.",
+  "essentiel": [
+   "La Cour de cassation statue en audience publique, le ministère public entendu, sauf huis clos ; son Président a la police de l'audience et peut faire expulser et déposer pour vingt-quatre heures à la maison d'arrêt celui qui trouble l'ordre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La tenue du public",
+   "Les sanctions de l'audience",
+   "L'absence de recours",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 385,
+  "slug": "385-les-frais-l-amende-civile-et-l-autonomie-financiere-de-la-cour-de-cassation",
+  "titre": "Les frais, l'amende civile et l'autonomie financière de la Cour de cassation",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation, articles 91 à 95.",
+  "essentiel": [
+   "L'arrêt liquide les frais et condamne la partie perdante aux dépens ; le rejet d'un pourvoi suspensif abusif ou dilatoire entraîne une amende civile d'au moins 500 000 francs, et la Cour jouit de l'autonomie financière."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les frais",
+   "L'amende civile (article 93)",
+   "Le recouvrement (article 94)",
+   "L'autonomie financière (article 95)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 386,
+  "slug": "386-le-conseil-d-etat-juridiction-supreme-de-l-ordre-administratif",
+  "titre": "Le Conseil d'État, juridiction suprême de l'ordre administratif",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 1 à 11.",
+  "essentiel": [
+   "Le Conseil d'État est la plus haute juridiction de l'ordre administratif ; dirigé par un Président, il siège à Abidjan avec compétence sur tout le territoire, et ses magistrats relèvent du Statut de la magistrature pour ce que la loi organique ne règle pas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Direction, ressort et siège",
+   "Les principes statutaires",
+   "Un juge rattaché au pouvoir judiciaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 387,
+  "slug": "387-les-attributions-contentieuses-du-conseil-d-etat",
+  "titre": "Les attributions contentieuses du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 12 à 14, 57 et 58.",
+  "essentiel": [
+   "Le Conseil d'État juge la légalité des actes administratifs et la responsabilité des personnes publiques ; il statue en cassation sur les décisions des juridictions administratives et, en premier et dernier ressort, sur certains recours en annulation et en interprétation et sur certains contentieux électoraux."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les compétences de l'article 13",
+   "L'organisation juridictionnelle (article 14)",
+   "La section du Contentieux",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 388,
+  "slug": "388-les-attributions-consultatives-du-conseil-d-etat",
+  "titre": "Les attributions consultatives du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 15 à 18 et 130 à 135.",
+  "essentiel": [
+   "Le Conseil d'État donne des avis sur les projets de textes que lui soumettent le Président de la République et les membres du Gouvernement, est consulté lorsqu'un texte le prévoit et peut, de sa propre initiative, faire des études et des propositions de réformes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois formes de consultation",
+   "La procédure d'avis (articles 131 à 134)",
+   "Les études",
+   "Les missions extérieures",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 389,
+  "slug": "389-le-president-du-conseil-d-etat",
+  "titre": "Le Président du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 20 et 32 à 35.",
+  "essentiel": [
+   "Le Président du Conseil d'État, nommé par le Président de la République pour cinq ans renouvelables une fois, est Président d'institution ; il administre le Conseil, en assure la discipline, répartit ses membres et adresse chaque année un rapport aux plus hautes autorités de l'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Statut",
+   "Les pouvoirs (article 33)",
+   "La commission consultative (article 34)",
+   "Le rapport annuel",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 390,
+  "slug": "390-les-presidents-et-les-conseillers-d-etat",
+  "titre": "Les présidents et les conseillers d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 19, 21, 22, 28 et 29.",
+  "essentiel": [
+   "Le Conseil d'État comprend, outre son Président, des présidents de section, de chambre et de formation, magistrats hors hiérarchie du groupe A, et des conseillers d'État, magistrats hors hiérarchie recrutés dans la magistrature et, pour un quart au plus, parmi des personnalités extérieures."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les membres du siège (article 19)",
+   "Les présidents de section",
+   "Le recrutement des conseillers d'État (article 22)",
+   "Nomination et installation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 391,
+  "slug": "391-les-conseillers-referendaires-et-les-auditeurs-du-conseil-d-etat",
+  "titre": "Les conseillers référendaires et les auditeurs du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 25 et 27.",
+  "essentiel": [
+   "Au Conseil d'État, les conseillers référendaires, magistrats du premier grade ou docteurs en droit, ont voix délibérative et participent aux audiences, tandis que les auditeurs, magistrats du deuxième grade ou docteurs, assistent les conseillers d'État dans la préparation des rapports et des décisions."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conseillers référendaires",
+   "Les auditeurs",
+   "Comparaison avec la Cour de cassation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 392,
+  "slug": "392-les-conseillers-en-service-extraordinaire-du-conseil-d-etat",
+  "titre": "Les conseillers en service extraordinaire du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 19, 23, 24 et 26.",
+  "essentiel": [
+   "Les conseillers d'État et les conseillers référendaires en service extraordinaire sont des personnalités qualifiées nommées pour quatre ans renouvelables une fois, affectées aux seules fonctions consultatives, sans qualité de magistrat mais soumises aux mêmes obligations."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le régime commun (articles 23, 24 et 26)",
+   "Leur place",
+   "Pourquoi ce statut ?",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 393,
+  "slug": "393-la-section-du-contentieux-et-la-section-consultative-du-conseil-d-etat",
+  "titre": "La section du Contentieux et la section consultative du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 36 à 43.",
+  "essentiel": [
+   "Le Conseil d'État est structuré en deux sections : la section du Contentieux, divisée en chambres, juge toutes les affaires juridictionnelles ; la section consultative, divisée en formation Administration et formation Économie et Finances, prépare les avis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La section du Contentieux (article 37)",
+   "La section consultative (articles 38, 39, 42 et 43)",
+   "Les deux sections en un tableau",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 394,
+  "slug": "394-le-cabinet-le-secretariat-general-et-le-greffe-du-conseil-d-etat",
+  "titre": "Le cabinet, le secrétariat général et le greffe du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 30, 31 et 44 à 47.",
+  "essentiel": [
+   "Le Président du Conseil d'État dispose d'un cabinet ; un secrétaire général, magistrat hors hiérarchie, fait fonctionner les services administratifs, et un greffier en chef, placé sous son autorité, administre le greffe."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le cabinet du Président (article 44)",
+   "Le secrétaire général (articles 45 et 46)",
+   "Le greffier en chef",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 395,
+  "slug": "395-l-audience-solennelle-et-l-assemblee-generale-du-conseil-d-etat",
+  "titre": "L'audience solennelle et l'assemblée générale du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 48 à 52.",
+  "essentiel": [
+   "Le Conseil d'État se réunit en cinq formations ; l'audience solennelle sert à la rentrée, au serment et à l'installation, l'assemblée générale réunit magistrats et conseillers en service extraordinaire pour le règlement intérieur, l'organisation, la discipline et les avis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cinq formations (article 48)",
+   "L'audience solennelle (articles 50 et 51)",
+   "L'assemblée générale (article 52)",
+   "Le ministère public",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 396,
+  "slug": "396-l-assemblee-pleniere-la-chambre-mixte-et-l-audience-ordinaire-du-conseil-d-etat",
+  "titre": "L'assemblée plénière, la chambre mixte et l'audience ordinaire du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 53 à 56 et 66 à 67.",
+  "essentiel": [
+   "L'assemblée plénière tranche les questions de principe et les divergences entre juridictions administratives ou avec le Conseil d'État, la chambre mixte statue sur les questions de droit dont elle est saisie, et l'audience ordinaire juge les affaires en nombre impair."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Tableau comparatif",
+   "L'audience ordinaire (article 55)",
+   "Le second pourvoi",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 397,
+  "slug": "397-l-avis-contentieux-du-conseil-d-etat",
+  "titre": "L'avis contentieux du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 14 et 136 à 139.",
+  "essentiel": [
+   "Une juridiction administrative saisie d'une question de droit nouvelle présentant une difficulté sérieuse peut demander l'avis du Conseil d'État, qui se prononce dans les trois mois, la juridiction sursoyant à statuer jusqu'à l'avis ou l'expiration du délai."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "La procédure",
+   "Intérêt",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 398,
+  "slug": "398-l-audience-les-frais-et-l-autonomie-financiere-du-conseil-d-etat",
+  "titre": "L'audience, les frais et l'autonomie financière du Conseil d'État",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 113 à 119 et 140.",
+  "essentiel": [
+   "Le Conseil d'État statue en audience publique sur rapport d'un conseiller, son Président ayant la police de l'audience ; l'arrêt liquide les frais, une demande dilatoire ou abusive est sanctionnée d'une amende civile, et le Conseil jouit de l'autonomie financière."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La police de l'audience (articles 113 à 116)",
+   "Les frais (articles 117 et 119)",
+   "L'amende civile : comparaison",
+   "L'autonomie financière (article 140)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 399,
+  "slug": "399-cour-de-cassation-et-conseil-d-etat-tableau-comparatif",
+  "titre": "Cour de cassation et Conseil d'État : tableau comparatif",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-967 du 17 décembre 2020 relative à la Cour de cassation ; loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État.",
+  "essentiel": [
+   "Les deux juridictions suprêmes ont été organisées par deux lois organiques du même jour sur un modèle commun, mais le Conseil d'État s'en distingue par sa fonction consultative, ses deux sections, ses membres en service extraordinaire et la voix délibérative de ses conseillers référendaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les points communs",
+   "Les différences",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
