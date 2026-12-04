@@ -6486,5 +6486,1027 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 229,
+  "slug": "229-le-droit-constitutionnel-definition-objet-et-sources",
+  "titre": "Le droit constitutionnel : définition, objet et sources",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 1er, 49 et 136.",
+  "essentiel": [
+   "Le droit constitutionnel est la branche du droit public qui étudie les règles relatives à l'organisation de l'État, à la dévolution et à l'exercice du pouvoir politique et à la garantie des droits et libertés, règles dont la source principale est la Constitution, complétée par les lois organiques, la jurisprudence constitutionnelle et la coutume."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Définition",
+   "L'objet",
+   "Les sources",
+   "Droit constitutionnel et science politique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 230,
+  "slug": "230-la-notion-de-constitution",
+  "titre": "La notion de Constitution",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 134, 177 et 178.",
+  "essentiel": [
+   "La Constitution s'entend, au sens matériel, de l'ensemble des règles relatives à l'organisation et au fonctionnement du pouvoir et, au sens formel, du texte adopté et révisé selon une procédure plus solennelle que celle des lois ordinaires, ce qui lui confère la suprématie dans l'ordre juridique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux sens du mot",
+   "Les fonctions de la Constitution",
+   "Les classifications",
+   "La Constitution ivoirienne de 2016",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 231,
+  "slug": "231-la-hierarchie-des-normes-et-la-suprematie-de-la-constitution",
+  "titre": "La hiérarchie des normes et la suprématie de la Constitution",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 123, 134, 135, 137 et 138.",
+  "essentiel": [
+   "L'ordre juridique est une pyramide de normes où chaque norme tire sa validité de la norme supérieure ; la Constitution en occupe le sommet, les traités ratifiés se placent au-dessus des lois, et la suprématie constitutionnelle n'est effective que grâce au contrôle du Conseil constitutionnel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La pyramide des normes",
+   "La théorie de Kelsen",
+   "Les garanties de la suprématie constitutionnelle",
+   "Les conditions de la supériorité des traités (article 123)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 232,
+  "slug": "232-le-pouvoir-constituant-originaire-et-l-etablissement-des-constitutions",
+  "titre": "Le pouvoir constituant originaire et l'établissement des Constitutions",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 50, 51 et 184.",
+  "essentiel": [
+   "Le pouvoir constituant originaire est celui qui établit une Constitution nouvelle, hors de tout cadre juridique préexistant ; juridiquement illimité, il s'exerce selon des procédés démocratiques (assemblée constituante, référendum) ou non démocratiques (octroi, pacte), et c'est par référendum que la Constitution ivoirienne de 2016 a été adoptée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les caractères du pouvoir constituant originaire",
+   "Les procédés d'établissement",
+   "L'exemple ivoirien",
+   "Les limites de fait",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 233,
+  "slug": "233-le-pouvoir-constituant-derive-et-les-limites-de-la-revision",
+  "titre": "Le pouvoir constituant dérivé et les limites de la révision",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 177 et 178 ; loi organique n° 2022-222 du 25 mars 2022, article 23.",
+  "essentiel": [
+   "Le pouvoir constituant dérivé est le pouvoir de réviser la Constitution selon la procédure qu'elle organise elle-même ; il est limité quant à la procédure, quant aux circonstances et quant au fond, la forme républicaine du Gouvernement et la laïcité de l'État étant intangibles."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Pouvoir originaire et pouvoir dérivé",
+   "La procédure ivoirienne (article 177)",
+   "Les limites",
+   "Le débat sur la valeur des limites",
+   "Les révisions de la Constitution de 2016",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 234,
+  "slug": "234-les-constitutions-de-la-cote-d-ivoire",
+  "titre": "Les Constitutions de la Côte d'Ivoire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 183 et 184.",
+  "essentiel": [
+   "La Côte d'Ivoire indépendante a connu trois Constitutions, celles du 3 novembre 1960, du 1er août 2000 et du 8 novembre 2016, cette dernière fondant la Troisième République et ayant été révisée en 2020 et en 2023."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les étapes",
+   "Les innovations de 2016",
+   "Les révisions",
+   "La continuité juridique (articles 183 et 184)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 235,
+  "slug": "235-la-notion-d-etat-et-ses-elements-constitutifs",
+  "titre": "La notion d'État et ses éléments constitutifs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 48 à 50.",
+  "essentiel": [
+   "L'État est une personne morale de droit public qui réunit trois éléments, une population, un territoire et un pouvoir politique organisé, auxquels s'ajoute la souveraineté qui le distingue des autres collectivités ; la Constitution ivoirienne le consacre comme une République indépendante et souveraine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Population, peuple et Nation",
+   "Les symboles de l'État (article 48)",
+   "Les caractères de la République (article 49)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 236,
+  "slug": "236-la-souverainete-de-l-etat-et-ses-limites",
+  "titre": "La souveraineté de l'État et ses limites",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 48, 120 à 124.",
+  "essentiel": [
+   "La souveraineté est le pouvoir suprême de l'État, qui ne connaît pas d'autorité supérieure dans l'ordre interne et n'est soumis, dans l'ordre international, qu'aux engagements qu'il accepte ; la Constitution ivoirienne admet toutefois des abandons partiels de souveraineté au profit de l'unité africaine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux faces de la souveraineté",
+   "Les attributs",
+   "Les limites acceptées",
+   "Souveraineté de l'État et souveraineté dans l'État",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 237,
+  "slug": "237-l-etat-unitaire-centralisation-deconcentration-et-decentralisation",
+  "titre": "L'État unitaire : centralisation, déconcentration et décentralisation",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49 et 170 à 174.",
+  "essentiel": [
+   "L'État unitaire possède un seul centre de pouvoir politique et une seule Constitution ; il peut être centralisé, déconcentré ou décentralisé, et la Côte d'Ivoire, République une et indivisible, combine la déconcentration autour du préfet et la décentralisation au profit des régions et des communes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les degrés de l'État unitaire",
+   "Les conditions de la décentralisation",
+   "Le contrôle de tutelle (article 172)",
+   "Décentralisation et fédéralisme",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 238,
+  "slug": "238-l-etat-federal-la-confederation-et-les-unions-d-etats",
+  "titre": "L'État fédéral, la confédération et les unions d'États",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49, 124 et 125.",
+  "essentiel": [
+   "L'État fédéral superpose un État fédéral et des États fédérés qui participent à la décision commune tout en gardant leur autonomie constitutionnelle, alors que la confédération n'est qu'une association d'États souverains liés par un traité ; la Côte d'Ivoire, État unitaire, s'inscrit pour sa part dans des organisations d'intégration africaine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'État fédéral : trois principes",
+   "La confédération",
+   "Comparaison",
+   "Les organisations d'intégration",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 239,
+  "slug": "239-l-etat-de-droit",
+  "titre": "L'État de droit",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 1er, 135, 138 et 140.",
+  "essentiel": [
+   "L'État de droit est l'État qui se soumet lui-même au droit : ses organes agissent selon des règles hiérarchisées, sous le contrôle de juges indépendants, pour garantir les droits et libertés ; le préambule de la Constitution ivoirienne en fait un objectif explicite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Origine de la notion",
+   "Les éléments de l'État de droit",
+   "Les limites",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 240,
+  "slug": "240-la-theorie-de-la-separation-des-pouvoirs",
+  "titre": "La théorie de la séparation des pouvoirs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule, articles 63, 85 et 139 ; Montesquieu, De l'esprit des lois (1748), livre XI, chapitre 6.",
+  "essentiel": [
+   "La séparation des pouvoirs confie les fonctions législative, exécutive et juridictionnelle à des organes distincts pour que le pouvoir arrête le pouvoir ; la Constitution ivoirienne l'affirme dans son préambule et la traduit par l'organisation de trois pouvoirs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les origines",
+   "Le contenu de la théorie",
+   "La traduction ivoirienne",
+   "Lecture critique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 241,
+  "slug": "241-separation-souple-et-separation-rigide-des-pouvoirs",
+  "titre": "Séparation souple et séparation rigide des pouvoirs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83, 93, 117 et 139.",
+  "essentiel": [
+   "La doctrine classe les régimes selon le degré de séparation des pouvoirs : la séparation souple, avec collaboration et moyens d'action réciproques, caractérise le régime parlementaire, et la séparation rigide, avec indépendance organique, caractérise le régime présidentiel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les critères de distinction",
+   "Les moyens d'action réciproques",
+   "Application au cas ivoirien",
+   "Les limites du classement",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 242,
+  "slug": "242-le-regime-parlementaire",
+  "titre": "Le régime parlementaire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83 et 117 ; doctrine classique.",
+  "essentiel": [
+   "Le régime parlementaire repose sur un exécutif bicéphale, un Gouvernement politiquement responsable devant le Parlement et un droit de dissolution qui fait équilibre ; né au Royaume-Uni, il est moniste ou dualiste selon que le Gouvernement répond devant le seul Parlement ou aussi devant le chef de l'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du régime parlementaire",
+   "Les variantes",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 243,
+  "slug": "243-le-parlementarisme-rationalise",
+  "titre": "Le parlementarisme rationalisé",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 101, 103, 106 à 108 et 112 ; Constitution française du 4 octobre 1958.",
+  "essentiel": [
+   "Le parlementarisme rationalisé encadre par des règles juridiques les relations entre le Gouvernement et le Parlement pour assurer la stabilité gouvernementale et l'efficacité de l'action publique ; la Constitution ivoirienne en reprend plusieurs techniques, notamment la délimitation du domaine de la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Origine",
+   "Les techniques",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 244,
+  "slug": "244-le-regime-presidentiel",
+  "titre": "Le régime présidentiel",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 55, 63 et 74 ; Constitution des États-Unis du 17 septembre 1787.",
+  "essentiel": [
+   "Le régime présidentiel associe un exécutif monocéphale élu par le peuple et un Parlement indépendant, sans responsabilité politique du Gouvernement ni droit de dissolution ; son modèle est la Constitution américaine de 1787, et son dérivé africain le plus courant est le présidentialisme."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les caractères du régime présidentiel",
+   "Le modèle américain",
+   "Régime présidentiel et présidentialisme",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 245,
+  "slug": "245-le-regime-semi-presidentiel-et-la-cohabitation",
+  "titre": "Le régime semi-présidentiel et la cohabitation",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution française du 4 octobre 1958 ; Maurice Duverger, Échec au roi (1978) ; Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 70 et 83.",
+  "essentiel": [
+   "Le régime semi-présidentiel, analysé par Maurice Duverger, combine un Président élu au suffrage universel direct disposant de pouvoirs propres et un Gouvernement responsable devant le Parlement ; quand la majorité parlementaire s'oppose au Président, il en résulte une cohabitation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les trois critères de Duverger",
+   "La cohabitation",
+   "Le cas ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 246,
+  "slug": "246-la-nature-du-regime-politique-ivoirien",
+  "titre": "La nature du régime politique ivoirien",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 54, 55, 63, 64, 70, 73, 75, 83, 93 et 117.",
+  "essentiel": [
+   "Le régime ivoirien est un régime présidentiel à prépondérance présidentielle : le Président, élu au suffrage universel direct, détient seul le pouvoir exécutif et le Gouvernement n'est responsable que devant lui, tandis que le Parlement, qui ne peut être dissous, contrôle sans pouvoir renverser."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les traits présidentiels",
+   "Les traits de prépondérance présidentielle",
+   "Les contrepoids",
+   "Qualification doctrinale",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 247,
+  "slug": "247-le-bicamerisme",
+  "titre": "Le bicamérisme",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 85, 87, 98, 104, 110 et 112.",
+  "essentiel": [
+   "Le bicamérisme organise le Parlement en deux chambres ; rétabli en Côte d'Ivoire par la Constitution de 2016, il associe une Assemblée nationale élue au suffrage universel direct et un Sénat représentant les collectivités territoriales et les Ivoiriens de l'extérieur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les justifications du bicamérisme",
+   "Égalitaire ou inégalitaire",
+   "Le bicamérisme ivoirien",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 248,
+  "slug": "248-souverainete-nationale-et-souverainete-populaire",
+  "titre": "Souveraineté nationale et souveraineté populaire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49 à 51 et 96 ; Rousseau, Du contrat social (1762) ; Sieyès.",
+  "essentiel": [
+   "Deux théories désignent le titulaire de la souveraineté : la souveraineté nationale l'attribue à la Nation, être abstrait qui s'exprime par des représentants, et la souveraineté populaire au peuple réel, chaque citoyen en détenant une part ; la Constitution ivoirienne retient la souveraineté du peuple tout en écartant le mandat impératif."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Comparaison",
+   "La synthèse ivoirienne",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 249,
+  "slug": "249-democratie-directe-representative-et-semi-directe",
+  "titre": "Démocratie directe, représentative et semi-directe",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49, 51, 75, 96 et 177.",
+  "essentiel": [
+   "La démocratie peut être directe, quand le peuple décide lui-même, représentative, quand il élit des représentants qui décident pour lui, ou semi-directe, quand elle combine la représentation et des procédés d'intervention directe du peuple comme le référendum ; c'est ce dernier modèle que retient la Côte d'Ivoire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les trois formes",
+   "Les procédés de démocratie semi-directe",
+   "Le cas ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 250,
+  "slug": "250-le-referendum",
+  "titre": "Le référendum",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 74, 75, 127 et 177 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, article 49.",
+  "essentiel": [
+   "Le référendum est la procédure par laquelle le peuple adopte ou rejette directement un texte ; en Côte d'Ivoire il est législatif à l'initiative du Président de la République ou constituant pour approuver les révisions, et le Conseil constitutionnel en contrôle la régularité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les classifications",
+   "Le référendum législatif ivoirien (article 75)",
+   "Le référendum constituant (article 177)",
+   "L'organisation et le contrôle",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 251,
+  "slug": "251-le-suffrage-et-ses-caracteres",
+  "titre": "Le suffrage et ses caractères",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 52, 55, 86 et 87.",
+  "essentiel": [
+   "Le suffrage est le procédé par lequel les citoyens désignent leurs gouvernants ou se prononcent sur un texte ; en Côte d'Ivoire il est universel, libre, égal et secret, ouvert aux nationaux des deux sexes âgés d'au moins dix-huit ans jouissant de leurs droits civils et politiques."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Suffrage restreint et suffrage universel",
+   "Les caractères du suffrage ivoirien",
+   "Suffrage direct et indirect",
+   "L'organisation et le contrôle",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 252,
+  "slug": "252-les-modes-de-scrutin-majoritaire-proportionnel-et-mixte",
+  "titre": "Les modes de scrutin : majoritaire, proportionnel et mixte",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 56 ; Maurice Duverger, Les partis politiques (1951).",
+  "essentiel": [
+   "Le mode de scrutin transforme les voix en sièges : le scrutin majoritaire attribue le siège au candidat ou à la liste arrivé en tête, la représentation proportionnelle répartit les sièges selon les voix, et les systèmes mixtes combinent les deux ; l'élection présidentielle ivoirienne a lieu au scrutin majoritaire à deux tours."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le scrutin majoritaire",
+   "La représentation proportionnelle",
+   "Les systèmes mixtes",
+   "Les lois de Duverger",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 253,
+  "slug": "253-les-partis-politiques-et-l-opposition",
+  "titre": "Les partis politiques et l'opposition",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 25, 29 et 100.",
+  "essentiel": [
+   "Les partis politiques sont des organisations durables qui cherchent à conquérir et exercer le pouvoir par les élections ; la Constitution ivoirienne garantit leur liberté et le droit d'opposition, mais interdit les partis fondés sur des bases régionales, confessionnelles, tribales, ethniques ou raciales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La notion de parti politique",
+   "Les systèmes de partis",
+   "Le régime constitutionnel ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 254,
+  "slug": "254-les-fondements-du-controle-de-constitutionnalite",
+  "titre": "Les fondements du contrôle de constitutionnalité",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126, 137 et 138 ; Hans Kelsen ; Cour suprême des États-Unis, Marbury contre Madison, 1803.",
+  "essentiel": [
+   "Le contrôle de constitutionnalité vérifie que la loi respecte la Constitution ; il découle de la suprématie de la Constitution et de la hiérarchie des normes, et la Constitution ivoirienne le confie au Conseil constitutionnel, juge de la conformité de la loi au bloc de constitutionnalité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les fondements théoriques",
+   "Les objections historiques",
+   "La naissance du contrôle",
+   "Les effets en Côte d'Ivoire",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 255,
+  "slug": "255-les-modeles-de-justice-constitutionnelle",
+  "titre": "Les modèles de justice constitutionnelle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126, 134 et 135 ; modèles américain et européen.",
+  "essentiel": [
+   "Deux grands modèles organisent le contrôle de constitutionnalité : le modèle américain, diffus et concret, confié à tous les juges, et le modèle européen ou kelsénien, concentré dans une juridiction spécialisée ; la Côte d'Ivoire suit le modèle concentré en ouvrant aux plaideurs la voie de l'exception."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Comparaison des modèles",
+   "Les modèles africains",
+   "Le modèle ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 256,
+  "slug": "256-le-bloc-de-constitutionnalite-et-les-techniques-de-controle",
+  "titre": "Le bloc de constitutionnalité et les techniques de contrôle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 126, 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel.",
+  "essentiel": [
+   "Le bloc de constitutionnalité est l'ensemble des normes de valeur constitutionnelle au regard desquelles le juge contrôle la loi ; le Conseil constitutionnel ivoirien est juge de la conformité de la loi à ce bloc, qui comprend au moins le corps de la Constitution et son préambule."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le contenu du bloc",
+   "Les techniques de contrôle",
+   "Les normes de référence et la loi organique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 257,
+  "slug": "257-le-conseil-constitutionnel-composition-et-statut-des-membres",
+  "titre": "Le Conseil constitutionnel : composition et statut des membres",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126 et 128 à 132 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 3 à 9.",
+  "essentiel": [
+   "Le Conseil constitutionnel se compose d'un Président, des anciens Présidents de la République sauf renonciation et de six conseillers nommés pour six ans non renouvelables ; ses membres, assimilés aux magistrats de l'ordre judiciaire, sont protégés par des incompatibilités et une immunité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La composition (article 128 de la Constitution ; article 3 de la loi organique)",
+   "Le mandat",
+   "Le statut",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 258,
+  "slug": "258-le-conseil-constitutionnel-fonctionnement-et-autorite-des-decisions",
+  "titre": "Le Conseil constitutionnel : fonctionnement et autorité des décisions",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 137 et 138 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 10 à 21.",
+  "essentiel": [
+   "Le Conseil constitutionnel délibère à huis clos, avec au moins cinq membres et à la majorité des présents, après une instruction confiée à un rapporteur ; ses décisions, rendues au nom du peuple de Côte d'Ivoire en audience publique, ne sont susceptibles d'aucun recours et s'imposent à tous."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation administrative",
+   "La délibération (article 15)",
+   "L'instruction (articles 16 et 17)",
+   "La saisine et la décision",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 259,
+  "slug": "259-le-controle-de-constitutionnalite-par-voie-d-action",
+  "titre": "Le contrôle de constitutionnalité par voie d'action",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 113, 120, 134 et 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22, 23, 26 et 28 à 32.",
+  "essentiel": [
+   "Le contrôle par voie d'action s'exerce avant l'entrée en vigueur du texte ; il est obligatoire pour les engagements internationaux de l'article 120, les lois constitutionnelles adoptées par voie parlementaire, les lois organiques et les règlements des assemblées, et facultatif pour les lois ordinaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le contrôle obligatoire (article 23 ; article 134 de la Constitution)",
+   "Le contrôle facultatif des lois ordinaires (article 113 de la Constitution ; article 23)",
+   "Délais et effets",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 260,
+  "slug": "260-l-exception-d-inconstitutionnalite",
+  "titre": "L'exception d'inconstitutionnalité",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 135 et 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22 et 24 à 31.",
+  "essentiel": [
+   "Tout plaideur peut soulever l'inconstitutionnalité d'une loi devant toute juridiction, qui sursoit à statuer et lui donne quinze jours pour saisir le Conseil constitutionnel ; celui-ci statue dans les trente jours, et la disposition déclarée inconstitutionnelle est abrogée avec effet à l'égard de tous."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La procédure",
+   "Les conditions de recevabilité (article 27)",
+   "Les effets (article 31 ; article 137 de la Constitution)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 261,
+  "slug": "261-les-avis-du-conseil-constitutionnel-et-la-repartition-entre-loi-et-reglement",
+  "titre": "Les avis du Conseil constitutionnel et la répartition entre loi et règlement",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 72, 103, 106, 108 et 133 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22 et 33 à 35.",
+  "essentiel": [
+   "Outre ses décisions, le Conseil constitutionnel rend des avis sur les projets et propositions de loi et les projets d'ordonnance, et il garde la frontière entre loi et règlement : il constate le caractère législatif ou réglementaire d'un texte et tranche les contestations sur l'irrecevabilité des propositions et amendements."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La fonction consultative",
+   "La délégalisation (article 33)",
+   "L'irrecevabilité législative (article 35)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 262,
+  "slug": "262-le-contentieux-de-l-election-presidentielle",
+  "titre": "Le contentieux de l'élection présidentielle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 55 à 58 et 127 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 36 à 39 et 50.",
+  "essentiel": [
+   "Le Conseil constitutionnel est juge de l'élection présidentielle : il arrête la liste définitive des candidats quinze jours avant le premier tour, peut reporter l'élection en cas de décès ou d'empêchement d'un candidat, statue sur les contestations, proclame les résultats définitifs et reçoit le serment du Président élu."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant le scrutin",
+   "Les incidents (article 36)",
+   "Après le scrutin",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 263,
+  "slug": "263-le-contentieux-des-elections-parlementaires",
+  "titre": "Le contentieux des élections parlementaires",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 127 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 40 à 48.",
+  "essentiel": [
+   "Le Conseil constitutionnel juge l'éligibilité des candidats, les contestations et la déchéance des députés et sénateurs ; saisi par requête, il instruit contradictoirement en délais brefs et peut annuler l'élection ou réformer la proclamation, sa décision devant intervenir un mois avant la rentrée parlementaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les compétences (article 40)",
+   "La saisine (articles 42 et 43)",
+   "L'instruction (articles 44 et 47)",
+   "La décision (articles 45, 46 et 48)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 264,
+  "slug": "264-le-conseil-constitutionnel-le-referendum-les-serments-et-les-vacances",
+  "titre": "Le Conseil constitutionnel, le référendum, les serments et les vacances",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 62 et 166 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 49 à 58.",
+  "essentiel": [
+   "Le Conseil constitutionnel contrôle la régularité du référendum et en proclame les résultats, reçoit les serments des plus hautes autorités, et constate dans un délai de huit jours l'empêchement absolu du Président de la République ou la vacance du Médiateur de la République."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le référendum (article 49)",
+   "Les serments",
+   "Les vacances",
+   "L'autonomie financière (article 58)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 265,
+  "slug": "265-la-responsabilite-des-gouvernants",
+  "titre": "La responsabilité des gouvernants",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83, 156 à 158 et 161.",
+  "essentiel": [
+   "Les gouvernants peuvent engager une responsabilité politique, qui sanctionne une politique par la perte du pouvoir, et une responsabilité pénale, qui sanctionne une infraction ; en Côte d'Ivoire, les ministres sont politiquement responsables devant le seul Président, qui n'est pénalement responsable des actes de ses fonctions qu'en cas de haute trahison."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux responsabilités",
+   "L'évolution historique",
+   "Le droit ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 266,
+  "slug": "266-les-pouvoirs-de-crise-pouvoirs-exceptionnels-et-etat-de-siege",
+  "titre": "Les pouvoirs de crise : pouvoirs exceptionnels et état de siège",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 73 et 105 ; Constitution française du 4 octobre 1958, article 16.",
+  "essentiel": [
+   "Pour faire face aux crises graves, la Constitution ivoirienne confie au Président de la République des pouvoirs exceptionnels, sous des conditions de fond et de forme strictes, et organise l'état de siège, décrété en Conseil des ministres et prorogé au-delà de quinze jours par le seul Parlement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les pouvoirs exceptionnels (article 73)",
+   "L'état de siège (article 105)",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 267,
+  "slug": "267-le-statut-des-parlementaires",
+  "titre": "Le statut des parlementaires",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 84, 88, 90 à 92 et 96.",
+  "essentiel": [
+   "Le parlementaire représente la Nation entière et exerce un mandat représentatif ; pour garantir son indépendance, la Constitution lui accorde l'irresponsabilité pour ses opinions et votes et l'inviolabilité contre les poursuites et arrestations, et elle l'astreint à des incompatibilités et à la régularité fiscale."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le mandat représentatif (article 96)",
+   "Les immunités",
+   "Les obligations",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 268,
+  "slug": "268-le-regime-politique-britannique",
+  "titre": "Le régime politique britannique",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "doctrine classique de droit constitutionnel comparé ; Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 85 (comparaison).",
+  "essentiel": [
+   "Le Royaume-Uni est le berceau du régime parlementaire : sa Constitution, largement coutumière, repose sur la souveraineté du Parlement, un Gouvernement issu de la majorité de la Chambre des communes et responsable devant elle, et un monarque qui règne mais ne gouverne pas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Une Constitution souple et en partie coutumière",
+   "Les institutions",
+   "Le fonctionnement",
+   "Comparaison avec la Côte d'Ivoire",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
  }
 ];
