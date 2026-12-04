@@ -4575,5 +4575,2938 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 161,
+  "slug": "161-le-registre-du-commerce-et-du-credit-mobilier",
+  "titre": "Le registre du commerce et du crédit mobilier",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 34 à 61, 66 et 69.",
+  "essentiel": [
+   "Le registre du commerce et du crédit mobilier (RCCM), tenu par le greffe, reçoit l'immatriculation des commerçants et des personnes morales assujetties ; l'immatriculation fait présumer la qualité de commerçant, donne la personnalité juridique aux sociétés, et seuls les actes publiés sont opposables aux tiers."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation du registre",
+   "L'immatriculation",
+   "La vie de l'immatriculation",
+   "Les effets",
+   "Le contentieux et les sanctions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 162,
+  "slug": "162-l-entreprenant",
+  "titre": "L'entreprenant",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 30 à 33 et 62 à 65.",
+  "essentiel": [
+   "L'entreprenant est un entrepreneur individuel qui, sur simple déclaration gratuite au RCCM, exerce une activité civile, commerciale, artisanale ou agricole sous un régime allégé, tant que son chiffre d'affaires ne dépasse pas les seuils fixés deux années de suite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions du statut",
+   "La déclaration d'activité",
+   "Les obligations allégées",
+   "Les avantages",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 163,
+  "slug": "163-les-intermediaires-de-commerce",
+  "titre": "Les intermédiaires de commerce",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 169 à 233.",
+  "essentiel": [
+   "L'intermédiaire de commerce agit habituellement et professionnellement pour le compte d'autrui afin de conclure un acte commercial avec un tiers ; commerçant soumis aux règles du mandat, il prend trois figures : le commissionnaire et le courtier, qui agissent en leur propre nom, et l'agent commercial, qui agit au nom du représenté."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le régime commun",
+   "Le commissionnaire",
+   "Le courtier",
+   "L'agent commercial",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 164,
+  "slug": "164-les-saisies-conservatoires",
+  "titre": "Les saisies conservatoires",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant organisation des procédures simplifiées de recouvrement et des voies d'exécution (AUPSRVE) révisé, publié le 15 novembre 2023, en vigueur depuis le 16 février 2024, articles 54 à 84.",
+  "essentiel": [
+   "Le créancier dont la créance paraît fondée en son principe et menacée dans son recouvrement peut, avec l'autorisation du juge ou sur titre, rendre indisponibles les biens meubles de son débiteur, puis convertir la saisie en saisie-vente ou en saisie-attribution dès qu'il obtient un titre exécutoire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Les effets",
+   "L'obligation d'obtenir un titre",
+   "Les contestations",
+   "Les principales saisies",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 165,
+  "slug": "165-genocide-crimes-contre-l-humanite-et-crimes-de-guerre",
+  "titre": "Génocide, crimes contre l'humanité et crimes de guerre",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 136 à 144.",
+  "essentiel": [
+   "Le Code pénal punit de l'emprisonnement à vie le génocide, les crimes contre l'humanité et les crimes de guerre, retient la responsabilité des chefs militaires et des supérieurs hiérarchiques, et écarte pour ces crimes l'amnistie, les circonstances atténuantes, le sursis et la prescription de la peine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le génocide",
+   "Les crimes contre l'humanité",
+   "Les crimes de guerre",
+   "Les règles communes",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 166,
+  "slug": "166-la-trahison-et-l-espionnage",
+  "titre": "La trahison et l'espionnage",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 145 à 148.",
+  "essentiel": [
+   "Les mêmes actes contre la défense nationale constituent la trahison lorsqu'ils sont commis par un Ivoirien ou un militaire au service de la Côte d'Ivoire, et l'espionnage lorsqu'ils sont commis par un étranger ou un apatride ; dans les deux cas, la peine est l'emprisonnement à vie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'auteur, critère de distinction",
+   "Les actes de trahison en tout temps (article 145)",
+   "Les actes de trahison en temps de guerre (article 146)",
+   "La livraison de secrets (article 147)",
+   "La répression",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 167,
+  "slug": "167-l-attentat-et-le-complot-contre-l-autorite-de-l-etat",
+  "titre": "L'attentat et le complot contre l'autorité de l'État",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 162 à 168.",
+  "essentiel": [
+   "L'attentat est l'acte de violence de nature à mettre en péril les institutions de la République, puni de l'emprisonnement à vie ; le complot est la résolution arrêtée entre plusieurs personnes de commettre un attentat, punie plus ou moins sévèrement selon qu'elle a été suivie ou non d'actes préparatoires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'attentat (article 162)",
+   "Le complot et la proposition de complot",
+   "Les autres atteintes à l'autorité de l'État",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 168,
+  "slug": "168-les-bandes-armees-et-le-mouvement-insurrectionnel",
+  "titre": "Les bandes armées et le mouvement insurrectionnel",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 174 à 178.",
+  "essentiel": [
+   "Le Code pénal réprime la participation aux bandes armées formées pour troubler l'État et aux mouvements insurrectionnels, en punissant de l'emprisonnement à vie les chefs, organisateurs et fournisseurs, et de cinq à vingt ans les simples participants."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les bandes armées",
+   "Le mouvement insurrectionnel",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 169,
+  "slug": "169-le-crime-d-agression-et-le-mercenariat",
+  "titre": "Le crime d'agression et le mercenariat",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 169 à 173.",
+  "essentiel": [
+   "Le crime d'agression vise le dirigeant qui planifie ou exécute un emploi de la force armée d'un État contraire à la Charte des Nations Unies ; le mercenariat vise la personne spécialement recrutée qui combat pour un avantage personnel, et celui qui organise un tel recrutement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le crime d'agression",
+   "Le mercenariat",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 170,
+  "slug": "170-attroupements-manifestations-et-troubles-aux-reunions",
+  "titre": "Attroupements, manifestations et troubles aux réunions",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 191 à 202.",
+  "essentiel": [
+   "L'attroupement, rassemblement sur la voie publique armé ou de nature à troubler l'ordre public, peut être dispersé par la force après deux sommations ; la loi punit ceux qui y restent, ceux qui y portent une arme et ceux qui le provoquent, ainsi que l'organisation ou la participation à une manifestation non déclarée ou interdite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'attroupement",
+   "Les manifestations",
+   "Le trouble aux réunions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 171,
+  "slug": "171-les-groupes-de-combat-et-les-mouvements-dissous",
+  "titre": "Les groupes de combat et les mouvements dissous",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 205 à 212.",
+  "essentiel": [
+   "Le Code pénal punit la participation à un groupe de combat, groupement armé et hiérarchisé susceptible de troubler l'ordre public, son organisation, et le maintien ou la reconstitution d'une association dissoute, avec des peines complémentaires obligatoires et une amende pour les personnes morales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du groupe de combat",
+   "Les infractions",
+   "Les peines complémentaires et les personnes morales",
+   "Le recel de malfaiteurs (article 205)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 172,
+  "slug": "172-les-atteintes-a-la-liberte-des-cultes-et-au-respect-des-morts",
+  "titre": "Les atteintes à la liberté des cultes et au respect des morts",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 221 à 225.",
+  "essentiel": [
+   "Le Code pénal protège la liberté de culte contre la contrainte et le trouble, protège le ministre du culte dans l'exercice de son ministère, et punit les atteintes aux cérémonies funéraires, aux sépultures et aux cadavres."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La liberté des cultes",
+   "Le respect des morts",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 173,
+  "slug": "173-mendicite-jeux-illicites-et-charlatanisme",
+  "titre": "Mendicité, jeux illicites et charlatanisme",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 217 à 220 et 234 à 237.",
+  "essentiel": [
+   "Le Code pénal ne punit pas la simple mendicité mais la mendicité habituelle d'une personne capable de travailler accompagnée de menaces ou d'intrusion, la tenue sans autorisation de jeux de hasard ou d'une maison de prêt sur gage, et les pratiques de charlatanisme, sorcellerie ou magie qui troublent l'ordre public ou portent atteinte aux personnes ou aux biens."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La mendicité",
+   "Les jeux illicites et le prêt sur gage",
+   "Le charlatanisme, la sorcellerie ou la magie",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 174,
+  "slug": "174-les-infractions-electorales",
+  "titre": "Les infractions électorales",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 238 à 246.",
+  "essentiel": [
+   "Le Code pénal protège la sincérité du vote, de l'inscription sur les listes jusqu'au dépouillement, et soumet ces infractions à une prescription très courte de trois mois, sans que la condamnation puisse annuler une élection devenue définitive."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les fraudes à l'inscription et au vote (article 238)",
+   "Les fraudes au dépouillement et l'achat de voix",
+   "Les violences et désordres",
+   "Le régime procédural (article 246)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 175,
+  "slug": "175-les-abus-d-autorite-des-agents-publics",
+  "titre": "Les abus d'autorité des agents publics",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, complétée par la loi n° 2024-358 du 11 juin 2024), articles 256 à 262-1.",
+  "essentiel": [
+   "Le Code pénal punit l'agent public qui se concerte contre la loi ou le service public, viole le domicile hors des cas légaux, refuse de juger, use de violences sans motif légitime, emploie la force publique contre la loi ou prolonge ses fonctions après leur cessation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La coalition d'agents publics (article 256)",
+   "Les abus d'autorité contre les particuliers",
+   "Les abus d'autorité contre la chose publique",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 176,
+  "slug": "176-outrages-violences-et-menaces-envers-les-autorites-publiques",
+  "titre": "Outrages, violences et menaces envers les autorités publiques",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 268 à 281.",
+  "essentiel": [
+   "Le Code pénal gradue la répression des outrages, des violences et des menaces selon le rang de la personne visée, protège l'autorité de la justice contre le discrédit et les pressions, et écarte souvent circonstances atténuantes et sursis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les outrages",
+   "L'atteinte à l'autorité de la justice",
+   "Les violences",
+   "Les menaces",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 177,
+  "slug": "177-la-rebellion",
+  "titre": "La rébellion",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, modifiée par la loi n° 2021-893 du 21 décembre 2021), articles 282 à 286.",
+  "essentiel": [
+   "La rébellion est la résistance opposée par menaces, violences ou voies de fait à l'agent public qui exécute la loi, un ordre de l'autorité ou une décision de justice ; elle est aggravée par l'arme et par la réunion."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les peines",
+   "Rébellion et infractions voisines",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 178,
+  "slug": "178-le-faux-temoignage-la-subornation-et-l-entrave-a-la-justice",
+  "titre": "Le faux témoignage, la subornation et l'entrave à la justice",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 324 à 330.",
+  "essentiel": [
+   "Le Code pénal punit le témoin qui altère sciemment la vérité sous serment pour tromper la justice, l'interprète, le traducteur ou l'expert qui trahit sa mission, celui qui les suborne et celui qui entrave la manifestation de la vérité, tout en récompensant la rétractation spontanée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le faux témoignage",
+   "La subornation (article 327)",
+   "Les autres atteintes",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 179,
+  "slug": "179-l-usurpation-de-fonctions-de-titres-et-de-signes-officiels",
+  "titre": "L'usurpation de fonctions, de titres et de signes officiels",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 331 à 334.",
+  "essentiel": [
+   "Le Code pénal punit celui qui s'immisce sans titre dans une fonction publique, celui qui porte publiquement un uniforme, un insigne ou une décoration réglementés sans droit, celui qui fait usage d'un titre professionnel ou d'un diplôme sans en remplir les conditions, et l'agent d'affaires qui exploite une ancienne qualité de magistrat, d'avocat ou d'officier public."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'usurpation de fonctions (article 331)",
+   "Le port illégal de signes officiels (article 332)",
+   "L'usage illégal de titres (article 333)",
+   "L'exploitation d'une ancienne qualité (article 334)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 180,
+  "slug": "180-les-infractions-commises-par-le-biais-d-un-systeme-d-information",
+  "titre": "Les infractions commises par le biais d'un système d'information",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 365 à 376.",
+  "essentiel": [
+   "Le Code pénal consacre un chapitre aux infractions de contenu commises au moyen d'un système d'information : messages racistes, menaces, injures, négationnisme, données troublant l'ordre public, fausses alertes, incitation au suicide, et trahison ou espionnage informatiques."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les atteintes aux personnes",
+   "Les atteintes à l'ordre public",
+   "Trahison et espionnage informatiques",
+   "La qualification délictuelle",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 181,
+  "slug": "181-l-homicide-et-les-blessures-involontaires",
+  "titre": "L'homicide et les blessures involontaires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 392 et 393.",
+  "essentiel": [
+   "L'homicide et les blessures involontaires supposent une faute non intentionnelle (maladresse, imprudence, inattention, négligence ou inobservation des règlements), un dommage à la personne et un lien de causalité ; les blessures ne sont punies par l'article 392 que si l'incapacité totale de travail dépasse six jours."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les peines (article 392)",
+   "La mise en danger d'autrui (article 393)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 182,
+  "slug": "182-l-infanticide-et-les-violences-sur-mineurs-et-incapables",
+  "titre": "L'infanticide et les violences sur mineurs et incapables",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 420 et 421.",
+  "essentiel": [
+   "L'infanticide est le meurtre d'un enfant dans l'année de sa naissance, puni de l'emprisonnement à vie ; les violences ou privations d'aliments ou de soins infligées à un mineur ou à un incapable sont punies selon leurs suites, plus sévèrement encore lorsque l'auteur est un parent ou une personne ayant autorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'infanticide",
+   "Les violences et privations (article 421)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 183,
+  "slug": "183-l-abandon-d-enfant-ou-d-incapable",
+  "titre": "L'abandon d'enfant ou d'incapable",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019, complétée par la loi n° 2024-358 du 11 juin 2024), articles 422 à 424-1.",
+  "essentiel": [
+   "Le Code pénal punit l'exposition ou le délaissement d'un mineur de treize ans ou d'un incapable, plus sévèrement dans un lieu solitaire et selon les suites, ainsi que le trafic d'abandon d'enfants dans un esprit de lucre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du délaissement",
+   "L'échelle des peines",
+   "Le trafic d'abandon (article 424)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 184,
+  "slug": "184-l-enlevement-de-mineur-et-la-non-representation-d-enfant",
+  "titre": "L'enlèvement de mineur et la non-représentation d'enfant",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 430 à 433.",
+  "essentiel": [
+   "L'enlèvement d'un mineur est puni plus sévèrement s'il est commis par fraude ou violences, et de l'emprisonnement à vie en cas de rançon ou de mort ; le parent qui ne représente pas l'enfant à celui qui en a la garde judiciaire commet la non-représentation d'enfant."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'enlèvement avec fraude ou violences (article 430)",
+   "L'enlèvement sans fraude ni violence (article 431)",
+   "La non-représentation d'enfant (article 432)",
+   "Le travail dangereux des enfants (article 433)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 185,
+  "slug": "185-l-arrestation-et-la-sequestration-arbitraires",
+  "titre": "L'arrestation et la séquestration arbitraires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 434 à 438 et 440.",
+  "essentiel": [
+   "Arrêter, détenir ou séquestrer une personne sans ordre des autorités légitimes et hors des cas où la loi ordonne de saisir les auteurs d'infractions est puni de cinq à dix ans ; la peine s'élève avec la durée et les circonstances, et diminue si la victime est libérée avant le dixième jour."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Les aggravations (article 435)",
+   "L'atténuation (article 436)",
+   "Les infractions voisines",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 186,
+  "slug": "186-la-reduction-en-esclavage",
+  "titre": "La réduction en esclavage",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 441 à 443.",
+  "essentiel": [
+   "La réduction en esclavage consiste à exercer sur une personne un des attributs du droit de propriété ; elle est punie de dix à vingt ans, son exploitation de cinq à quinze ans, et les deux deviennent passibles de l'emprisonnement à vie en présence d'une victime vulnérable ou d'un auteur en position d'autorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La réduction en esclavage (article 441)",
+   "L'exploitation (article 442)",
+   "L'emprisonnement à vie (article 443)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 187,
+  "slug": "187-la-denonciation-calomnieuse-et-la-revelation-du-secret-professionnel",
+  "titre": "La dénonciation calomnieuse et la révélation du secret professionnel",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 446 à 448.",
+  "essentiel": [
+   "La dénonciation calomnieuse punit celui qui dénonce sciemment un fait faux exposant autrui à une sanction ; la révélation du secret professionnel punit le dépositaire d'un secret qui le révèle hors des cas où la loi l'oblige ou l'autorise à dénoncer."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La dénonciation calomnieuse (article 446)",
+   "Le secret professionnel (article 447)",
+   "Le secret de la procédure (article 448)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 188,
+  "slug": "188-la-violation-de-domicile-et-de-correspondance",
+  "titre": "La violation de domicile et de correspondance",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 449 et 450.",
+  "essentiel": [
+   "Le Code pénal protège le domicile contre l'intrusion ou le maintien contre la volonté de l'occupant, délit poursuivi sur plainte de la victime, et la correspondance contre son ouverture ou sa suppression de mauvaise foi, sous réserve du droit des parents sur les lettres de leurs enfants mineurs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La violation de domicile par un particulier (article 449)",
+   "La violation de correspondance (article 450)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 189,
+  "slug": "189-l-abandon-de-famille-la-bigamie-et-l-adultere",
+  "titre": "L'abandon de famille, la bigamie et l'adultère",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 453 à 456.",
+  "essentiel": [
+   "Le Code pénal sanctionne le débiteur qui ne paie pas pendant plus de deux mois la pension alimentaire ou les subsides fixés par le juge, l'époux qui contracte un second mariage avant la dissolution du premier, et l'adultère, poursuivi seulement sur plainte du conjoint offensé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'abandon pécuniaire de famille (article 453)",
+   "La bigamie (article 455)",
+   "L'adultère (article 456)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 190,
+  "slug": "190-l-extorsion-le-chantage-et-l-abus-de-faiblesse",
+  "titre": "L'extorsion, le chantage et l'abus de faiblesse",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 472 à 476.",
+  "essentiel": [
+   "L'extorsion obtient par la force, la violence ou la contrainte un acte qui atteint le patrimoine de la victime, le chantage l'obtient par la menace de révélations, et l'abus de faiblesse ou l'exploitation d'une situation de gêne en profitent de la vulnérabilité de la victime."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'extorsion (article 474)",
+   "Le chantage (article 475)",
+   "L'abus de faiblesse et l'exploitation de la gêne",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 191,
+  "slug": "191-les-destructions-degradations-et-incendies-volontaires",
+  "titre": "Les destructions, dégradations et incendies volontaires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 485 à 491 et 493 à 495.",
+  "essentiel": [
+   "La destruction ou la dégradation volontaire du bien d'autrui est punie selon la nature du bien et le moyen employé, l'incendie et l'explosif en faisant un crime, et l'emprisonnement à vie étant encouru si elle cause la mort, une maladie ou une infirmité permanente."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La destruction des immeubles et ouvrages (article 485)",
+   "L'incendie et l'explosion (articles 486 à 489)",
+   "Les autres destructions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 192,
+  "slug": "192-les-principes-directeurs-du-proces-penal",
+  "titre": "Les principes directeurs du procès pénal",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 1 à 5.",
+  "essentiel": [
+   "Le Code de procédure pénale de 2018 s'ouvre sur cinq principes directeurs : séparation des fonctions de poursuite, d'instruction et de jugement, présomption d'innocence, mesures de contrainte contrôlées et proportionnées, procès équitable et contradictoire, délai raisonnable et double degré de juridiction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La séparation des fonctions (article 1)",
+   "La présomption d'innocence (article 2)",
+   "Les mesures de contrainte (article 3)",
+   "Le procès équitable (articles 4 et 5)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 193,
+  "slug": "193-l-assistance-de-l-avocat-au-cours-de-l-enquete",
+  "titre": "L'assistance de l'avocat au cours de l'enquête",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 90 à 95.",
+  "essentiel": [
+   "Dès l'enquête, le suspect, la victime et le témoin peuvent se faire assister d'un avocat, ou à défaut d'un parent ou d'un ami ; l'avocat est présent, relève les irrégularités au procès-verbal, et l'omission des formalités protectrices est sanctionnée par la nullité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les bénéficiaires (article 90)",
+   "Le déroulement (articles 91 et 92)",
+   "Le rôle de l'avocat (article 93)",
+   "La sanction (articles 94 et 95)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 194,
+  "slug": "194-la-plainte-avec-constitution-de-partie-civile-devant-le-juge-d-instruction",
+  "titre": "La plainte avec constitution de partie civile devant le juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 106 à 112.",
+  "essentiel": [
+   "La victime d'un crime ou d'un délit peut déclencher elle-même l'action publique en se constituant partie civile devant le juge d'instruction, à condition de consigner les frais ; si l'information aboutit à un non-lieu, elle s'expose à une action en dommages-intérêts pour abus de constitution de partie civile."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "La suite donnée à la plainte (article 107)",
+   "La constitution en cours d'information (article 108)",
+   "L'abus de constitution de partie civile (article 112)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 195,
+  "slug": "195-transports-perquisitions-et-restitutions-au-cours-de-l-instruction",
+  "titre": "Transports, perquisitions et restitutions au cours de l'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018, modifiée par la loi n° 2022-192 du 11 mars 2022), articles 113 à 121.",
+  "essentiel": [
+   "Le juge d'instruction peut se transporter sur les lieux, même hors de son ressort, et perquisitionner partout où se trouvent des objets utiles à la vérité ; les objets saisis peuvent être restitués sur requête, sous le contrôle de la chambre d'instruction, et la divulgation des documents saisis est punie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le transport sur les lieux",
+   "Les perquisitions et saisies",
+   "La restitution des objets saisis",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 196,
+  "slug": "196-l-audition-des-temoins-par-le-juge-d-instruction",
+  "titre": "L'audition des témoins par le juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 122 à 132.",
+  "essentiel": [
+   "Le juge d'instruction cite ou convoque toute personne dont la déposition lui paraît utile ; le témoin est tenu de comparaître, de prêter serment et de déposer, sous peine d'amende civile et de contrainte, et il est entendu séparément, hors la présence de l'inculpé, avec un procès-verbal rigoureusement formalisé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La convocation (article 122)",
+   "L'audition",
+   "Les obligations du témoin et leur sanction",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 197,
+  "slug": "197-les-mandats-du-juge-d-instruction",
+  "titre": "Les mandats du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 140 à 148.",
+  "essentiel": [
+   "Le juge d'instruction dispose de quatre mandats : le mandat de comparution met en demeure de se présenter, le mandat d'amener fait conduire devant le juge, le mandat de dépôt fait détenir, le mandat d'arrêt fait rechercher et incarcérer ; chacun obéit à des formes et à des délais stricts."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les quatre mandats (article 140)",
+   "Les formes (articles 141 et 142)",
+   "L'exécution et les délais",
+   "Le mandat d'arrêt (article 148)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 198,
+  "slug": "198-la-commission-rogatoire",
+  "titre": "La commission rogatoire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 131 et 188 à 192.",
+  "essentiel": [
+   "Par la commission rogatoire, le juge d'instruction délègue à un officier de police judiciaire de son ressort ou à un autre juge d'instruction l'accomplissement d'actes d'information précis, rattachés à l'infraction poursuivie ; le délégataire exerce ses pouvoirs dans ces limites, l'officier de police judiciaire ne pouvant jamais interroger ni confronter l'inculpé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les destinataires (article 188)",
+   "Les conditions de forme et de fond (article 188)",
+   "Les pouvoirs du délégataire",
+   "La garde à vue sur commission rogatoire (article 191)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 199,
+  "slug": "199-l-expertise-au-cours-de-l-instruction",
+  "titre": "L'expertise au cours de l'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 193 à 204.",
+  "essentiel": [
+   "Lorsqu'une question d'ordre technique se pose, le juge d'instruction ordonne une expertise, en principe confiée à un expert unique choisi sur la liste nationale, qui opère sous son contrôle, dans un délai imparti, et dont les conclusions sont soumises aux parties."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La décision d'expertise",
+   "L'expert",
+   "Le déroulement",
+   "Le rapport et la contre-expertise",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 200,
+  "slug": "200-le-dessaisissement-du-juge-d-instruction",
+  "titre": "Le dessaisissement du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 103 à 105.",
+  "essentiel": [
+   "Dans l'intérêt d'une bonne administration de la justice, le président du tribunal peut dessaisir un juge d'instruction au profit d'un autre, à la requête du procureur, de l'inculpé ou de la partie civile, et le procureur général peut, après avis conforme de la Cour d'Appel, charger tout juge d'instruction du ressort d'informer, même hors de sa compétence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le dessaisissement par le président du tribunal (article 103)",
+   "La désignation par le procureur général (article 104)",
+   "La limite (article 105)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 201,
+  "slug": "201-le-non-lieu-et-la-reprise-de-l-information-sur-charges-nouvelles",
+  "titre": "Le non-lieu et la reprise de l'information sur charges nouvelles",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 209 à 211, 216, 218 et 223 à 225.",
+  "essentiel": [
+   "Le juge d'instruction rend une ordonnance de non-lieu lorsque les faits ne sont pas punissables, que l'auteur reste inconnu, que les charges sont insuffisantes ou que l'action publique est éteinte ; ce non-lieu protège l'inculpé, sauf survenance de charges nouvelles, dont seul le ministère public apprécie l'opportunité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant le règlement (article 209)",
+   "Les cas de non-lieu (article 211)",
+   "Les effets de l'ordonnance",
+   "La reprise sur charges nouvelles",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 202,
+  "slug": "202-l-appel-des-ordonnances-du-juge-d-instruction",
+  "titre": "L'appel des ordonnances du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 217 et 219 à 222.",
+  "essentiel": [
+   "Le ministère public peut faire appel de toute ordonnance du juge d'instruction, alors que l'inculpé et la partie civile ne peuvent attaquer que les ordonnances limitativement énumérées, dans un délai de soixante-douze heures, devant la Chambre d'instruction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'appel du ministère public (article 219)",
+   "L'appel de l'inculpé (article 220)",
+   "L'appel de la partie civile (article 221)",
+   "Délai, notification et effets",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 203,
+  "slug": "203-les-fonctionnaires-et-agents-charges-de-certaines-fonctions-de-police-judiciaire",
+  "titre": "Les fonctionnaires et agents chargés de certaines fonctions de police judiciaire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 34 à 41.",
+  "essentiel": [
+   "À côté des officiers et agents de police judiciaire, le Code confie des pouvoirs de police judiciaire limités aux inspecteurs et agents assermentés des Eaux et Forêts, aux fonctionnaires investis par des textes spéciaux et aux gardes particuliers assermentés, chacun dans son domaine et sous des conditions strictes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les inspecteurs et agents des Eaux et Forêts",
+   "Les fonctionnaires des administrations",
+   "Les gardes particuliers assermentés (article 41)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 204,
+  "slug": "204-l-apprehension-par-toute-personne-et-la-decouverte-d-un-cadavre",
+  "titre": "L'appréhension par toute personne et la découverte d'un cadavre",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 88 et 89.",
+  "essentiel": [
+   "En cas de crime flagrant ou de délit flagrant puni d'emprisonnement, tout citoyen peut appréhender l'auteur et le conduire à l'officier de police judiciaire le plus proche ; et la découverte d'un cadavre dont la cause de la mort est inconnue ou suspecte déclenche une enquête immédiate sous l'autorité du procureur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'appréhension par toute personne (article 88)",
+   "La découverte d'un cadavre (article 89)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 205,
+  "slug": "205-composition-publicite-et-police-de-l-audience-correctionnelle",
+  "titre": "Composition, publicité et police de l'audience correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 408 à 415.",
+  "essentiel": [
+   "Le tribunal correctionnel, présidé par le président du tribunal ou un juge désigné, siège en audience publique, sauf huis clos ordonné pour danger pour l'ordre ou les mœurs ; son président détient la police de l'audience et réprime sur-le-champ les troubles."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La composition (articles 408 et 409)",
+   "La publicité (article 410)",
+   "La police de l'audience",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 206,
+  "slug": "206-la-comparution-du-prevenu-devant-le-tribunal-correctionnel",
+  "titre": "La comparution du prévenu devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 416 à 427.",
+  "essentiel": [
+   "Le prévenu régulièrement cité à personne doit comparaître, faute de quoi il est jugé contradictoirement ; il n'est jugé par défaut que si la citation ne l'a pas touché et qu'il n'en a pas eu connaissance, et il peut, pour les infractions les moins graves, demander à être jugé en son absence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'ouverture des débats",
+   "Contradictoire ou défaut",
+   "Le jugement en l'absence du prévenu",
+   "L'assistance (article 427)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 207,
+  "slug": "207-la-constitution-de-partie-civile-a-l-audience-correctionnelle",
+  "titre": "La constitution de partie civile à l'audience correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 428 à 436.",
+  "essentiel": [
+   "La victime d'un délit peut se constituer partie civile à l'audience même, avant l'audience au greffe ou pendant l'audience jusqu'au prononcé du jugement sur le siège ou la mise en délibéré, pour demander réparation ; elle ne peut plus alors être entendue comme témoin, et son absence vaut désistement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les formes",
+   "Les effets",
+   "L'absence de la partie civile",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 208,
+  "slug": "208-la-preuve-en-matiere-correctionnelle",
+  "titre": "La preuve en matière correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 437 à 443 et 466.",
+  "essentiel": [
+   "Sauf exception légale, l'infraction se prouve par tout moyen et le juge décide selon son intime conviction, à partir des seules preuves débattues contradictoirement devant lui ; l'aveu n'est qu'un élément parmi d'autres et les procès-verbaux ne valent en principe que simples renseignements."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les principes (article 437)",
+   "La valeur des procès-verbaux",
+   "Les autres preuves",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 209,
+  "slug": "209-les-temoins-devant-le-tribunal-correctionnel",
+  "titre": "Les témoins devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 444 à 465.",
+  "essentiel": [
+   "Devant le tribunal correctionnel, les témoins sont isolés avant leur déposition, prêtent serment, déposent séparément et oralement, et le président peut faire consigner et poursuivre un faux témoignage ; certains proches du prévenu et les mineurs de seize ans sont entendus sans serment."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant la déposition",
+   "Les obligations du témoin",
+   "Le serment et ses exceptions",
+   "La déposition",
+   "Le faux témoignage à l'audience (article 465)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 210,
+  "slug": "210-le-jugement-du-tribunal-correctionnel",
+  "titre": "Le jugement du tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 480 à 495.",
+  "essentiel": [
+   "Après la discussion où le prévenu parle le dernier, le tribunal correctionnel condamne, requalifie en contravention, absout, se déclare incompétent si le fait est un crime, ou relaxe, et il doit délivrer au condamné des avertissements précis sur l'acquiescement, le sursis et le paiement des amendes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La discussion (articles 480 à 483)",
+   "Le prononcé (articles 484 et 485)",
+   "Les décisions possibles",
+   "Les avertissements obligatoires",
+   "Le sort du prévenu détenu",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 211,
+  "slug": "211-les-frais-de-justice-et-les-restitutions-devant-le-tribunal-correctionnel",
+  "titre": "Les frais de justice et les restitutions devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 496 à 503.",
+  "essentiel": [
+   "Le condamné supporte les frais envers l'État, le relaxé n'en supporte aucun sauf démence, la partie civile qui succombe en est tenue sauf décharge motivée ; le tribunal statue aussi sur les dommages-intérêts pour abus de constitution de partie civile et sur la restitution des objets saisis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Qui paie les frais ?",
+   "L'abus de constitution de partie civile (article 496)",
+   "La restitution des objets saisis",
+   "La contrainte par corps (article 497)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 212,
+  "slug": "212-le-tribunal-de-simple-police",
+  "titre": "Le tribunal de simple police",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 531 à 533, 543 à 554 et 581 à 584.",
+  "essentiel": [
+   "Le tribunal de simple police, formation à juge unique du tribunal, juge les contraventions selon des règles largement empruntées au tribunal correctionnel, avec une force probante renforcée des procès-verbaux et un appel ouvert sous conditions devant la Cour d'Appel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Organisation et saisine",
+   "L'instruction à l'audience",
+   "Les décisions (articles 548 à 551)",
+   "L'appel (articles 581 à 584)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 213,
+  "slug": "213-les-citations-et-significations-en-matiere-penale",
+  "titre": "Les citations et significations en matière pénale",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 585 à 602.",
+  "essentiel": [
+   "Les citations et significations sont faites par commissaire de Justice, qui doit d'abord toucher la personne elle-même, puis à défaut une personne présente au domicile, la mairie ou le parquet, en respectant des délais de comparution qui varient avec la distance ; la nullité n'est encourue qu'en cas d'atteinte aux intérêts du destinataire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La citation",
+   "Les délais de comparution (article 587)",
+   "La remise de l'acte",
+   "Nullités et responsabilité",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 214,
+  "slug": "214-les-juridictions-specialisees-pour-la-criminalite-et-la-delinquance-organisees",
+  "titre": "Les juridictions spécialisées pour la criminalité et la délinquance organisées",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 642 à 647.",
+  "essentiel": [
+   "Pour certains crimes et délits dont la liste est fixée par décret, la compétence territoriale d'un tribunal de première instance, d'un tribunal criminel et d'une Cour d'Appel peut être étendue au ressort d'une ou plusieurs Cours d'Appel, avec des magistrats spécialisés qui exercent une compétence concurrente à celle des juridictions ordinaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation (articles 642 et 643)",
+   "La compétence concurrente (article 644)",
+   "Le dessaisissement au profit du pôle (articles 645 et 646)",
+   "La coordination (article 647)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 215,
+  "slug": "215-le-faux-et-la-disparition-des-pieces-d-une-procedure",
+  "titre": "Le faux et la disparition des pièces d'une procédure",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 648 à 656.",
+  "essentiel": [
+   "Le Code organise la vérification des pièces arguées de faux, par le procureur et le juge d'instruction, et l'incident de faux à l'audience ; il prévoit aussi la reconstitution des minutes et procédures détruites ou égarées, à partir des copies, du plumitif ou, à défaut, par la reprise de l'instruction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La pièce arguée de faux dans un dépôt public (article 648)",
+   "L'information pour faux en écriture",
+   "L'incident de faux à l'audience (article 652)",
+   "La disparition des pièces (articles 653 à 656)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 216,
+  "slug": "216-les-depositions-des-membres-du-gouvernement-et-des-representants-etrangers",
+  "titre": "Les dépositions des membres du Gouvernement et des représentants étrangers",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 657 à 661.",
+  "essentiel": [
+   "Un ministre ne comparaît comme témoin qu'avec l'autorisation du Conseil des ministres donnée par décret ; à défaut, sa déposition est reçue par écrit à sa demeure par un haut magistrat, et la déposition d'un représentant d'une puissance étrangère passe par le ministre des Affaires étrangères."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les ministres",
+   "Les représentants des puissances étrangères (article 661)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 217,
+  "slug": "217-le-reglement-de-juges-et-les-renvois-d-un-tribunal-a-un-autre",
+  "titre": "Le règlement de juges et les renvois d'un tribunal à un autre",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 662 à 671.",
+  "essentiel": [
+   "Le conflit de compétence entre deux juridictions saisies de la même infraction se règle par la Chambre d'instruction ou la Cour de cassation, et la Cour de cassation peut renvoyer une affaire à une autre juridiction du même ordre pour impossibilité de composition, interruption du cours de la justice, suspicion légitime ou sûreté publique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le règlement de juges",
+   "Le renvoi d'un tribunal à un autre (article 667)",
+   "Les autres renvois",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 218,
+  "slug": "218-la-recusation-des-juges-en-matiere-penale",
+  "titre": "La récusation des juges en matière pénale",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 672 à 679.",
+  "essentiel": [
+   "Tout juge du siège peut être récusé pour l'une des neuf causes légales, par requête motivée adressée à peine de nullité au premier président de la Cour d'Appel, qui statue sans recours ; les magistrats du ministère public ne peuvent pas être récusés."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les causes (article 672)",
+   "La procédure (articles 673 à 675)",
+   "Cas particuliers",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 219,
+  "slug": "219-les-infractions-commises-a-l-audience",
+  "titre": "Les infractions commises à l'audience",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 680 à 683.",
+  "essentiel": [
+   "Les infractions commises à l'audience sont jugées selon une procédure d'exception, nonobstant les règles ordinaires de compétence : la contravention et le délit peuvent être jugés sur-le-champ par la juridiction elle-même, tandis que le crime donne lieu à l'arrestation de l'auteur et à l'ouverture d'une information."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le principe (article 680)",
+   "Le régime selon la gravité",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 220,
+  "slug": "220-les-crimes-et-delits-commis-par-les-prefets-et-les-officiers-de-police-judiciaire",
+  "titre": "Les crimes et délits commis par les préfets et les officiers de police judiciaire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 693 à 702.",
+  "essentiel": [
+   "Lorsqu'un membre du corps préfectoral ou un officier de police judiciaire est susceptible d'être inculpé, le Code écarte les juridictions de son ressort : la Cour de cassation désigne la juridiction ou instruit elle-même pour les préfets, et le procureur général désigne la juridiction pour l'officier de police judiciaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le préfet poursuivi pour des faits commis hors de ses fonctions",
+   "Le préfet ou sous-préfet poursuivi pour des faits commis dans ses fonctions",
+   "L'officier de police judiciaire (articles 701 et 702)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 221,
+  "slug": "221-les-crimes-et-delits-commis-a-l-etranger",
+  "titre": "Les crimes et délits commis à l'étranger",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 703 à 710.",
+  "essentiel": [
+   "Les juridictions ivoiriennes peuvent juger l'Ivoirien auteur d'un crime à l'étranger, et d'un délit sous condition de double incrimination, le complice agissant en Côte d'Ivoire, et l'étranger qui attente à la sûreté de l'État ou contrefait le Sceau ou la monnaie, sauf jugement définitif déjà intervenu à l'étranger."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La compétence personnelle active (article 703)",
+   "Les autres chefs de compétence",
+   "Les conditions de poursuite",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 222,
+  "slug": "222-l-execution-des-sentences-penales-et-ses-incidents",
+  "titre": "L'exécution des sentences pénales et ses incidents",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 711 à 716.",
+  "essentiel": [
+   "Le ministère public et les parties poursuivent chacun l'exécution de la décision pénale, qui n'a lieu à la requête du parquet qu'une fois la décision définitive ou acceptée, et les incidents contentieux d'exécution sont tranchés par la juridiction qui a statué, en chambre du conseil."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les acteurs (articles 711 et 713)",
+   "L'acquiescement et ses avantages (article 713)",
+   "Les incidents d'exécution (articles 714 à 716)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 223,
+  "slug": "223-la-detention-dans-les-etablissements-penitentiaires",
+  "titre": "La détention dans les établissements pénitentiaires",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 717 à 722 et 729 à 733.",
+  "essentiel": [
+   "Les détenus provisoires sont placés en maison d'arrêt, les condamnés en maison pénale ou en maison de correction selon la nature de l'infraction, avec séparation des hommes et des femmes, des mineurs et des majeurs, et nul ne peut être détenu sans titre inscrit au registre d'écrou."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les catégories d'établissements",
+   "Les garanties des détenus",
+   "Le registre d'écrou (articles 729 et 730)",
+   "La discipline (article 731)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 224,
+  "slug": "224-le-juge-de-l-application-des-peines-et-l-execution-des-peines-privatives-de-liberte",
+  "titre": "Le juge de l'application des peines et l'exécution des peines privatives de liberté",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 723 à 728.",
+  "essentiel": [
+   "Dans chaque tribunal, un juge de l'application des peines suit l'exécution des peines des condamnés, détermine leur traitement pénitentiaire et accorde le placement à l'extérieur, la semi-liberté et les permissions de sortir, tandis que les condamnés de droit commun sont astreints au travail."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le régime de détention",
+   "Le juge de l'application des peines (articles 725 et 726)",
+   "Les mesures d'aménagement (article 727)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 225,
+  "slug": "225-la-contrainte-par-corps",
+  "titre": "La contrainte par corps",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 740 à 744, 752 et 753.",
+  "essentiel": [
+   "La contrainte par corps est l'incarcération du condamné qui ne paie pas une condamnation pécuniaire au profit du Trésor public ; sa durée, fixée par la juridiction selon un barème, est réduite de moitié pour l'insolvable et exclue pour les mineurs de dix-huit ans et les condamnés sexagénaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le principe (article 740)",
+   "Le barème (article 741)",
+   "Les limites",
+   "Comment l'éviter ou y mettre fin (articles 752 et 753)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 226,
+  "slug": "226-le-recouvrement-des-condamnations-pecuniaires",
+  "titre": "Le recouvrement des condamnations pécuniaires",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 745 à 751.",
+  "essentiel": [
+   "Le condamné dispose de trois mois après que la décision est devenue définitive pour payer spontanément au Trésor sur présentation de trois extraits délivrés par le greffier en chef ; à défaut, le parquet fait recouvrer par les voies de droit ou par la contrainte par corps."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les débiteurs (article 745)",
+   "Le paiement volontaire",
+   "Le recouvrement forcé (article 749)",
+   "Les condamnations au profit des particuliers (article 751)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 227,
+  "slug": "227-la-protection-des-mineurs-victimes-ou-temoins",
+  "titre": "La protection des mineurs victimes ou témoins",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 783 à 786.",
+  "essentiel": [
+   "Le mineur impliqué dans une procédure pénale bénéficie de l'assistance de la protection judiciaire de l'enfance et de la jeunesse ; victime, il peut agir jusqu'à deux ans après sa majorité, se voir désigner un tuteur ad hoc, et ne peut être entendu avant seize ans qu'en présence de son représentant légal ou d'un éducateur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'avis au service de protection (article 783)",
+   "Le droit d'agir prolongé (article 784)",
+   "Le tuteur ad hoc (article 785)",
+   "L'audition (article 786)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 228,
+  "slug": "228-la-poursuite-et-la-garde-a-vue-des-mineurs",
+  "titre": "La poursuite et la garde à vue des mineurs",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 787 à 795 et 799.",
+  "essentiel": [
+   "Le procureur poursuit les infractions des mineurs de dix-huit ans et peut recourir au classement sans suite sous condition ; la garde à vue est interdite avant treize ans, encadrée au-delà, et le mineur n'est jugé que par les juridictions pour mineurs, avec l'assistance d'un avocat."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le classement sans suite sous condition (articles 788 et 789)",
+   "La garde à vue (articles 790 à 793)",
+   "La juridiction et la défense",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 229,
+  "slug": "229-le-droit-constitutionnel-definition-objet-et-sources",
+  "titre": "Le droit constitutionnel : définition, objet et sources",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 1er, 49 et 136.",
+  "essentiel": [
+   "Le droit constitutionnel est la branche du droit public qui étudie les règles relatives à l'organisation de l'État, à la dévolution et à l'exercice du pouvoir politique et à la garantie des droits et libertés, règles dont la source principale est la Constitution, complétée par les lois organiques, la jurisprudence constitutionnelle et la coutume."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Définition",
+   "L'objet",
+   "Les sources",
+   "Droit constitutionnel et science politique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 230,
+  "slug": "230-la-notion-de-constitution",
+  "titre": "La notion de Constitution",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 134, 177 et 178.",
+  "essentiel": [
+   "La Constitution s'entend, au sens matériel, de l'ensemble des règles relatives à l'organisation et au fonctionnement du pouvoir et, au sens formel, du texte adopté et révisé selon une procédure plus solennelle que celle des lois ordinaires, ce qui lui confère la suprématie dans l'ordre juridique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux sens du mot",
+   "Les fonctions de la Constitution",
+   "Les classifications",
+   "La Constitution ivoirienne de 2016",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 231,
+  "slug": "231-la-hierarchie-des-normes-et-la-suprematie-de-la-constitution",
+  "titre": "La hiérarchie des normes et la suprématie de la Constitution",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 123, 134, 135, 137 et 138.",
+  "essentiel": [
+   "L'ordre juridique est une pyramide de normes où chaque norme tire sa validité de la norme supérieure ; la Constitution en occupe le sommet, les traités ratifiés se placent au-dessus des lois, et la suprématie constitutionnelle n'est effective que grâce au contrôle du Conseil constitutionnel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La pyramide des normes",
+   "La théorie de Kelsen",
+   "Les garanties de la suprématie constitutionnelle",
+   "Les conditions de la supériorité des traités (article 123)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 232,
+  "slug": "232-le-pouvoir-constituant-originaire-et-l-etablissement-des-constitutions",
+  "titre": "Le pouvoir constituant originaire et l'établissement des Constitutions",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 50, 51 et 184.",
+  "essentiel": [
+   "Le pouvoir constituant originaire est celui qui établit une Constitution nouvelle, hors de tout cadre juridique préexistant ; juridiquement illimité, il s'exerce selon des procédés démocratiques (assemblée constituante, référendum) ou non démocratiques (octroi, pacte), et c'est par référendum que la Constitution ivoirienne de 2016 a été adoptée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les caractères du pouvoir constituant originaire",
+   "Les procédés d'établissement",
+   "L'exemple ivoirien",
+   "Les limites de fait",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 233,
+  "slug": "233-le-pouvoir-constituant-derive-et-les-limites-de-la-revision",
+  "titre": "Le pouvoir constituant dérivé et les limites de la révision",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 177 et 178 ; loi organique n° 2022-222 du 25 mars 2022, article 23.",
+  "essentiel": [
+   "Le pouvoir constituant dérivé est le pouvoir de réviser la Constitution selon la procédure qu'elle organise elle-même ; il est limité quant à la procédure, quant aux circonstances et quant au fond, la forme républicaine du Gouvernement et la laïcité de l'État étant intangibles."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Pouvoir originaire et pouvoir dérivé",
+   "La procédure ivoirienne (article 177)",
+   "Les limites",
+   "Le débat sur la valeur des limites",
+   "Les révisions de la Constitution de 2016",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 234,
+  "slug": "234-les-constitutions-de-la-cote-d-ivoire",
+  "titre": "Les Constitutions de la Côte d'Ivoire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 183 et 184.",
+  "essentiel": [
+   "La Côte d'Ivoire indépendante a connu trois Constitutions, celles du 3 novembre 1960, du 1er août 2000 et du 8 novembre 2016, cette dernière fondant la Troisième République et ayant été révisée en 2020 et en 2023."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les étapes",
+   "Les innovations de 2016",
+   "Les révisions",
+   "La continuité juridique (articles 183 et 184)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 235,
+  "slug": "235-la-notion-d-etat-et-ses-elements-constitutifs",
+  "titre": "La notion d'État et ses éléments constitutifs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 48 à 50.",
+  "essentiel": [
+   "L'État est une personne morale de droit public qui réunit trois éléments, une population, un territoire et un pouvoir politique organisé, auxquels s'ajoute la souveraineté qui le distingue des autres collectivités ; la Constitution ivoirienne le consacre comme une République indépendante et souveraine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "Population, peuple et Nation",
+   "Les symboles de l'État (article 48)",
+   "Les caractères de la République (article 49)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 236,
+  "slug": "236-la-souverainete-de-l-etat-et-ses-limites",
+  "titre": "La souveraineté de l'État et ses limites",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 48, 120 à 124.",
+  "essentiel": [
+   "La souveraineté est le pouvoir suprême de l'État, qui ne connaît pas d'autorité supérieure dans l'ordre interne et n'est soumis, dans l'ordre international, qu'aux engagements qu'il accepte ; la Constitution ivoirienne admet toutefois des abandons partiels de souveraineté au profit de l'unité africaine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux faces de la souveraineté",
+   "Les attributs",
+   "Les limites acceptées",
+   "Souveraineté de l'État et souveraineté dans l'État",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 237,
+  "slug": "237-l-etat-unitaire-centralisation-deconcentration-et-decentralisation",
+  "titre": "L'État unitaire : centralisation, déconcentration et décentralisation",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49 et 170 à 174.",
+  "essentiel": [
+   "L'État unitaire possède un seul centre de pouvoir politique et une seule Constitution ; il peut être centralisé, déconcentré ou décentralisé, et la Côte d'Ivoire, République une et indivisible, combine la déconcentration autour du préfet et la décentralisation au profit des régions et des communes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les degrés de l'État unitaire",
+   "Les conditions de la décentralisation",
+   "Le contrôle de tutelle (article 172)",
+   "Décentralisation et fédéralisme",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 238,
+  "slug": "238-l-etat-federal-la-confederation-et-les-unions-d-etats",
+  "titre": "L'État fédéral, la confédération et les unions d'États",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49, 124 et 125.",
+  "essentiel": [
+   "L'État fédéral superpose un État fédéral et des États fédérés qui participent à la décision commune tout en gardant leur autonomie constitutionnelle, alors que la confédération n'est qu'une association d'États souverains liés par un traité ; la Côte d'Ivoire, État unitaire, s'inscrit pour sa part dans des organisations d'intégration africaine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'État fédéral : trois principes",
+   "La confédération",
+   "Comparaison",
+   "Les organisations d'intégration",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 239,
+  "slug": "239-l-etat-de-droit",
+  "titre": "L'État de droit",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 1er, 135, 138 et 140.",
+  "essentiel": [
+   "L'État de droit est l'État qui se soumet lui-même au droit : ses organes agissent selon des règles hiérarchisées, sous le contrôle de juges indépendants, pour garantir les droits et libertés ; le préambule de la Constitution ivoirienne en fait un objectif explicite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Origine de la notion",
+   "Les éléments de l'État de droit",
+   "Les limites",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 240,
+  "slug": "240-la-theorie-de-la-separation-des-pouvoirs",
+  "titre": "La théorie de la séparation des pouvoirs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule, articles 63, 85 et 139 ; Montesquieu, De l'esprit des lois (1748), livre XI, chapitre 6.",
+  "essentiel": [
+   "La séparation des pouvoirs confie les fonctions législative, exécutive et juridictionnelle à des organes distincts pour que le pouvoir arrête le pouvoir ; la Constitution ivoirienne l'affirme dans son préambule et la traduit par l'organisation de trois pouvoirs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les origines",
+   "Le contenu de la théorie",
+   "La traduction ivoirienne",
+   "Lecture critique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 241,
+  "slug": "241-separation-souple-et-separation-rigide-des-pouvoirs",
+  "titre": "Séparation souple et séparation rigide des pouvoirs",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83, 93, 117 et 139.",
+  "essentiel": [
+   "La doctrine classe les régimes selon le degré de séparation des pouvoirs : la séparation souple, avec collaboration et moyens d'action réciproques, caractérise le régime parlementaire, et la séparation rigide, avec indépendance organique, caractérise le régime présidentiel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les critères de distinction",
+   "Les moyens d'action réciproques",
+   "Application au cas ivoirien",
+   "Les limites du classement",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 242,
+  "slug": "242-le-regime-parlementaire",
+  "titre": "Le régime parlementaire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83 et 117 ; doctrine classique.",
+  "essentiel": [
+   "Le régime parlementaire repose sur un exécutif bicéphale, un Gouvernement politiquement responsable devant le Parlement et un droit de dissolution qui fait équilibre ; né au Royaume-Uni, il est moniste ou dualiste selon que le Gouvernement répond devant le seul Parlement ou aussi devant le chef de l'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments du régime parlementaire",
+   "Les variantes",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 243,
+  "slug": "243-le-parlementarisme-rationalise",
+  "titre": "Le parlementarisme rationalisé",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 101, 103, 106 à 108 et 112 ; Constitution française du 4 octobre 1958.",
+  "essentiel": [
+   "Le parlementarisme rationalisé encadre par des règles juridiques les relations entre le Gouvernement et le Parlement pour assurer la stabilité gouvernementale et l'efficacité de l'action publique ; la Constitution ivoirienne en reprend plusieurs techniques, notamment la délimitation du domaine de la loi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Origine",
+   "Les techniques",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 244,
+  "slug": "244-le-regime-presidentiel",
+  "titre": "Le régime présidentiel",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 55, 63 et 74 ; Constitution des États-Unis du 17 septembre 1787.",
+  "essentiel": [
+   "Le régime présidentiel associe un exécutif monocéphale élu par le peuple et un Parlement indépendant, sans responsabilité politique du Gouvernement ni droit de dissolution ; son modèle est la Constitution américaine de 1787, et son dérivé africain le plus courant est le présidentialisme."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les caractères du régime présidentiel",
+   "Le modèle américain",
+   "Régime présidentiel et présidentialisme",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 245,
+  "slug": "245-le-regime-semi-presidentiel-et-la-cohabitation",
+  "titre": "Le régime semi-présidentiel et la cohabitation",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution française du 4 octobre 1958 ; Maurice Duverger, Échec au roi (1978) ; Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 70 et 83.",
+  "essentiel": [
+   "Le régime semi-présidentiel, analysé par Maurice Duverger, combine un Président élu au suffrage universel direct disposant de pouvoirs propres et un Gouvernement responsable devant le Parlement ; quand la majorité parlementaire s'oppose au Président, il en résulte une cohabitation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les trois critères de Duverger",
+   "La cohabitation",
+   "Le cas ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 246,
+  "slug": "246-la-nature-du-regime-politique-ivoirien",
+  "titre": "La nature du régime politique ivoirien",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 54, 55, 63, 64, 70, 73, 75, 83, 93 et 117.",
+  "essentiel": [
+   "Le régime ivoirien est un régime présidentiel à prépondérance présidentielle : le Président, élu au suffrage universel direct, détient seul le pouvoir exécutif et le Gouvernement n'est responsable que devant lui, tandis que le Parlement, qui ne peut être dissous, contrôle sans pouvoir renverser."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les traits présidentiels",
+   "Les traits de prépondérance présidentielle",
+   "Les contrepoids",
+   "Qualification doctrinale",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 247,
+  "slug": "247-le-bicamerisme",
+  "titre": "Le bicamérisme",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 85, 87, 98, 104, 110 et 112.",
+  "essentiel": [
+   "Le bicamérisme organise le Parlement en deux chambres ; rétabli en Côte d'Ivoire par la Constitution de 2016, il associe une Assemblée nationale élue au suffrage universel direct et un Sénat représentant les collectivités territoriales et les Ivoiriens de l'extérieur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les justifications du bicamérisme",
+   "Égalitaire ou inégalitaire",
+   "Le bicamérisme ivoirien",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 248,
+  "slug": "248-souverainete-nationale-et-souverainete-populaire",
+  "titre": "Souveraineté nationale et souveraineté populaire",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49 à 51 et 96 ; Rousseau, Du contrat social (1762) ; Sieyès.",
+  "essentiel": [
+   "Deux théories désignent le titulaire de la souveraineté : la souveraineté nationale l'attribue à la Nation, être abstrait qui s'exprime par des représentants, et la souveraineté populaire au peuple réel, chaque citoyen en détenant une part ; la Constitution ivoirienne retient la souveraineté du peuple tout en écartant le mandat impératif."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Comparaison",
+   "La synthèse ivoirienne",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 249,
+  "slug": "249-democratie-directe-representative-et-semi-directe",
+  "titre": "Démocratie directe, représentative et semi-directe",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 49, 51, 75, 96 et 177.",
+  "essentiel": [
+   "La démocratie peut être directe, quand le peuple décide lui-même, représentative, quand il élit des représentants qui décident pour lui, ou semi-directe, quand elle combine la représentation et des procédés d'intervention directe du peuple comme le référendum ; c'est ce dernier modèle que retient la Côte d'Ivoire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les trois formes",
+   "Les procédés de démocratie semi-directe",
+   "Le cas ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 250,
+  "slug": "250-le-referendum",
+  "titre": "Le référendum",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 74, 75, 127 et 177 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, article 49.",
+  "essentiel": [
+   "Le référendum est la procédure par laquelle le peuple adopte ou rejette directement un texte ; en Côte d'Ivoire il est législatif à l'initiative du Président de la République ou constituant pour approuver les révisions, et le Conseil constitutionnel en contrôle la régularité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les classifications",
+   "Le référendum législatif ivoirien (article 75)",
+   "Le référendum constituant (article 177)",
+   "L'organisation et le contrôle",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 251,
+  "slug": "251-le-suffrage-et-ses-caracteres",
+  "titre": "Le suffrage et ses caractères",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 52, 55, 86 et 87.",
+  "essentiel": [
+   "Le suffrage est le procédé par lequel les citoyens désignent leurs gouvernants ou se prononcent sur un texte ; en Côte d'Ivoire il est universel, libre, égal et secret, ouvert aux nationaux des deux sexes âgés d'au moins dix-huit ans jouissant de leurs droits civils et politiques."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Suffrage restreint et suffrage universel",
+   "Les caractères du suffrage ivoirien",
+   "Suffrage direct et indirect",
+   "L'organisation et le contrôle",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 252,
+  "slug": "252-les-modes-de-scrutin-majoritaire-proportionnel-et-mixte",
+  "titre": "Les modes de scrutin : majoritaire, proportionnel et mixte",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 56 ; Maurice Duverger, Les partis politiques (1951).",
+  "essentiel": [
+   "Le mode de scrutin transforme les voix en sièges : le scrutin majoritaire attribue le siège au candidat ou à la liste arrivé en tête, la représentation proportionnelle répartit les sièges selon les voix, et les systèmes mixtes combinent les deux ; l'élection présidentielle ivoirienne a lieu au scrutin majoritaire à deux tours."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le scrutin majoritaire",
+   "La représentation proportionnelle",
+   "Les systèmes mixtes",
+   "Les lois de Duverger",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 253,
+  "slug": "253-les-partis-politiques-et-l-opposition",
+  "titre": "Les partis politiques et l'opposition",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 25, 29 et 100.",
+  "essentiel": [
+   "Les partis politiques sont des organisations durables qui cherchent à conquérir et exercer le pouvoir par les élections ; la Constitution ivoirienne garantit leur liberté et le droit d'opposition, mais interdit les partis fondés sur des bases régionales, confessionnelles, tribales, ethniques ou raciales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La notion de parti politique",
+   "Les systèmes de partis",
+   "Le régime constitutionnel ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 254,
+  "slug": "254-les-fondements-du-controle-de-constitutionnalite",
+  "titre": "Les fondements du contrôle de constitutionnalité",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126, 137 et 138 ; Hans Kelsen ; Cour suprême des États-Unis, Marbury contre Madison, 1803.",
+  "essentiel": [
+   "Le contrôle de constitutionnalité vérifie que la loi respecte la Constitution ; il découle de la suprématie de la Constitution et de la hiérarchie des normes, et la Constitution ivoirienne le confie au Conseil constitutionnel, juge de la conformité de la loi au bloc de constitutionnalité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les fondements théoriques",
+   "Les objections historiques",
+   "La naissance du contrôle",
+   "Les effets en Côte d'Ivoire",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 255,
+  "slug": "255-les-modeles-de-justice-constitutionnelle",
+  "titre": "Les modèles de justice constitutionnelle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126, 134 et 135 ; modèles américain et européen.",
+  "essentiel": [
+   "Deux grands modèles organisent le contrôle de constitutionnalité : le modèle américain, diffus et concret, confié à tous les juges, et le modèle européen ou kelsénien, concentré dans une juridiction spécialisée ; la Côte d'Ivoire suit le modèle concentré en ouvrant aux plaideurs la voie de l'exception."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Comparaison des modèles",
+   "Les modèles africains",
+   "Le modèle ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 256,
+  "slug": "256-le-bloc-de-constitutionnalite-et-les-techniques-de-controle",
+  "titre": "Le bloc de constitutionnalité et les techniques de contrôle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, préambule et articles 126, 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel.",
+  "essentiel": [
+   "Le bloc de constitutionnalité est l'ensemble des normes de valeur constitutionnelle au regard desquelles le juge contrôle la loi ; le Conseil constitutionnel ivoirien est juge de la conformité de la loi à ce bloc, qui comprend au moins le corps de la Constitution et son préambule."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le contenu du bloc",
+   "Les techniques de contrôle",
+   "Les normes de référence et la loi organique",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 257,
+  "slug": "257-le-conseil-constitutionnel-composition-et-statut-des-membres",
+  "titre": "Le Conseil constitutionnel : composition et statut des membres",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 126 et 128 à 132 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 3 à 9.",
+  "essentiel": [
+   "Le Conseil constitutionnel se compose d'un Président, des anciens Présidents de la République sauf renonciation et de six conseillers nommés pour six ans non renouvelables ; ses membres, assimilés aux magistrats de l'ordre judiciaire, sont protégés par des incompatibilités et une immunité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La composition (article 128 de la Constitution ; article 3 de la loi organique)",
+   "Le mandat",
+   "Le statut",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 258,
+  "slug": "258-le-conseil-constitutionnel-fonctionnement-et-autorite-des-decisions",
+  "titre": "Le Conseil constitutionnel : fonctionnement et autorité des décisions",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 137 et 138 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 10 à 21.",
+  "essentiel": [
+   "Le Conseil constitutionnel délibère à huis clos, avec au moins cinq membres et à la majorité des présents, après une instruction confiée à un rapporteur ; ses décisions, rendues au nom du peuple de Côte d'Ivoire en audience publique, ne sont susceptibles d'aucun recours et s'imposent à tous."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation administrative",
+   "La délibération (article 15)",
+   "L'instruction (articles 16 et 17)",
+   "La saisine et la décision",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 259,
+  "slug": "259-le-controle-de-constitutionnalite-par-voie-d-action",
+  "titre": "Le contrôle de constitutionnalité par voie d'action",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 113, 120, 134 et 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22, 23, 26 et 28 à 32.",
+  "essentiel": [
+   "Le contrôle par voie d'action s'exerce avant l'entrée en vigueur du texte ; il est obligatoire pour les engagements internationaux de l'article 120, les lois constitutionnelles adoptées par voie parlementaire, les lois organiques et les règlements des assemblées, et facultatif pour les lois ordinaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le contrôle obligatoire (article 23 ; article 134 de la Constitution)",
+   "Le contrôle facultatif des lois ordinaires (article 113 de la Constitution ; article 23)",
+   "Délais et effets",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 260,
+  "slug": "260-l-exception-d-inconstitutionnalite",
+  "titre": "L'exception d'inconstitutionnalité",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 135 et 137 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22 et 24 à 31.",
+  "essentiel": [
+   "Tout plaideur peut soulever l'inconstitutionnalité d'une loi devant toute juridiction, qui sursoit à statuer et lui donne quinze jours pour saisir le Conseil constitutionnel ; celui-ci statue dans les trente jours, et la disposition déclarée inconstitutionnelle est abrogée avec effet à l'égard de tous."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La procédure",
+   "Les conditions de recevabilité (article 27)",
+   "Les effets (article 31 ; article 137 de la Constitution)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 261,
+  "slug": "261-les-avis-du-conseil-constitutionnel-et-la-repartition-entre-loi-et-reglement",
+  "titre": "Les avis du Conseil constitutionnel et la répartition entre loi et règlement",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 72, 103, 106, 108 et 133 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 22 et 33 à 35.",
+  "essentiel": [
+   "Outre ses décisions, le Conseil constitutionnel rend des avis sur les projets et propositions de loi et les projets d'ordonnance, et il garde la frontière entre loi et règlement : il constate le caractère législatif ou réglementaire d'un texte et tranche les contestations sur l'irrecevabilité des propositions et amendements."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La fonction consultative",
+   "La délégalisation (article 33)",
+   "L'irrecevabilité législative (article 35)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 262,
+  "slug": "262-le-contentieux-de-l-election-presidentielle",
+  "titre": "Le contentieux de l'élection présidentielle",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 55 à 58 et 127 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 36 à 39 et 50.",
+  "essentiel": [
+   "Le Conseil constitutionnel est juge de l'élection présidentielle : il arrête la liste définitive des candidats quinze jours avant le premier tour, peut reporter l'élection en cas de décès ou d'empêchement d'un candidat, statue sur les contestations, proclame les résultats définitifs et reçoit le serment du Président élu."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant le scrutin",
+   "Les incidents (article 36)",
+   "Après le scrutin",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 263,
+  "slug": "263-le-contentieux-des-elections-parlementaires",
+  "titre": "Le contentieux des élections parlementaires",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 127 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 40 à 48.",
+  "essentiel": [
+   "Le Conseil constitutionnel juge l'éligibilité des candidats, les contestations et la déchéance des députés et sénateurs ; saisi par requête, il instruit contradictoirement en délais brefs et peut annuler l'élection ou réformer la proclamation, sa décision devant intervenir un mois avant la rentrée parlementaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les compétences (article 40)",
+   "La saisine (articles 42 et 43)",
+   "L'instruction (articles 44 et 47)",
+   "La décision (articles 45, 46 et 48)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 264,
+  "slug": "264-le-conseil-constitutionnel-le-referendum-les-serments-et-les-vacances",
+  "titre": "Le Conseil constitutionnel, le référendum, les serments et les vacances",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 51, 62 et 166 ; loi organique n° 2022-222 du 25 mars 2022 déterminant l'organisation et le fonctionnement du Conseil constitutionnel, articles 49 à 58.",
+  "essentiel": [
+   "Le Conseil constitutionnel contrôle la régularité du référendum et en proclame les résultats, reçoit les serments des plus hautes autorités, et constate dans un délai de huit jours l'empêchement absolu du Président de la République ou la vacance du Médiateur de la République."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le référendum (article 49)",
+   "Les serments",
+   "Les vacances",
+   "L'autonomie financière (article 58)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 265,
+  "slug": "265-la-responsabilite-des-gouvernants",
+  "titre": "La responsabilité des gouvernants",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 83, 156 à 158 et 161.",
+  "essentiel": [
+   "Les gouvernants peuvent engager une responsabilité politique, qui sanctionne une politique par la perte du pouvoir, et une responsabilité pénale, qui sanctionne une infraction ; en Côte d'Ivoire, les ministres sont politiquement responsables devant le seul Président, qui n'est pénalement responsable des actes de ses fonctions qu'en cas de haute trahison."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les deux responsabilités",
+   "L'évolution historique",
+   "Le droit ivoirien",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 266,
+  "slug": "266-les-pouvoirs-de-crise-pouvoirs-exceptionnels-et-etat-de-siege",
+  "titre": "Les pouvoirs de crise : pouvoirs exceptionnels et état de siège",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 73 et 105 ; Constitution française du 4 octobre 1958, article 16.",
+  "essentiel": [
+   "Pour faire face aux crises graves, la Constitution ivoirienne confie au Président de la République des pouvoirs exceptionnels, sous des conditions de fond et de forme strictes, et organise l'état de siège, décrété en Conseil des ministres et prorogé au-delà de quinze jours par le seul Parlement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les pouvoirs exceptionnels (article 73)",
+   "L'état de siège (article 105)",
+   "Appréciation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 267,
+  "slug": "267-le-statut-des-parlementaires",
+  "titre": "Le statut des parlementaires",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, articles 84, 88, 90 à 92 et 96.",
+  "essentiel": [
+   "Le parlementaire représente la Nation entière et exerce un mandat représentatif ; pour garantir son indépendance, la Constitution lui accorde l'irresponsabilité pour ses opinions et votes et l'inviolabilité contre les poursuites et arrestations, et elle l'astreint à des incompatibilités et à la régularité fiscale."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le mandat représentatif (article 96)",
+   "Les immunités",
+   "Les obligations",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 268,
+  "slug": "268-le-regime-politique-britannique",
+  "titre": "Le régime politique britannique",
+  "matiere": "Droit constitutionnel",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "doctrine classique de droit constitutionnel comparé ; Constitution du 8 novembre 2016 (loi n° 2016-886), telle que modifiée par la loi constitutionnelle n° 2020-348 du 19 mars 2020 et la loi n° 2023-693 du 25 juillet 2023, article 85 (comparaison).",
+  "essentiel": [
+   "Le Royaume-Uni est le berceau du régime parlementaire : sa Constitution, largement coutumière, repose sur la souveraineté du Parlement, un Gouvernement issu de la majorité de la Chambre des communes et responsable devant elle, et un monarque qui règne mais ne gouverne pas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Une Constitution souple et en partie coutumière",
+   "Les institutions",
+   "Le fonctionnement",
+   "Comparaison avec la Côte d'Ivoire",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
  }
 ];
