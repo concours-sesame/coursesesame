@@ -5446,5 +5446,1045 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 192,
+  "slug": "192-les-principes-directeurs-du-proces-penal",
+  "titre": "Les principes directeurs du procès pénal",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 1 à 5.",
+  "essentiel": [
+   "Le Code de procédure pénale de 2018 s'ouvre sur cinq principes directeurs : séparation des fonctions de poursuite, d'instruction et de jugement, présomption d'innocence, mesures de contrainte contrôlées et proportionnées, procès équitable et contradictoire, délai raisonnable et double degré de juridiction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La séparation des fonctions (article 1)",
+   "La présomption d'innocence (article 2)",
+   "Les mesures de contrainte (article 3)",
+   "Le procès équitable (articles 4 et 5)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 193,
+  "slug": "193-l-assistance-de-l-avocat-au-cours-de-l-enquete",
+  "titre": "L'assistance de l'avocat au cours de l'enquête",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 90 à 95.",
+  "essentiel": [
+   "Dès l'enquête, le suspect, la victime et le témoin peuvent se faire assister d'un avocat, ou à défaut d'un parent ou d'un ami ; l'avocat est présent, relève les irrégularités au procès-verbal, et l'omission des formalités protectrices est sanctionnée par la nullité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les bénéficiaires (article 90)",
+   "Le déroulement (articles 91 et 92)",
+   "Le rôle de l'avocat (article 93)",
+   "La sanction (articles 94 et 95)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 194,
+  "slug": "194-la-plainte-avec-constitution-de-partie-civile-devant-le-juge-d-instruction",
+  "titre": "La plainte avec constitution de partie civile devant le juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 106 à 112.",
+  "essentiel": [
+   "La victime d'un crime ou d'un délit peut déclencher elle-même l'action publique en se constituant partie civile devant le juge d'instruction, à condition de consigner les frais ; si l'information aboutit à un non-lieu, elle s'expose à une action en dommages-intérêts pour abus de constitution de partie civile."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "La suite donnée à la plainte (article 107)",
+   "La constitution en cours d'information (article 108)",
+   "L'abus de constitution de partie civile (article 112)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 195,
+  "slug": "195-transports-perquisitions-et-restitutions-au-cours-de-l-instruction",
+  "titre": "Transports, perquisitions et restitutions au cours de l'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018, modifiée par la loi n° 2022-192 du 11 mars 2022), articles 113 à 121.",
+  "essentiel": [
+   "Le juge d'instruction peut se transporter sur les lieux, même hors de son ressort, et perquisitionner partout où se trouvent des objets utiles à la vérité ; les objets saisis peuvent être restitués sur requête, sous le contrôle de la chambre d'instruction, et la divulgation des documents saisis est punie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le transport sur les lieux",
+   "Les perquisitions et saisies",
+   "La restitution des objets saisis",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 196,
+  "slug": "196-l-audition-des-temoins-par-le-juge-d-instruction",
+  "titre": "L'audition des témoins par le juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 122 à 132.",
+  "essentiel": [
+   "Le juge d'instruction cite ou convoque toute personne dont la déposition lui paraît utile ; le témoin est tenu de comparaître, de prêter serment et de déposer, sous peine d'amende civile et de contrainte, et il est entendu séparément, hors la présence de l'inculpé, avec un procès-verbal rigoureusement formalisé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La convocation (article 122)",
+   "L'audition",
+   "Les obligations du témoin et leur sanction",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 197,
+  "slug": "197-les-mandats-du-juge-d-instruction",
+  "titre": "Les mandats du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 140 à 148.",
+  "essentiel": [
+   "Le juge d'instruction dispose de quatre mandats : le mandat de comparution met en demeure de se présenter, le mandat d'amener fait conduire devant le juge, le mandat de dépôt fait détenir, le mandat d'arrêt fait rechercher et incarcérer ; chacun obéit à des formes et à des délais stricts."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les quatre mandats (article 140)",
+   "Les formes (articles 141 et 142)",
+   "L'exécution et les délais",
+   "Le mandat d'arrêt (article 148)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 198,
+  "slug": "198-la-commission-rogatoire",
+  "titre": "La commission rogatoire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 131 et 188 à 192.",
+  "essentiel": [
+   "Par la commission rogatoire, le juge d'instruction délègue à un officier de police judiciaire de son ressort ou à un autre juge d'instruction l'accomplissement d'actes d'information précis, rattachés à l'infraction poursuivie ; le délégataire exerce ses pouvoirs dans ces limites, l'officier de police judiciaire ne pouvant jamais interroger ni confronter l'inculpé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les destinataires (article 188)",
+   "Les conditions de forme et de fond (article 188)",
+   "Les pouvoirs du délégataire",
+   "La garde à vue sur commission rogatoire (article 191)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 199,
+  "slug": "199-l-expertise-au-cours-de-l-instruction",
+  "titre": "L'expertise au cours de l'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 193 à 204.",
+  "essentiel": [
+   "Lorsqu'une question d'ordre technique se pose, le juge d'instruction ordonne une expertise, en principe confiée à un expert unique choisi sur la liste nationale, qui opère sous son contrôle, dans un délai imparti, et dont les conclusions sont soumises aux parties."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La décision d'expertise",
+   "L'expert",
+   "Le déroulement",
+   "Le rapport et la contre-expertise",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 200,
+  "slug": "200-le-dessaisissement-du-juge-d-instruction",
+  "titre": "Le dessaisissement du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 103 à 105.",
+  "essentiel": [
+   "Dans l'intérêt d'une bonne administration de la justice, le président du tribunal peut dessaisir un juge d'instruction au profit d'un autre, à la requête du procureur, de l'inculpé ou de la partie civile, et le procureur général peut, après avis conforme de la Cour d'Appel, charger tout juge d'instruction du ressort d'informer, même hors de sa compétence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le dessaisissement par le président du tribunal (article 103)",
+   "La désignation par le procureur général (article 104)",
+   "La limite (article 105)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 201,
+  "slug": "201-le-non-lieu-et-la-reprise-de-l-information-sur-charges-nouvelles",
+  "titre": "Le non-lieu et la reprise de l'information sur charges nouvelles",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 209 à 211, 216, 218 et 223 à 225.",
+  "essentiel": [
+   "Le juge d'instruction rend une ordonnance de non-lieu lorsque les faits ne sont pas punissables, que l'auteur reste inconnu, que les charges sont insuffisantes ou que l'action publique est éteinte ; ce non-lieu protège l'inculpé, sauf survenance de charges nouvelles, dont seul le ministère public apprécie l'opportunité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant le règlement (article 209)",
+   "Les cas de non-lieu (article 211)",
+   "Les effets de l'ordonnance",
+   "La reprise sur charges nouvelles",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 202,
+  "slug": "202-l-appel-des-ordonnances-du-juge-d-instruction",
+  "titre": "L'appel des ordonnances du juge d'instruction",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 217 et 219 à 222.",
+  "essentiel": [
+   "Le ministère public peut faire appel de toute ordonnance du juge d'instruction, alors que l'inculpé et la partie civile ne peuvent attaquer que les ordonnances limitativement énumérées, dans un délai de soixante-douze heures, devant la Chambre d'instruction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'appel du ministère public (article 219)",
+   "L'appel de l'inculpé (article 220)",
+   "L'appel de la partie civile (article 221)",
+   "Délai, notification et effets",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 203,
+  "slug": "203-les-fonctionnaires-et-agents-charges-de-certaines-fonctions-de-police-judiciaire",
+  "titre": "Les fonctionnaires et agents chargés de certaines fonctions de police judiciaire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 34 à 41.",
+  "essentiel": [
+   "À côté des officiers et agents de police judiciaire, le Code confie des pouvoirs de police judiciaire limités aux inspecteurs et agents assermentés des Eaux et Forêts, aux fonctionnaires investis par des textes spéciaux et aux gardes particuliers assermentés, chacun dans son domaine et sous des conditions strictes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les inspecteurs et agents des Eaux et Forêts",
+   "Les fonctionnaires des administrations",
+   "Les gardes particuliers assermentés (article 41)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 204,
+  "slug": "204-l-apprehension-par-toute-personne-et-la-decouverte-d-un-cadavre",
+  "titre": "L'appréhension par toute personne et la découverte d'un cadavre",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 88 et 89.",
+  "essentiel": [
+   "En cas de crime flagrant ou de délit flagrant puni d'emprisonnement, tout citoyen peut appréhender l'auteur et le conduire à l'officier de police judiciaire le plus proche ; et la découverte d'un cadavre dont la cause de la mort est inconnue ou suspecte déclenche une enquête immédiate sous l'autorité du procureur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'appréhension par toute personne (article 88)",
+   "La découverte d'un cadavre (article 89)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 205,
+  "slug": "205-composition-publicite-et-police-de-l-audience-correctionnelle",
+  "titre": "Composition, publicité et police de l'audience correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 408 à 415.",
+  "essentiel": [
+   "Le tribunal correctionnel, présidé par le président du tribunal ou un juge désigné, siège en audience publique, sauf huis clos ordonné pour danger pour l'ordre ou les mœurs ; son président détient la police de l'audience et réprime sur-le-champ les troubles."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La composition (articles 408 et 409)",
+   "La publicité (article 410)",
+   "La police de l'audience",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 206,
+  "slug": "206-la-comparution-du-prevenu-devant-le-tribunal-correctionnel",
+  "titre": "La comparution du prévenu devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 416 à 427.",
+  "essentiel": [
+   "Le prévenu régulièrement cité à personne doit comparaître, faute de quoi il est jugé contradictoirement ; il n'est jugé par défaut que si la citation ne l'a pas touché et qu'il n'en a pas eu connaissance, et il peut, pour les infractions les moins graves, demander à être jugé en son absence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'ouverture des débats",
+   "Contradictoire ou défaut",
+   "Le jugement en l'absence du prévenu",
+   "L'assistance (article 427)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 207,
+  "slug": "207-la-constitution-de-partie-civile-a-l-audience-correctionnelle",
+  "titre": "La constitution de partie civile à l'audience correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 428 à 436.",
+  "essentiel": [
+   "La victime d'un délit peut se constituer partie civile à l'audience même, avant l'audience au greffe ou pendant l'audience jusqu'au prononcé du jugement sur le siège ou la mise en délibéré, pour demander réparation ; elle ne peut plus alors être entendue comme témoin, et son absence vaut désistement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les formes",
+   "Les effets",
+   "L'absence de la partie civile",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 208,
+  "slug": "208-la-preuve-en-matiere-correctionnelle",
+  "titre": "La preuve en matière correctionnelle",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 437 à 443 et 466.",
+  "essentiel": [
+   "Sauf exception légale, l'infraction se prouve par tout moyen et le juge décide selon son intime conviction, à partir des seules preuves débattues contradictoirement devant lui ; l'aveu n'est qu'un élément parmi d'autres et les procès-verbaux ne valent en principe que simples renseignements."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les principes (article 437)",
+   "La valeur des procès-verbaux",
+   "Les autres preuves",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 209,
+  "slug": "209-les-temoins-devant-le-tribunal-correctionnel",
+  "titre": "Les témoins devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 444 à 465.",
+  "essentiel": [
+   "Devant le tribunal correctionnel, les témoins sont isolés avant leur déposition, prêtent serment, déposent séparément et oralement, et le président peut faire consigner et poursuivre un faux témoignage ; certains proches du prévenu et les mineurs de seize ans sont entendus sans serment."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Avant la déposition",
+   "Les obligations du témoin",
+   "Le serment et ses exceptions",
+   "La déposition",
+   "Le faux témoignage à l'audience (article 465)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 210,
+  "slug": "210-le-jugement-du-tribunal-correctionnel",
+  "titre": "Le jugement du tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 480 à 495.",
+  "essentiel": [
+   "Après la discussion où le prévenu parle le dernier, le tribunal correctionnel condamne, requalifie en contravention, absout, se déclare incompétent si le fait est un crime, ou relaxe, et il doit délivrer au condamné des avertissements précis sur l'acquiescement, le sursis et le paiement des amendes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La discussion (articles 480 à 483)",
+   "Le prononcé (articles 484 et 485)",
+   "Les décisions possibles",
+   "Les avertissements obligatoires",
+   "Le sort du prévenu détenu",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 211,
+  "slug": "211-les-frais-de-justice-et-les-restitutions-devant-le-tribunal-correctionnel",
+  "titre": "Les frais de justice et les restitutions devant le tribunal correctionnel",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 496 à 503.",
+  "essentiel": [
+   "Le condamné supporte les frais envers l'État, le relaxé n'en supporte aucun sauf démence, la partie civile qui succombe en est tenue sauf décharge motivée ; le tribunal statue aussi sur les dommages-intérêts pour abus de constitution de partie civile et sur la restitution des objets saisis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Qui paie les frais ?",
+   "L'abus de constitution de partie civile (article 496)",
+   "La restitution des objets saisis",
+   "La contrainte par corps (article 497)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 212,
+  "slug": "212-le-tribunal-de-simple-police",
+  "titre": "Le tribunal de simple police",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 531 à 533, 543 à 554 et 581 à 584.",
+  "essentiel": [
+   "Le tribunal de simple police, formation à juge unique du tribunal, juge les contraventions selon des règles largement empruntées au tribunal correctionnel, avec une force probante renforcée des procès-verbaux et un appel ouvert sous conditions devant la Cour d'Appel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Organisation et saisine",
+   "L'instruction à l'audience",
+   "Les décisions (articles 548 à 551)",
+   "L'appel (articles 581 à 584)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 213,
+  "slug": "213-les-citations-et-significations-en-matiere-penale",
+  "titre": "Les citations et significations en matière pénale",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 585 à 602.",
+  "essentiel": [
+   "Les citations et significations sont faites par commissaire de Justice, qui doit d'abord toucher la personne elle-même, puis à défaut une personne présente au domicile, la mairie ou le parquet, en respectant des délais de comparution qui varient avec la distance ; la nullité n'est encourue qu'en cas d'atteinte aux intérêts du destinataire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La citation",
+   "Les délais de comparution (article 587)",
+   "La remise de l'acte",
+   "Nullités et responsabilité",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 214,
+  "slug": "214-les-juridictions-specialisees-pour-la-criminalite-et-la-delinquance-organisees",
+  "titre": "Les juridictions spécialisées pour la criminalité et la délinquance organisées",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 642 à 647.",
+  "essentiel": [
+   "Pour certains crimes et délits dont la liste est fixée par décret, la compétence territoriale d'un tribunal de première instance, d'un tribunal criminel et d'une Cour d'Appel peut être étendue au ressort d'une ou plusieurs Cours d'Appel, avec des magistrats spécialisés qui exercent une compétence concurrente à celle des juridictions ordinaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation (articles 642 et 643)",
+   "La compétence concurrente (article 644)",
+   "Le dessaisissement au profit du pôle (articles 645 et 646)",
+   "La coordination (article 647)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 215,
+  "slug": "215-le-faux-et-la-disparition-des-pieces-d-une-procedure",
+  "titre": "Le faux et la disparition des pièces d'une procédure",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 648 à 656.",
+  "essentiel": [
+   "Le Code organise la vérification des pièces arguées de faux, par le procureur et le juge d'instruction, et l'incident de faux à l'audience ; il prévoit aussi la reconstitution des minutes et procédures détruites ou égarées, à partir des copies, du plumitif ou, à défaut, par la reprise de l'instruction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La pièce arguée de faux dans un dépôt public (article 648)",
+   "L'information pour faux en écriture",
+   "L'incident de faux à l'audience (article 652)",
+   "La disparition des pièces (articles 653 à 656)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 216,
+  "slug": "216-les-depositions-des-membres-du-gouvernement-et-des-representants-etrangers",
+  "titre": "Les dépositions des membres du Gouvernement et des représentants étrangers",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 657 à 661.",
+  "essentiel": [
+   "Un ministre ne comparaît comme témoin qu'avec l'autorisation du Conseil des ministres donnée par décret ; à défaut, sa déposition est reçue par écrit à sa demeure par un haut magistrat, et la déposition d'un représentant d'une puissance étrangère passe par le ministre des Affaires étrangères."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les ministres",
+   "Les représentants des puissances étrangères (article 661)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 217,
+  "slug": "217-le-reglement-de-juges-et-les-renvois-d-un-tribunal-a-un-autre",
+  "titre": "Le règlement de juges et les renvois d'un tribunal à un autre",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 662 à 671.",
+  "essentiel": [
+   "Le conflit de compétence entre deux juridictions saisies de la même infraction se règle par la Chambre d'instruction ou la Cour de cassation, et la Cour de cassation peut renvoyer une affaire à une autre juridiction du même ordre pour impossibilité de composition, interruption du cours de la justice, suspicion légitime ou sûreté publique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le règlement de juges",
+   "Le renvoi d'un tribunal à un autre (article 667)",
+   "Les autres renvois",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 218,
+  "slug": "218-la-recusation-des-juges-en-matiere-penale",
+  "titre": "La récusation des juges en matière pénale",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 672 à 679.",
+  "essentiel": [
+   "Tout juge du siège peut être récusé pour l'une des neuf causes légales, par requête motivée adressée à peine de nullité au premier président de la Cour d'Appel, qui statue sans recours ; les magistrats du ministère public ne peuvent pas être récusés."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les causes (article 672)",
+   "La procédure (articles 673 à 675)",
+   "Cas particuliers",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 219,
+  "slug": "219-les-infractions-commises-a-l-audience",
+  "titre": "Les infractions commises à l'audience",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 680 à 683.",
+  "essentiel": [
+   "Les infractions commises à l'audience sont jugées selon une procédure d'exception, nonobstant les règles ordinaires de compétence : la contravention et le délit peuvent être jugés sur-le-champ par la juridiction elle-même, tandis que le crime donne lieu à l'arrestation de l'auteur et à l'ouverture d'une information."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le principe (article 680)",
+   "Le régime selon la gravité",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 220,
+  "slug": "220-les-crimes-et-delits-commis-par-les-prefets-et-les-officiers-de-police-judiciaire",
+  "titre": "Les crimes et délits commis par les préfets et les officiers de police judiciaire",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 693 à 702.",
+  "essentiel": [
+   "Lorsqu'un membre du corps préfectoral ou un officier de police judiciaire est susceptible d'être inculpé, le Code écarte les juridictions de son ressort : la Cour de cassation désigne la juridiction ou instruit elle-même pour les préfets, et le procureur général désigne la juridiction pour l'officier de police judiciaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le préfet poursuivi pour des faits commis hors de ses fonctions",
+   "Le préfet ou sous-préfet poursuivi pour des faits commis dans ses fonctions",
+   "L'officier de police judiciaire (articles 701 et 702)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 221,
+  "slug": "221-les-crimes-et-delits-commis-a-l-etranger",
+  "titre": "Les crimes et délits commis à l'étranger",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 703 à 710.",
+  "essentiel": [
+   "Les juridictions ivoiriennes peuvent juger l'Ivoirien auteur d'un crime à l'étranger, et d'un délit sous condition de double incrimination, le complice agissant en Côte d'Ivoire, et l'étranger qui attente à la sûreté de l'État ou contrefait le Sceau ou la monnaie, sauf jugement définitif déjà intervenu à l'étranger."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La compétence personnelle active (article 703)",
+   "Les autres chefs de compétence",
+   "Les conditions de poursuite",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 222,
+  "slug": "222-l-execution-des-sentences-penales-et-ses-incidents",
+  "titre": "L'exécution des sentences pénales et ses incidents",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 711 à 716.",
+  "essentiel": [
+   "Le ministère public et les parties poursuivent chacun l'exécution de la décision pénale, qui n'a lieu à la requête du parquet qu'une fois la décision définitive ou acceptée, et les incidents contentieux d'exécution sont tranchés par la juridiction qui a statué, en chambre du conseil."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les acteurs (articles 711 et 713)",
+   "L'acquiescement et ses avantages (article 713)",
+   "Les incidents d'exécution (articles 714 à 716)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 223,
+  "slug": "223-la-detention-dans-les-etablissements-penitentiaires",
+  "titre": "La détention dans les établissements pénitentiaires",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 717 à 722 et 729 à 733.",
+  "essentiel": [
+   "Les détenus provisoires sont placés en maison d'arrêt, les condamnés en maison pénale ou en maison de correction selon la nature de l'infraction, avec séparation des hommes et des femmes, des mineurs et des majeurs, et nul ne peut être détenu sans titre inscrit au registre d'écrou."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les catégories d'établissements",
+   "Les garanties des détenus",
+   "Le registre d'écrou (articles 729 et 730)",
+   "La discipline (article 731)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 224,
+  "slug": "224-le-juge-de-l-application-des-peines-et-l-execution-des-peines-privatives-de-liberte",
+  "titre": "Le juge de l'application des peines et l'exécution des peines privatives de liberté",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 723 à 728.",
+  "essentiel": [
+   "Dans chaque tribunal, un juge de l'application des peines suit l'exécution des peines des condamnés, détermine leur traitement pénitentiaire et accorde le placement à l'extérieur, la semi-liberté et les permissions de sortir, tandis que les condamnés de droit commun sont astreints au travail."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le régime de détention",
+   "Le juge de l'application des peines (articles 725 et 726)",
+   "Les mesures d'aménagement (article 727)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 225,
+  "slug": "225-la-contrainte-par-corps",
+  "titre": "La contrainte par corps",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 740 à 744, 752 et 753.",
+  "essentiel": [
+   "La contrainte par corps est l'incarcération du condamné qui ne paie pas une condamnation pécuniaire au profit du Trésor public ; sa durée, fixée par la juridiction selon un barème, est réduite de moitié pour l'insolvable et exclue pour les mineurs de dix-huit ans et les condamnés sexagénaires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le principe (article 740)",
+   "Le barème (article 741)",
+   "Les limites",
+   "Comment l'éviter ou y mettre fin (articles 752 et 753)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 226,
+  "slug": "226-le-recouvrement-des-condamnations-pecuniaires",
+  "titre": "Le recouvrement des condamnations pécuniaires",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 745 à 751.",
+  "essentiel": [
+   "Le condamné dispose de trois mois après que la décision est devenue définitive pour payer spontanément au Trésor sur présentation de trois extraits délivrés par le greffier en chef ; à défaut, le parquet fait recouvrer par les voies de droit ou par la contrainte par corps."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les débiteurs (article 745)",
+   "Le paiement volontaire",
+   "Le recouvrement forcé (article 749)",
+   "Les condamnations au profit des particuliers (article 751)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 227,
+  "slug": "227-la-protection-des-mineurs-victimes-ou-temoins",
+  "titre": "La protection des mineurs victimes ou témoins",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 783 à 786.",
+  "essentiel": [
+   "Le mineur impliqué dans une procédure pénale bénéficie de l'assistance de la protection judiciaire de l'enfance et de la jeunesse ; victime, il peut agir jusqu'à deux ans après sa majorité, se voir désigner un tuteur ad hoc, et ne peut être entendu avant seize ans qu'en présence de son représentant légal ou d'un éducateur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'avis au service de protection (article 783)",
+   "Le droit d'agir prolongé (article 784)",
+   "Le tuteur ad hoc (article 785)",
+   "L'audition (article 786)",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 228,
+  "slug": "228-la-poursuite-et-la-garde-a-vue-des-mineurs",
+  "titre": "La poursuite et la garde à vue des mineurs",
+  "matiere": "Procédure pénale",
+  "concours": [
+   "infj",
+   "greffe",
+   "penitentiaire",
+   "eppjej",
+   "ena"
+  ],
+  "sources": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), articles 787 à 795 et 799.",
+  "essentiel": [
+   "Le procureur poursuit les infractions des mineurs de dix-huit ans et peut recourir au classement sans suite sous condition ; la garde à vue est interdite avant treize ans, encadrée au-delà, et le mineur n'est jugé que par les juridictions pour mineurs, avec l'assistance d'un avocat."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le classement sans suite sous condition (articles 788 et 789)",
+   "La garde à vue (articles 790 à 793)",
+   "La juridiction et la défense",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
  }
 ];
