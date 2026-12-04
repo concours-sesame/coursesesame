@@ -10960,5 +10960,691 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 400,
+  "slug": "400-le-recours-pour-exces-de-pouvoir-objet-et-exception-de-recours-parallele",
+  "titre": "Le recours pour excès de pouvoir : objet et exception de recours parallèle",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 13, 69 et 70.",
+  "essentiel": [
+   "Le recours pour excès de pouvoir tend à l'annulation d'un acte administratif illégal ; le requérant peut y joindre une demande de réparation, mais le recours est irrecevable lorsqu'il dispose du recours de pleine juridiction pour faire valoir ses droits."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les caractères du recours",
+   "L'exception de recours parallèle",
+   "La compétence du Conseil d'État en premier et dernier ressort",
+   "Le cumul annulation et indemnité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 401,
+  "slug": "401-le-recours-administratif-prealable-obligatoire",
+  "titre": "Le recours administratif préalable obligatoire",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 71 à 73.",
+  "essentiel": [
+   "Devant le Conseil d'État, le recours pour excès de pouvoir doit être précédé d'un recours administratif, gracieux ou hiérarchique, formé par écrit dans les deux mois ; le silence gardé deux mois vaut rejet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux formes (article 72)",
+   "Les conditions",
+   "Le rejet implicite (article 73)",
+   "Intérêt du recours préalable",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 402,
+  "slug": "402-le-delai-du-recours-contentieux-et-le-releve-de-forclusion",
+  "titre": "Le délai du recours contentieux et le relevé de forclusion",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 73, 74 et 76.",
+  "essentiel": [
+   "Le recours devant le Conseil d'État est introduit par requête dans les deux mois de la notification du rejet du recours préalable ou de l'expiration du délai de silence ; la force majeure permet d'être relevé de la forclusion."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le point de départ du délai",
+   "La chaîne des délais",
+   "La forclusion et son relevé",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 403,
+  "slug": "403-la-requete-en-annulation-et-son-depot",
+  "titre": "La requête en annulation et son dépôt",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 75 et 77.",
+  "essentiel": [
+   "La requête en annulation indique l'identité du requérant, l'objet de la demande, les moyens, les pièces et la décision attaquée ; elle est accompagnée de la preuve du recours préalable, de la décision et de huit exemplaires du dossier, puis déposée au greffe contre paiement des frais."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le contenu de la requête",
+   "Les pièces jointes (article 75)",
+   "Le dépôt au greffe (article 77)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 404,
+  "slug": "404-les-ordonnances-de-tri-devant-le-conseil-d-etat",
+  "titre": "Les ordonnances de tri devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, article 78.",
+  "essentiel": [
+   "Lorsque la solution d'une requête est d'ores et déjà certaine, le président de la chambre peut, sur proposition du rapporteur, la régler par ordonnance ; cette ordonnance peut être rétractée par le Président du Conseil d'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le parcours de la requête",
+   "Les quatre cas d'ordonnance",
+   "Les garanties",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 405,
+  "slug": "405-l-instruction-du-recours-pour-exces-de-pouvoir",
+  "titre": "L'instruction du recours pour excès de pouvoir",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 79 à 84.",
+  "essentiel": [
+   "Le rapporteur met l'affaire en état : il fait notifier la requête, fixe les délais de défense puis d'observations, met en demeure les parties défaillantes et peut ordonner toutes mesures d'instruction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les étapes",
+   "Les mesures d'instruction (article 83)",
+   "La notification",
+   "Une procédure inquisitoire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 406,
+  "slug": "406-le-rapport-et-la-cloture-de-l-instruction",
+  "titre": "Le rapport et la clôture de l'instruction",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 85 et 86.",
+  "essentiel": [
+   "Lorsque l'affaire est en état, le rapporteur dresse un rapport écrit qui expose les faits, les moyens et l'état du droit sans faire connaître son avis ; ce rapport est notifié aux parties, qui ont quinze jours pour présenter leurs observations."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le contenu du rapport (article 85)",
+   "La notification du rapport (article 86)",
+   "Les sanctions et les délais",
+   "Neutralité du rapport",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 407,
+  "slug": "407-le-sursis-a-execution-devant-le-conseil-d-etat",
+  "titre": "Le sursis à exécution devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 87 à 90.",
+  "essentiel": [
+   "Une décision administrative qui ne touche ni à l'ordre, ni à la sécurité, ni à la tranquillité publique peut être suspendue par le Conseil d'État, après recours préalable, si l'urgence le justifie et qu'un moyen crée un doute sérieux sur sa légalité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "Les effets",
+   "La notification (article 90)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 408,
+  "slug": "408-le-refere-administratif-devant-le-conseil-d-etat",
+  "titre": "Le référé administratif devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, article 91.",
+  "essentiel": [
+   "En cas d'urgence, le Président du Conseil d'État, ou le président de la section du Contentieux, peut sur simple requête désigner un expert pour constater des faits ou ordonner toute mesure utile, sans préjudicier au principal ni faire obstacle à l'exécution d'une décision administrative."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux mesures",
+   "La procédure",
+   "Référé et sursis",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 409,
+  "slug": "409-l-intervention-et-la-recusation-devant-le-conseil-d-etat",
+  "titre": "L'intervention et la récusation devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 92, 93 et 112.",
+  "essentiel": [
+   "Toute personne qui y a intérêt peut intervenir dans l'instance par requête, sans retarder la décision principale ; la récusation d'un magistrat administratif est tranchée par le Président du Conseil d'État par ordonnance sans recours."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'intervention (article 92)",
+   "La récusation (article 112)",
+   "Comparaison",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 410,
+  "slug": "410-la-verification-d-ecriture-et-l-inscription-de-faux-devant-le-conseil-d-etat",
+  "titre": "La vérification d'écriture et l'inscription de faux devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 94 à 97.",
+  "essentiel": [
+   "Si une partie dénie une écriture ou une signature, le rapporteur passe outre lorsque le moyen est dilatoire ou inutile, sinon ordonne une vérification ; la pièce arguée de faux est écartée si la partie qui l'a produite renonce à s'en servir."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La vérification d'écriture (articles 94 et 95)",
+   "L'inscription de faux (article 97)",
+   "Comparaison",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 411,
+  "slug": "411-la-tierce-opposition-contre-les-arrets-du-conseil-d-etat",
+  "titre": "La tierce opposition contre les arrêts du Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, article 98.",
+  "essentiel": [
+   "Le tiers à qui un arrêt du Conseil d'État cause préjudice peut en demander la suppression des effets à son égard, par requête formée dans les deux mois de la notification ou de la connaissance acquise, en consignant 200 000 francs CFA."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "L'effet",
+   "Pourquoi ce recours ?",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 412,
+  "slug": "412-la-revision-la-rectification-et-l-interpretation-des-arrets-du-conseil-d-etat",
+  "titre": "La révision, la rectification et l'interprétation des arrêts du Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 99 à 102.",
+  "essentiel": [
+   "Les arrêts du Conseil d'État peuvent faire l'objet d'un recours en révision dans trois cas, dans le délai d'un mois, d'un recours en rectification d'erreur matérielle et d'un recours en interprétation, tous formés par requête au greffe."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cas de révision (article 99)",
+   "Le délai et la sanction",
+   "Tableau",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 413,
+  "slug": "413-le-contentieux-electoral-devant-le-conseil-d-etat",
+  "titre": "Le contentieux électoral devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 13, 103 et 104.",
+  "essentiel": [
+   "Le Conseil d'État juge le contentieux des élections des organes des collectivités territoriales et des élections à caractère administratif, sur requête datée et signée déposée selon les textes électoraux, et statue sur pièces."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le champ",
+   "La requête (article 103)",
+   "L'instruction et le jugement (article 104)",
+   "Lien avec la jurisprudence",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 414,
+  "slug": "414-le-reglement-de-juges-en-matiere-administrative",
+  "titre": "Le règlement de juges en matière administrative",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 105 et 106.",
+  "essentiel": [
+   "Le règlement de juges permet au Conseil d'État, statuant en assemblée plénière, de désigner la juridiction administrative compétente lorsque plusieurs tribunaux de même degré se sont tous déclarés compétents ou tous incompétents pour un même litige."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux cas (article 105)",
+   "La procédure (article 106)",
+   "Règlement de juges et Tribunal des conflits",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 415,
+  "slug": "415-le-renvoi-et-la-connexite-entre-le-conseil-d-etat-et-les-juridictions-administratives",
+  "titre": "Le renvoi et la connexité entre le Conseil d'État et les juridictions administratives",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 107 à 111.",
+  "essentiel": [
+   "Le président de la section du Contentieux règle les questions de compétence lorsque le Conseil d'État est saisi à tort ; les conclusions connexes à celles relevant du Conseil d'État en premier et dernier ressort sont attirées devant lui."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le renvoi (articles 107 et 108)",
+   "La connexité (articles 109 à 111)",
+   "Le sens de ces règles",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 416,
+  "slug": "416-le-pourvoi-en-cassation-administratif-delai-moyens-et-formes",
+  "titre": "Le pourvoi en cassation administratif : délai, moyens et formes",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 58 à 60.",
+  "essentiel": [
+   "Le Conseil d'État est seul juge de cassation des décisions rendues en dernier ressort par les juridictions administratives ; le pourvoi est formé dans le mois, vise un cas d'ouverture, précise la partie critiquée et le grief, et est formé par acte de commissaire de justice."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La recevabilité (article 59)",
+   "Les formes de saisine (article 60)",
+   "Comparaison avec le pourvoi judiciaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 417,
+  "slug": "417-l-instruction-et-le-jugement-du-pourvoi-devant-le-conseil-d-etat",
+  "titre": "L'instruction et le jugement du pourvoi devant le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 61 à 65.",
+  "essentiel": [
+   "Le Président du Conseil d'État désigne un rapporteur qui met le pourvoi en état dans un délai de trois mois au plus ; l'affaire est jugée sur pièces, les parties pouvant être autorisées à présenter des observations orales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les étapes",
+   "Les observations orales",
+   "La signature des minutes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 418,
+  "slug": "418-les-effets-de-la-cassation-en-matiere-administrative",
+  "titre": "Les effets de la cassation en matière administrative",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 66 à 68.",
+  "essentiel": [
+   "Le rejet du pourvoi interdit tout nouveau pourvoi dans la même affaire ; la cassation entraîne le renvoi, le second pourvoi est porté devant l'assemblée plénière qui évoque si le second arrêt est cassé, et la cassation d'une décision d'un organisme administratif ou d'un ordre professionnel conduit le Conseil d'État à évoquer."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Tableau des effets",
+   "Le second pourvoi",
+   "Comparaison",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 419,
+  "slug": "419-la-force-executoire-des-decisions-du-conseil-d-etat",
+  "titre": "La force exécutoire des décisions du Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 120, 121, 125 et 126.",
+  "essentiel": [
+   "Les décisions du Conseil d'État sont exécutoires et s'imposent à toutes les autorités et à toute personne ; une condamnation pécuniaire d'une personne publique doit être ordonnancée dans les deux mois de la notification."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La portée de la force exécutoire",
+   "La condamnation pécuniaire (article 121)",
+   "La notification et la publicité (articles 125 et 126)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 420,
+  "slug": "420-l-injonction-et-l-astreinte-prononcees-par-le-conseil-d-etat",
+  "titre": "L'injonction et l'astreinte prononcées par le Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 122 à 124.",
+  "essentiel": [
+   "Saisi de conclusions en ce sens, le Conseil d'État peut, dans la décision même, prescrire une mesure d'exécution déterminée ou une nouvelle décision dans un délai fixé, et assortir ces injonctions d'une astreinte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux injonctions",
+   "Les conditions communes",
+   "L'astreinte (article 124)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 421,
+  "slug": "421-l-inexecution-des-decisions-du-conseil-d-etat",
+  "titre": "L'inexécution des décisions du Conseil d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État, articles 127 à 129.",
+  "essentiel": [
+   "En cas de refus ou d'inexécution trois mois après notification, le bénéficiaire peut demander au Président du Conseil d'État de définir les mesures d'exécution sous astreinte d'au moins 1 000 000 de francs CFA, et l'agent responsable de l'inexécution peut être personnellement condamné."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La demande d'exécution (article 127)",
+   "La responsabilité personnelle de l'agent (article 128)",
+   "L'administration de bonne foi (article 129)",
+   "Le rapport annuel",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 422,
+  "slug": "422-arret-fadoul-el-achkar-1988-la-police-des-etrangers-et-le-pouvoir-discretionnaire",
+  "titre": "Arrêt Fadoul El Achkar (1988) : la police des étrangers et le pouvoir discrétionnaire",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Cour suprême, chambre administrative, arrêt n° 11 du 20 avril 1988, Fadoul El Achkar Zouhait Michel c/ Ministère de la Sécurité intérieure.",
+  "essentiel": [
+   "Saisie d'un recours contre une interdiction de séjour visant un étranger pour comportement incompatible avec l'intérêt national, la Cour suprême juge que l'administration dispose en matière de police des étrangers d'une compétence discrétionnaire et que le juge de l'excès de pouvoir n'a pas à apprécier la menace invoquée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits et la procédure",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 423,
+  "slug": "423-arret-nea-gahou-1989-le-controle-de-la-qualification-juridique-des-faits-en-matiere-disciplinaire",
+  "titre": "Arrêt Néa Gahou (1989) : le contrôle de la qualification juridique des faits en matière disciplinaire",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Cour suprême, chambre administrative, arrêt n° 6 du 15 mars 1989, Néa Gahou Maurice c/ Ministère de la Fonction publique.",
+  "essentiel": [
+   "La Cour suprême annule la révocation d'un fonctionnaire pour refus de rejoindre son poste, jugeant qu'un retard de quelques jours ne constitue pas le refus déterminé et catégorique visé par le statut général de la fonction publique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 424,
+  "slug": "424-arret-komenan-yao-et-sery-ouanda-1992-l-independance-des-poursuites-penales-et-disciplinaires",
+  "titre": "Arrêt Komenan Yao et Séry Ouanda (1992) : l'indépendance des poursuites pénales et disciplinaires",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Cour suprême, chambre administrative, arrêt n° 23 du 27 mai 1992, Komenan Yao Louis et Séry Ouanda Pierre c/ Ministère de la Sécurité publique.",
+  "essentiel": [
+   "La Cour suprême rejette le recours de deux sergents de police radiés pour avoir perçu frauduleusement des indemnités : le pouvoir disciplinaire s'exerce de façon discrétionnaire et l'action disciplinaire, indépendante de l'action pénale, n'avait pas à attendre le jugement pénal puisque les faits étaient avoués."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Les deux moyens et leur sort",
+   "La raison décisive",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 425,
+  "slug": "425-arret-zunon-seri-2006-l-acte-administratif-de-l-assemblee-generale-d-une-cour-d-appel",
+  "titre": "Arrêt Zunon Séri (2006) : l'acte administratif de l'assemblée générale d'une cour d'appel",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Cour suprême, chambre administrative, arrêt n° 25 du 26 juillet 2006, Zunon Séri Alain Stanislas c/ Assemblée générale de la Cour d'appel.",
+  "essentiel": [
+   "La Cour suprême juge que l'assemblée générale d'une cour d'appel, lorsqu'elle désigne le président et les conseillers de la chambre d'accusation, prend des décisions à caractère administratif, et annule l'élection à laquelle avaient voté des magistrats du parquet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Les questions et les réponses",
+   "Le raisonnement au fond",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
