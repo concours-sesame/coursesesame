@@ -3,7 +3,8 @@
 // d'une page ne contenant que l'image (téléchargement).
 import { PDFiumLibrary } from "npm:@hyzyla/pdfium@2.1.13";
 import {
-  concatTransformationMatrix, degrees, drawObject, PDFDocument, PDFName, popGraphicsState, pushGraphicsState, rgb, StandardFonts,
+  concatTransformationMatrix, decodePDFRawStream, degrees, drawObject, PDFArray, PDFDict, PDFDocument, PDFName, PDFPage, PDFRawStream,
+  popGraphicsState, pushGraphicsState, rgb, StandardFonts,
 } from "npm:pdf-lib@1.17.1";
 
 export const PAGES_PAR_MORCEAU = 20;
@@ -40,9 +41,47 @@ export async function morceau(source: PDFDocument, k: number): Promise<Uint8Arra
   const total = source.getPageCount();
   const debut = k * PAGES_PAR_MORCEAU;
   const fin = Math.min(total, debut + PAGES_PAR_MORCEAU);
+  const pages = source.getPages();
+  for (let i = debut; i < fin; i++) alleger(pages[i]);
   const doc = await PDFDocument.create();
   (await doc.copyPages(source, Array.from({ length: fin - debut }, (_, i) => debut + i))).forEach((p) => doc.addPage(p));
   return await doc.save();
+}
+
+// Images et dessins (XObjects) réellement affichés par le contenu d'une page, ou null si ce contenu ne peut pas être lu
+function dessinsAffiches(page: PDFPage): Set<string> | null {
+  const contenu = page.node.Contents();
+  if (!contenu) return new Set();
+  const flux = contenu instanceof PDFArray ? contenu.asArray().map((r) => page.doc.context.lookup(r)) : [contenu];
+  let texte = "";
+  for (const f of flux) {
+    if (!(f instanceof PDFRawStream)) return null;
+    texte += new TextDecoder("latin1").decode(decodePDFRawStream(f).decode()) + "\n";
+  }
+  const noms = [...texte.matchAll(/\/([^\s/\[\]<>(){}%]+)\s*Do\b/g)].map((m) => m[1]);
+  return noms.some((n) => n.includes("#")) ? null : new Set(noms);
+}
+
+// Beaucoup de PDF partagent entre toutes leurs pages une seule liste de ressources qui contient toutes les images du
+// document : copiée telle quelle, chaque morceau emporterait toutes ces images (trois à quatre fois son poids utile).
+// On ne laisse à chaque page que les images qu'elle affiche ; au moindre doute, la page garde ses ressources.
+function alleger(page: PDFPage) {
+  try {
+    const ressources = page.node.Resources();
+    const dessins = ressources?.lookupMaybe(PDFName.of("XObject"), PDFDict);
+    if (!ressources || !dessins) return;
+    const affiches = dessinsAffiches(page);
+    if (!affiches) return;
+    const ctx = page.doc.context;
+    const gardes = PDFDict.withContext(ctx);
+    for (const [nom, valeur] of dessins.entries()) if (affiches.has(nom.asString().slice(1))) gardes.set(nom, valeur);
+    if (gardes.keys().length === dessins.keys().length) return;
+    const copie = ressources.clone(ctx);
+    copie.set(PDFName.of("XObject"), gardes);
+    page.node.set(PDFName.of("Resources"), copie);
+  } catch {
+    // ressources inhabituelles : la page est copiée sans changement
+  }
 }
 
 // Page « rang » (0 à 19) d'un morceau, signée puis dessinée en pixels (échelle 2 : 144 points par pouce)
