@@ -11646,5 +11646,1592 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 426,
+  "slug": "426-la-notion-d-infraction-et-la-portee-du-livre-i-du-code-penal",
+  "titre": "La notion d'infraction et la portée du Livre I du Code pénal",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 1, 2, 6 et 135.",
+  "essentiel": [
+   "Le Code pénal définit l'infraction par le trouble qu'elle cause à l'ordre public ou à la paix sociale et par la sanction légale qui la frappe ; les règles du Livre I s'appliquent à toutes les infractions, sauf disposition légale contraire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments de la définition légale",
+   "Le rôle du Livre I",
+   "Le lien avec la sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 427,
+  "slug": "427-les-fonctions-de-la-peine-et-de-la-mesure-de-surete",
+  "titre": "Les fonctions de la peine et de la mesure de sûreté",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 6 à 9 et 35.",
+  "essentiel": [
+   "La peine réprime l'infraction commise et tend à l'amendement de son auteur, tandis que la mesure de sûreté prévient une infraction future de la part d'une personne socialement dangereuse ; l'une et l'autre doivent être expressément prononcées, sauf lorsqu'elles sont obligatoires."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Peine et mesure de sûreté comparées",
+   "Les classifications",
+   "Le prononcé",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 428,
+  "slug": "428-l-egalite-devant-la-loi-penale-et-l-immunite-diplomatique",
+  "titre": "L'égalité devant la loi pénale et l'immunité diplomatique",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 17 et 104.",
+  "essentiel": [
+   "La loi pénale s'applique à tous également ; seules les distinctions prévues par la loi elle-même sont admises, parmi lesquelles l'immunité diplomatique, qui interdit les poursuites devant les juridictions ivoiriennes mais ne profite pas aux Ivoiriens employés par une ambassade."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les distinctions admises par l'article 17",
+   "L'immunité diplomatique",
+   "Immunité diplomatique et immunité familiale",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 429,
+  "slug": "429-la-notion-d-agent-public-en-droit-penal",
+  "titre": "La notion d'agent public en droit pénal",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 13, 106 et 255.",
+  "essentiel": [
+   "Le Code pénal retient une conception large de l'agent public, qui englobe toute personne exerçant une fonction ou une mission de service public, même occasionnellement et sans rémunération ; cette qualité s'apprécie au moment des faits et peut aggraver la peine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les six catégories de l'article 255",
+   "Les critères indifférents",
+   "Le moment d'appréciation",
+   "Les effets de la qualité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 430,
+  "slug": "430-la-condamnation-definitive-et-ses-effets",
+  "titre": "La condamnation définitive et ses effets",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 12, 25, 45, 70, 130 et 133.",
+  "essentiel": [
+   "Est définitive la condamnation contradictoire qui n'est pas ou n'est plus susceptible d'une voie de recours ordinaire ou extraordinaire ; ce caractère commande la récidive, le point de départ de nombreuses peines et la prescription de la peine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Les effets attachés au caractère définitif",
+   "La motivation en cas de récidive",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 431,
+  "slug": "431-la-prise-en-consideration-des-sentences-penales-etrangeres",
+  "titre": "La prise en considération des sentences pénales étrangères",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 12, 20 et 22.",
+  "essentiel": [
+   "Une condamnation prononcée à l'étranger peut produire des effets en Côte d'Ivoire, notamment pour la récidive, le sursis ou la réhabilitation, si elle porte sur un crime ou un délit de droit commun, émane d'une juridiction ordinaire et a été vérifiée par le juge."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les effets possibles",
+   "Les conditions",
+   "Distinction avec la compétence",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 432,
+  "slug": "432-le-temps-et-le-lieu-de-commission-de-l-infraction",
+  "titre": "Le temps et le lieu de commission de l'infraction",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 13, 21 et 26.",
+  "essentiel": [
+   "L'infraction n'est commise que lorsque tous ses éléments sont réunis ; lorsqu'elle se prolonge, se renouvelle ou suppose plusieurs faits, elle se commet jusqu'au dernier d'entre eux, et elle peut être localisée en chacun des lieux où l'un de ses éléments se réalise."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les catégories doctrinales éclairées par le Code",
+   "Les intérêts pratiques",
+   "La tentative",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 433,
+  "slug": "433-les-actes-preparatoires",
+  "titre": "Les actes préparatoires",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 27, 28, 91 et 203.",
+  "essentiel": [
+   "Les actes qui préparent seulement l'infraction ne sont pas punissables, sauf s'ils constituent une infraction autonome ; ils peuvent toutefois justifier une mesure de sûreté, la caution de bonne conduite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les étapes de l'iter criminis",
+   "La frontière avec la tentative",
+   "Les exceptions : actes préparatoires incriminés",
+   "La mesure de sûreté possible",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 434,
+  "slug": "434-l-auteur-intellectuel-et-l-auteur-mediat",
+  "titre": "L'auteur intellectuel et l'auteur médiat",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 29, 30 et 102.",
+  "essentiel": [
+   "Le Code ivoirien traite en auteur, et non en complice, celui qui se sert d'un être irresponsable, contraint autrui à agir ou incite sciemment un tiers à commettre l'infraction, même si celle-ci n'a été ni tentée ni commise."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les trois figures de l'auteur sans geste matériel",
+   "L'instigation",
+   "Instigateur et complice",
+   "L'auteur médiat et l'irresponsabilité de l'exécutant",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 435,
+  "slug": "435-la-penalite-du-complice-et-la-complicite-de-l-infraction-previsible",
+  "titre": "La pénalité du complice et la complicité de l'infraction prévisible",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 30 à 32 et 35.",
+  "essentiel": [
+   "Le complice encourt les mêmes peines que l'auteur, mais il est puni pour son propre fait selon son degré de participation ; il répond aussi des infractions qui étaient la conséquence prévisible de sa complicité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Peine encourue et peine prononcée",
+   "Le champ de la complicité",
+   "La complicité de l'infraction prévisible",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 436,
+  "slug": "436-la-personnalisation-de-la-peine",
+  "titre": "La personnalisation de la peine",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 33, 35, 52 et 114.",
+  "essentiel": [
+   "Une fois la responsabilité pénale déclarée, le juge choisit la sanction dans les limites légales en tenant compte des circonstances de l'infraction, du danger pour l'ordre public, de la personnalité du condamné et de ses possibilités de reclassement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les critères de l'article 35",
+   "Les déclinaisons dans le Code",
+   "Les limites",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 437,
+  "slug": "437-l-ordre-de-prise-en-compte-des-causes-d-aggravation-et-d-attenuation",
+  "titre": "L'ordre de prise en compte des causes d'aggravation et d'atténuation",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 34, 108, 112, 114, 115 et 120.",
+  "essentiel": [
+   "Lorsque des causes d'aggravation et d'atténuation se cumulent, le maximum et le minimum de la peine encourue se calculent dans un ordre fixé par la loi : aggravantes réelles, aggravantes personnelles, excuses réelles, excuses personnelles, puis récidive ; les circonstances atténuantes interviennent en dernier."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "La méthode en six étapes",
+   "Pourquoi un ordre ?",
+   "Le même ordre pour comparer les peines",
+   "Une limite : les aggravantes générales du chapitre IV",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 438,
+  "slug": "438-l-emprisonnement-et-la-detention-militaire",
+  "titre": "L'emprisonnement et la détention militaire",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 36, 37, 41 à 44 et 120.",
+  "essentiel": [
+   "La peine privative de liberté, perpétuelle ou temporaire jusqu'à vingt ans, prend le nom d'emprisonnement en droit commun et de détention militaire en matière militaire ; le juge doit la qualifier, et cette qualification ne change pas quand la peine est réduite ou augmentée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux peines comparées",
+   "L'exécution",
+   "La durée",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 439,
+  "slug": "439-le-calcul-de-la-duree-des-peines-et-l-imputation-de-la-detention-preventive",
+  "titre": "Le calcul de la durée des peines et l'imputation de la détention préventive",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 48 et 49.",
+  "essentiel": [
+   "La peine temporaire court du jour de l'arrestation, se calcule par vingt-quatre heures ou de date à date, et la détention préventive s'impute intégralement sur elle, sauf les périodes déjà couvertes par une autre peine, un internement ou la contrainte par corps."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les règles de calcul",
+   "L'imputation de la détention préventive",
+   "Les exclusions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 440,
+  "slug": "440-l-execution-des-peines-privatives-de-liberte-titre-ordre-et-regimes",
+  "titre": "L'exécution des peines privatives de liberté : titre, ordre et régimes",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 45, 50 et 51.",
+  "essentiel": [
+   "Le titre de détention préventive vaut pièce d'exécution le jour où la condamnation devient définitive ; les peines non confondues se subissent dans leur ordre de sévérité ; elles peuvent être aménagées en semi-liberté ou en libération conditionnelle."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le titre d'exécution",
+   "L'ordre d'exécution",
+   "Les régimes d'aménagement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 441,
+  "slug": "441-la-protection-de-la-famille-dans-l-execution-des-peines",
+  "titre": "La protection de la famille dans l'exécution des peines",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 46, 47 et 128.",
+  "essentiel": [
+   "Le Code retarde l'exécution de la peine privative de liberté de la femme enceinte jusqu'à six mois après l'accouchement, et permet aux parents d'un enfant mineur, condamnés à un an au plus, de ne pas subir leur peine en même temps."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La femme enceinte",
+   "Les parents condamnés",
+   "Une logique voisine : l'internement de sûreté",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 442,
+  "slug": "442-l-amende",
+  "titre": "L'amende",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 36, 38, 52, 54, 115 et 120.",
+  "essentiel": [
+   "L'amende est une peine principale commune à toutes les infractions, versée au Trésor public et fixée selon la situation du condamné ; elle cède le pas aux restitutions et dommages-intérêts en cas d'insuffisance des biens."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les caractères de l'amende",
+   "L'amende et les circonstances atténuantes",
+   "L'amende face à la prison : la conversion fictive",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 443,
+  "slug": "443-la-solidarite-des-condamnes",
+  "titre": "La solidarité des condamnés",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 53, 54, 132 et 134.",
+  "essentiel": [
+   "Les personnes condamnées pour un même crime ou délit répondent solidairement des restitutions, des dommages-intérêts, des amendes et des frais ; le juge peut, par exception et par décision motivée, écarter la solidarité pour l'amende, et la grâce peut la remettre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le mécanisme",
+   "Le domaine",
+   "L'ordre des paiements",
+   "Après la mort du condamné",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 444,
+  "slug": "444-le-travail-d-interet-general",
+  "titre": "Le travail d'intérêt général",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 36, 38, 55 à 58 et 112.",
+  "essentiel": [
+   "Le travail d'intérêt général est une peine principale non rémunérée de vingt à deux cent quatre-vingts heures, réservée aux délits et contraventions punis de trois ans d'emprisonnement au plus, qui ne peut être prononcée contre un prévenu absent."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "Le régime",
+   "Le travail d'intérêt général comme peine de substitution",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 445,
+  "slug": "445-la-privation-de-certains-droits",
+  "titre": "La privation de certains droits",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 68 à 72.",
+  "essentiel": [
+   "La privation de certains droits est une peine complémentaire obligatoire en matière criminelle et facultative en matière correctionnelle, qui dure dix ans pour un crime et cinq ans pour un délit, à compter de la libération."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le régime selon l'infraction",
+   "Le point de départ",
+   "Le relèvement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 446,
+  "slug": "446-la-destitution-militaire-et-la-perte-du-grade",
+  "titre": "La destitution militaire et la perte du grade",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 73 à 76.",
+  "essentiel": [
+   "La destitution militaire, perpétuelle, chasse le condamné des forces armées et de la police nationale ; la perte du grade, plus limitée, lui retire son grade sans l'empêcher d'en acquérir de nouveaux."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux peines comparées",
+   "L'application",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 447,
+  "slug": "447-la-publicite-de-la-condamnation",
+  "titre": "La publicité de la condamnation",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 77, 232, 287 et 336.",
+  "essentiel": [
+   "La publicité de la condamnation, peine complémentaire prévue par certains textes, se fait par publication dans les journaux ou par affichage pendant deux mois au plus, aux frais du condamné, et l'affiche est protégée pénalement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les modalités",
+   "Une peine prévue par la loi",
+   "La protection de l'affiche",
+   "La finalité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 448,
+  "slug": "448-l-internement-de-surete-et-le-delinquant-d-habitude",
+  "titre": "L'internement de sûreté et le délinquant d'habitude",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 78 et 125 à 129.",
+  "essentiel": [
+   "L'internement de sûreté, de cinq à vingt ans, frappe le récidiviste condamné comme délinquant d'habitude ; il s'exécute dans un établissement spécial avec obligation de travail, et il est exclu pour les femmes, les mineurs et les plus de soixante ans."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le délinquant d'habitude (article 126)",
+   "Les conditions de temps et de procédure",
+   "Les personnes exclues",
+   "L'exécution",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 449,
+  "slug": "449-l-internement-dans-une-maison-de-sante",
+  "titre": "L'internement dans une maison de santé",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 23, 79, 83, 102, 105 et 132.",
+  "essentiel": [
+   "Lorsque l'auteur d'un crime ou d'un délit échappe à la condamnation pour altération de ses facultés mentales, le juge, sur réquisition du ministère public et au vu d'une expertise établissant sa dangerosité, ordonne son internement dans une maison de santé, contrôlé tous les six mois."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Le contrôle et la fin de la mesure",
+   "Une mesure qui résiste",
+   "L'étranger irresponsable",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 450,
+  "slug": "450-l-interdiction-de-paraitre-en-certains-lieux",
+  "titre": "L'interdiction de paraître en certains lieux",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 80, 81, 128, 132 et 287.",
+  "essentiel": [
+   "En cas de crime ou de délit, le juge peut interdire au condamné de revenir dans la localité où sa présence troublerait l'ordre public, ou de paraître au domicile de la victime ; l'interdiction, limitée à dix ans pour un délit, est sanctionnée pénalement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux formes",
+   "Le point de départ",
+   "Une mesure de remplacement",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 451,
+  "slug": "451-l-interdiction-du-territoire-de-la-republique",
+  "titre": "L'interdiction du territoire de la République",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 13, 79, 82, 83, 102 et 287.",
+  "essentiel": [
+   "Le juge peut interdire le territoire ivoirien à l'étranger condamné, pour cinq à vingt ans en cas de crime et deux à cinq ans en cas de délit, ainsi qu'à l'étranger dangereux relaxé, acquitté ou bénéficiaire d'un non-lieu pour altération mentale."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux hypothèses",
+   "L'articulation avec l'internement",
+   "Les modalités et la sanction",
+   "Une mesure réservée aux étrangers",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 452,
+  "slug": "452-la-fermeture-d-etablissement",
+  "titre": "La fermeture d'établissement",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 84 et 287.",
+  "essentiel": [
+   "Le juge peut fermer l'établissement qui a servi à commettre ou à favoriser un crime ou un délit, pour cinq ans au plus ou définitivement en cas de récidive, tout en protégeant le personnel licencié par une indemnité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Les effets",
+   "La protection des salariés",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 453,
+  "slug": "453-l-interdiction-de-l-activite-professionnelle",
+  "titre": "L'interdiction de l'activité professionnelle",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 85, 287 et 354.",
+  "essentiel": [
+   "Le juge peut interdire l'exercice de la profession ou de l'activité qui a permis ou favorisé un crime ou un délit, lorsque sa continuation fait craindre une récidive, pour dix ans au plus en matière criminelle, cinq ans en matière correctionnelle, et à vie en cas de récidive."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "La durée",
+   "Fermeture et interdiction professionnelle",
+   "Une application spéciale : le dopage",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 454,
+  "slug": "454-la-surveillance-et-l-assistance",
+  "titre": "La surveillance et l'assistance",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 86 à 89 et 287.",
+  "essentiel": [
+   "Le condamné à plus de deux ans de privation de liberté peut être placé, pour cinq ans au plus, sous un régime d'assistance et de surveillance fait d'obligations générales de plein droit et d'obligations spéciales choisies par le juge, sous le contrôle du juge de l'application des peines."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les obligations générales (article 87)",
+   "Les obligations spéciales (article 88)",
+   "Les acteurs",
+   "La souplesse du régime",
+   "La sanction",
+   "Exemple",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 455,
+  "slug": "455-la-caution-de-bonne-conduite",
+  "titre": "La caution de bonne conduite",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 27 et 91 à 93.",
+  "essentiel": [
+   "Lorsqu'on peut sérieusement craindre qu'une personne commette un crime ou un délit, en raison d'actes préparatoires ou de menaces graves, le tribunal correctionnel peut exiger d'elle l'engagement de bien se conduire pendant un à cinq ans, garanti par une sûreté."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments de la mesure",
+   "Les incidents (article 92)",
+   "Le dénouement",
+   "Une mesure sans infraction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 456,
+  "slug": "456-le-calcul-des-peines-complementaires-et-des-mesures-de-surete-la-regle-de-l-article-71",
+  "titre": "Le calcul des peines complémentaires et des mesures de sûreté : la règle de l'article 71",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 71, 81, 84, 89, 127 et 133.",
+  "essentiel": [
+   "Le temps passé en détention, en internement ou sous contrainte par corps ne s'impute pas sur la durée d'une peine complémentaire ou d'une mesure de sûreté : il s'y ajoute de plein droit, et le Code étend cette règle par renvoi à la plupart des mesures."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "La règle",
+   "Pourquoi cette règle ?",
+   "Les renvois au dernier alinéa de l'article 71",
+   "Le point de départ de la privation des droits",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 457,
+  "slug": "457-l-amnistie",
+  "titre": "L'amnistie",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 12, 105, 127, 130 et 144.",
+  "essentiel": [
+   "L'amnistie éteint l'action publique et efface les condamnations, mais elle laisse subsister l'internement en maison de santé, la confiscation mesure de police, les droits de la victime, les sanctions disciplinaires et les sommes déjà payées."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les effets",
+   "Les limites de l'effacement (article 105)",
+   "Les effets sur les autres institutions",
+   "Les crimes internationaux",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 458,
+  "slug": "458-les-circonstances-aggravantes-generales-et-l-agent-public",
+  "titre": "Les circonstances aggravantes générales et l'agent public",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 34, 106 et 108.",
+  "essentiel": [
+   "Les circonstances aggravantes sont prévues par la loi ; l'une d'elles, générale, double la peine du délit ou porte à dix ans au moins celle du crime lorsqu'un agent public participe à une infraction qu'il était chargé de rechercher ou de réprimer, et elle exclut circonstances atténuantes et sursis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions de l'aggravation de l'article 106",
+   "Les effets",
+   "Le rang dans le calcul",
+   "L'autre aggravante générale",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 459,
+  "slug": "459-la-comparaison-des-peines-determiner-la-peine-la-plus-severe",
+  "titre": "La comparaison des peines : déterminer la peine la plus sévère",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 36, 118, 119 et 120.",
+  "essentiel": [
+   "En cas de concours d'infractions ou de qualifications, seule la peine la plus sévère est prononcée ou exécutée ; l'article 120 donne la méthode pour l'identifier : causes légales d'abord, puis maximum, minimum, nature de la peine et conversion fictive de l'amende."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Pourquoi comparer ?",
+   "La méthode de l'article 120",
+   "Le texte de la règle 2°",
+   "Peines encourues et peines prononcées",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 460,
+  "slug": "460-la-confusion-des-peines",
+  "titre": "La confusion des peines",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 49, 119, 120 et 121.",
+  "essentiel": [
+   "Lorsque des infractions en concours sont jugées par des poursuites séparées, le juge de la seconde poursuite peut ordonner la confusion des peines principales : seule la peine la plus sévère est alors exécutée ; à défaut, les peines se cumulent dans la limite du maximum le plus élevé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "Les effets",
+   "La détention préventive commune",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 461,
+  "slug": "461-les-infractions-militaires-dans-le-droit-penal-general",
+  "titre": "Les infractions militaires dans le droit pénal général",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 37, 44, 49, 116, 120, 124, 130 et 498.",
+  "essentiel": [
+   "Le Code pénal intègre les infractions militaires, réprimées par la détention militaire, et adapte pour elles les règles générales d'exécution, de cumul, de récidive, de circonstances atténuantes et de sursis."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les adaptations",
+   "Les définitions du titre IV du Livre II",
+   "Les peines complémentaires propres",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 462,
+  "slug": "462-faits-justificatifs-cause-de-non-responsabilite-et-excuse-de-contrainte-tableau-comparatif",
+  "titre": "Faits justificatifs, cause de non-responsabilité et excuse de contrainte : tableau comparatif",
+  "matiere": "Droit pénal général",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 11, 79, 97 à 102 et 109.",
+  "essentiel": [
+   "Le Code distingue les causes qui suppriment l'infraction (légitime défense, ordre de la loi ou de l'autorité, état de nécessité), celle qui supprime la responsabilité (altération des facultés mentales) et celle qui laisse subsister l'infraction mais dispense de peine (contrainte irrésistible)."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les formules légales",
+   "Le tableau",
+   "Les conséquences pratiques",
+   "L'ordre de l'autorité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 463,
+  "slug": "463-les-atteintes-au-secret-de-la-defense-nationale",
+  "titre": "Les atteintes au secret de la défense nationale",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 149 à 153 et 161.",
+  "essentiel": [
+   "Le Code protège le secret de la défense nationale par une gradation : rassembler des renseignements pour une puissance étrangère est puni de l'emprisonnement à vie, tandis que la divulgation ou la soustraction sans intention de trahison est punie de peines temporaires, même par simple imprudence du dépositaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La gradation des incriminations",
+   "Les éléments communs",
+   "La tentative et l'extension",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 464,
+  "slug": "464-les-autres-atteintes-a-la-defense-nationale",
+  "titre": "Les autres atteintes à la défense nationale",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 154 à 161.",
+  "essentiel": [
+   "Au-delà du secret, le Code réprime l'intrusion déguisée dans les installations militaires, les actes hostiles exposant le pays à la guerre ou à des représailles, le commerce avec l'ennemi, la démoralisation de l'armée et l'enrôlement clandestin pour une puissance étrangère."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le panorama",
+   "Le rôle du temps de guerre et du temps de paix",
+   "Le texte balai de l'article 157",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 465,
+  "slug": "465-non-denonciation-complicite-elargie-et-repentir-en-matiere-de-surete-de-l-etat",
+  "titre": "Non-dénonciation, complicité élargie et repentir en matière de sûreté de l'État",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 30, 187 à 190 et 205.",
+  "essentiel": [
+   "En matière de sûreté de l'État, le Code punit celui qui ne dénonce pas un projet de trahison ou d'espionnage, élargit la complicité et le recel, et récompense le repentir par des excuses absolutoires ou atténuantes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La non-dénonciation",
+   "La complicité et le recel élargis (article 187)",
+   "Le repentir (article 188)",
+   "Les sanctions accessoires",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 466,
+  "slug": "466-les-manoeuvres-et-la-propagande-contre-la-securite-publique",
+  "titre": "Les manœuvres et la propagande contre la sécurité publique",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 179 à 182.",
+  "essentiel": [
+   "Le Code réprime les actes et manœuvres de nature à compromettre la sécurité publique ou à discréditer les institutions, la propagande rémunérée ou financée de l'étranger et la diffusion de tracts étrangers nuisibles à l'intérêt national."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les quatre incriminations",
+   "La subsidiarité de l'article 179",
+   "L'amende proportionnelle",
+   "Le texte de l'article 182",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 467,
+  "slug": "467-la-provocation-publique-et-directe-aux-crimes-et-delits",
+  "titre": "La provocation publique et directe aux crimes et délits",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 29, 179, 184, 229 et 264.",
+  "essentiel": [
+   "Celui qui, publiquement et par n'importe quel moyen, provoque directement au vol, au meurtre, au pillage, à l'incendie, à la destruction d'édifices ou aux atteintes à la sûreté de l'État est puni comme l'auteur si la provocation est suivie d'effet, et d'un à cinq ans d'emprisonnement sinon."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les éléments constitutifs",
+   "La peine selon le résultat",
+   "Un modèle pour d'autres textes",
+   "Provocation publique et instigation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 468,
+  "slug": "468-l-intrusion-et-le-port-d-arme-dans-un-etablissement-d-enseignement",
+  "titre": "L'intrusion et le port d'arme dans un établissement d'enseignement",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 213 à 216.",
+  "essentiel": [
+   "Pénétrer ou se maintenir sans droit dans un établissement d'enseignement pour en troubler l'ordre est un délit aggravé par l'arme et la réunion ; même la personne autorisée à y entrer commet un délit si elle y porte une arme sans motif légitime."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments de l'intrusion",
+   "L'échelle des peines",
+   "Les peines complémentaires obligatoires",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 469,
+  "slug": "469-diffamation-raciale-rumeurs-tribalistes-et-marquage-ethnique",
+  "titre": "Diffamation raciale, rumeurs tribalistes et marquage ethnique",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 229 à 233.",
+  "essentiel": [
+   "Le Code punit sévèrement la diffamation, l'injure ou la menace publiques envers un groupe défini par sa race, son ethnie ou sa religion, le refus discriminatoire, le marquage corporel ethnique et la diffusion de rumeurs tribalistes destinées à dresser une communauté contre une autre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les incriminations",
+   "Les précisions utiles",
+   "Le régime commun",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 470,
+  "slug": "470-les-detentions-irregulieres-imputables-aux-agents-et-les-empietements-de-pouvoirs",
+  "titre": "Les détentions irrégulières imputables aux agents et les empiètements de pouvoirs",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 249 à 254.",
+  "essentiel": [
+   "Le Code sanctionne les agents qui tolèrent ou commettent une détention irrégulière, ainsi que les magistrats et administrateurs qui empiètent sur les pouvoirs législatif, administratif ou judiciaire, ou s'opposent à l'exécution des décisions de justice."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les atteintes à la liberté (articles 249 à 252)",
+   "Les empiètements (article 253)",
+   "La peine complémentaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 471,
+  "slug": "471-offenses-aux-chefs-d-etat-outrages-aux-diplomates-et-atteintes-a-l-embleme-national",
+  "titre": "Offenses aux chefs d'État, outrages aux diplomates et atteintes à l'emblème national",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 184 et 264 à 267.",
+  "essentiel": [
+   "Le Code punit l'offense publique au Président ou au Vice-président de la République et aux chefs d'État ou de gouvernement étrangers, l'outrage aux agents diplomatiques accrédités et la dégradation malveillante de l'emblème ou des armoiries, nationaux ou étrangers."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau des infractions",
+   "La condition de publicité",
+   "L'élément moral de l'article 267",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 472,
+  "slug": "472-l-inobservation-des-peines-et-mesures-et-le-bris-de-scelles",
+  "titre": "L'inobservation des peines et mesures et le bris de scellés",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 287 et 288.",
+  "essentiel": [
+   "Le Code assure l'effectivité des peines et mesures de sûreté en punissant leur violation d'un mois à un an d'emprisonnement, et protège les scellés posés par l'administration ou la justice, avec des peines graduées selon l'auteur et la violence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cas de l'article 287 (un mois à un an)",
+   "Le refus d'exécuter une décision de justice",
+   "Le bris de scellés (article 288)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 473,
+  "slug": "473-l-evasion-et-les-infractions-connexes",
+  "titre": "L'évasion et les infractions connexes",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 289 à 292.",
+  "essentiel": [
+   "Le détenu légalement détenu qui s'évade ou tente de s'évader commet un délit aggravé par le bris de prison, la violence ou l'arme ; ses gardiens sont punis pour négligence ou connivence, et les remises illicites d'objets aux détenus sont réprimées."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'évasion du détenu",
+   "Les gardiens (article 290)",
+   "Le repentir du complice",
+   "Les remises illicites (article 292)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 474,
+  "slug": "474-les-atteintes-aux-archives-et-au-fonctionnement-du-service-public",
+  "titre": "Les atteintes aux archives et au fonctionnement du service public",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 293 à 295, 298 et 301.",
+  "essentiel": [
+   "Le Code protège les pièces des archives, greffes et dépôts publics contre la soustraction ou la destruction, punit la copie sans droit d'un document administratif secret, l'obstruction de l'agent public qui désorganise son service et la rupture brutale d'un contrat de travail dangereuse pour la collectivité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La soustraction de pièces (article 293)",
+   "Les autres incriminations",
+   "La limite de l'article 298",
+   "La peine complémentaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 475,
+  "slug": "475-la-fraude-aux-examens-et-concours-le-refus-de-l-impot-et-la-degradation-des-monuments",
+  "titre": "La fraude aux examens et concours, le refus de l'impôt et la dégradation des monuments",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 296, 297, 299, 300 et 301.",
+  "essentiel": [
+   "Le Code range parmi les entraves au service public la fraude aux examens et concours publics, qui frappe aussi le candidat qui en profite, l'organisation du refus collectif de l'impôt, l'incitation à retarder son paiement et la dégradation des monuments et repères publics."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La fraude aux examens et concours",
+   "Les infractions fiscales collectives",
+   "Les monuments et repères (article 300)",
+   "La peine complémentaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 476,
+  "slug": "476-les-abstentions-coupables",
+  "titre": "Les abstentions coupables",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 302 à 304.",
+  "essentiel": [
+   "Le Code punit celui qui s'abstient d'empêcher un crime ou un délit contre l'intégrité corporelle alors qu'il le pouvait sans risque, celui qui ne dénonce pas un crime ou délit dont il pouvait prévenir ou limiter les effets, et celui qui tait la preuve de l'innocence d'une personne poursuivie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois abstentions",
+   "Les exceptions familiales",
+   "Le témoignage tardif",
+   "Distinction avec l'omission de porter secours",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 477,
+  "slug": "477-le-faux-dans-les-documents-administratifs-et-l-usurpation-d-identite-au-casier-judiciaire",
+  "titre": "Le faux dans les documents administratifs et l'usurpation d'identité au casier judiciaire",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 311 à 313, 315 à 317.",
+  "essentiel": [
+   "Le Code punit la falsification des documents administratifs qui constatent un droit, une identité ou une qualité, leur obtention indue, leur délivrance indue par un agent public, et l'usage du nom d'autrui ayant pu faire inscrire une condamnation à son casier judiciaire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les documents administratifs",
+   "Le casier judiciaire",
+   "La tentative",
+   "Distinction avec le faux en écriture publique",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 478,
+  "slug": "478-la-contrefacon-des-sceaux-timbres-et-marques-de-l-etat",
+  "titre": "La contrefaçon des sceaux, timbres et marques de l'État",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 318 à 323.",
+  "essentiel": [
+   "La contrefaçon du sceau de l'État est punie de l'emprisonnement à vie ; celle des timbres nationaux, poinçons et marques publiques, des sceaux des autorités et des timbres-poste, ainsi que l'usage frauduleux des vrais instruments, est punie de peines temporaires graduées."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'échelle des incriminations",
+   "Contrefaçon et usage",
+   "L'usage des vrais instruments",
+   "La tentative",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 479,
+  "slug": "479-les-atteintes-au-credit-de-l-etat-et-a-l-economie-nationale",
+  "titre": "Les atteintes au crédit de l'État et à l'économie nationale",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 336 à 339 et 352.",
+  "essentiel": [
+   "Le Code punit la diffusion de fausses nouvelles qui ébranlent la confiance dans la monnaie ou les fonds publics, la manipulation artificielle des prix, l'organisation du départ à l'étranger du personnel d'un établissement pour nuire à l'économie et la divulgation des secrets de fabrication."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau",
+   "La manipulation des cours (article 337)",
+   "Les règles communes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 480,
+  "slug": "480-encheres-liberte-du-travail-contrefacon-de-marque-et-concurrence-deloyale",
+  "titre": "Enchères, liberté du travail, contrefaçon de marque et concurrence déloyale",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 341 à 345 et 352.",
+  "essentiel": [
+   "Le Code protège le libre jeu du marché : il punit l'entrave aux enchères et soumissions, la grève imposée par la violence ou la fraude, la contrefaçon de marque et le détournement déloyal de clientèle, aggravé par la corruption d'employés pour obtenir des secrets."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau",
+   "Les précisions",
+   "La peine complémentaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 481,
+  "slug": "481-le-pillage-de-denrees-le-dopage-et-la-propagation-d-une-epizootie",
+  "titre": "Le pillage de denrées, le dopage et la propagation d'une épizootie",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 85, 350, 351 et 354 à 356.",
+  "essentiel": [
+   "Le Code punit lourdement le pillage de denrées commis en réunion et à force ouverte, la détérioration volontaire de marchandises, l'usage ou la fourniture de substances dopantes en compétition et la propagation, volontaire ou par négligence coupable, d'une épizootie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les denrées et marchandises",
+   "Le dopage (article 354)",
+   "L'épizootie",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 482,
+  "slug": "482-le-proxenetisme-et-le-racolage",
+  "titre": "Le proxénétisme et le racolage",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 358, 359 et 361 à 363.",
+  "essentiel": [
+   "Le Code ne punit pas la prostitution elle-même, mais ceux qui l'aident, l'exploitent ou en vivent, les établissements et locaux qui l'accueillent, et le racolage public, avec des peines doublées en cas de contrainte, d'arme, de lien familial ou de pluralité d'auteurs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les formes du proxénétisme (article 358)",
+   "Les aggravations (article 359)",
+   "Les établissements et locaux",
+   "L'extraterritorialité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 483,
+  "slug": "483-l-insoumission-et-l-abandon-de-poste",
+  "titre": "L'insoumission et l'abandon de poste",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 498 à 505.",
+  "essentiel": [
+   "Est insoumis l'appelé, le rappelé ou l'engagé qui n'arrive pas à destination trente jours après le délai fixé ; commet un abandon de poste le militaire qui quitte l'endroit où sa mission l'oblige à se trouver, avec des peines croissantes selon les circonstances jusqu'à la détention militaire à vie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'insoumission",
+   "L'abandon de poste (article 501)",
+   "Les abandons de bâtiment ou d'aéronef",
+   "Les définitions utiles",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 484,
+  "slug": "484-la-desertion",
+  "titre": "La désertion",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 506 à 514.",
+  "essentiel": [
+   "La désertion est l'absence irrégulière prolongée du militaire ; le Code distingue la désertion à l'intérieur, à l'étranger, en présence de l'ennemi et à l'ennemi, et l'aggrave en cas de complot, de temps de guerre ou de grade d'officier."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les délais constitutifs",
+   "Les peines",
+   "Les règles communes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 485,
+  "slug": "485-revolte-rebellion-et-refus-d-obeissance-des-militaires",
+  "titre": "Révolte, rébellion et refus d'obéissance des militaires",
+  "matiere": "Droit pénal spécial",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Code pénal (loi n° 2019-574 du 26 juin 2019), articles 538 à 545.",
+  "essentiel": [
+   "Le Code protège la discipline militaire en réprimant la révolte collective, la rébellion du militaire contre la force armée ou les agents de l'autorité, et le refus d'obéir, avec des peines qui montent jusqu'à la détention militaire à vie en présence de l'ennemi."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La révolte",
+   "La rébellion",
+   "Le refus d'obéissance",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
