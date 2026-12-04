@@ -4575,5 +4575,115 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 161,
+  "slug": "161-le-registre-du-commerce-et-du-credit-mobilier",
+  "titre": "Le registre du commerce et du crédit mobilier",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 34 à 61, 66 et 69.",
+  "essentiel": [
+   "Le registre du commerce et du crédit mobilier (RCCM), tenu par le greffe, reçoit l'immatriculation des commerçants et des personnes morales assujetties ; l'immatriculation fait présumer la qualité de commerçant, donne la personnalité juridique aux sociétés, et seuls les actes publiés sont opposables aux tiers."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "L'organisation du registre",
+   "L'immatriculation",
+   "La vie de l'immatriculation",
+   "Les effets",
+   "Le contentieux et les sanctions",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 162,
+  "slug": "162-l-entreprenant",
+  "titre": "L'entreprenant",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 30 à 33 et 62 à 65.",
+  "essentiel": [
+   "L'entreprenant est un entrepreneur individuel qui, sur simple déclaration gratuite au RCCM, exerce une activité civile, commerciale, artisanale ou agricole sous un régime allégé, tant que son chiffre d'affaires ne dépasse pas les seuils fixés deux années de suite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions du statut",
+   "La déclaration d'activité",
+   "Les obligations allégées",
+   "Les avantages",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 163,
+  "slug": "163-les-intermediaires-de-commerce",
+  "titre": "Les intermédiaires de commerce",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant sur le droit commercial général (AUDCG) du 15 décembre 2010, articles 169 à 233.",
+  "essentiel": [
+   "L'intermédiaire de commerce agit habituellement et professionnellement pour le compte d'autrui afin de conclure un acte commercial avec un tiers ; commerçant soumis aux règles du mandat, il prend trois figures : le commissionnaire et le courtier, qui agissent en leur propre nom, et l'agent commercial, qui agit au nom du représenté."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Le régime commun",
+   "Le commissionnaire",
+   "Le courtier",
+   "L'agent commercial",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 164,
+  "slug": "164-les-saisies-conservatoires",
+  "titre": "Les saisies conservatoires",
+  "matiere": "Droit OHADA",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Acte uniforme portant organisation des procédures simplifiées de recouvrement et des voies d'exécution (AUPSRVE) révisé, publié le 15 novembre 2023, en vigueur depuis le 16 février 2024, articles 54 à 84.",
+  "essentiel": [
+   "Le créancier dont la créance paraît fondée en son principe et menacée dans son recouvrement peut, avec l'autorisation du juge ou sur titre, rendre indisponibles les biens meubles de son débiteur, puis convertir la saisie en saisie-vente ou en saisie-attribution dès qu'il obtient un titre exécutoire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Les conditions",
+   "Les effets",
+   "L'obligation d'obtenir un titre",
+   "Les contestations",
+   "Les principales saisies",
+   "Exemples",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
  }
 ];
