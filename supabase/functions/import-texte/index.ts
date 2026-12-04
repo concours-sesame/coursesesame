@@ -99,6 +99,43 @@ Deno.serve(async (req) => {
     await service.storage.from("exclusif").remove([chemin]);
     return json({ lignes: propres.length });
   }
+  // Ménage du stockage (compression des PDF et des vidéos, effacement des anciennes versions) :
+  // POST { action: "stockage", op: "lire", chemin } renvoie une adresse de lecture de dix minutes pour un fichier de
+  // textes/, documents/, videos/ ou pages/ ; POST { action: "stockage", op: "supprimer", chemins: [...] } efface au plus
+  // 200 fichiers de ces dossiers, et seulement ceux qu'aucun contenu ne désigne plus (contenus.fichier,
+  // documents_pages.fichier, ou dossier pages/ de la version en cours d'un document). Les copies des abonnés (copies/)
+  // et les images des réseaux sociaux ne sont jamais concernées.
+  if (d.action === "stockage") {
+    const dossierPermis = (c: string) => /^(textes|documents|videos|pages)\/[^\s]+$/.test(c) && !c.includes("..");
+    if (d.op === "lire") {
+      const chemin = String(d.chemin ?? "");
+      if (!dossierPermis(chemin)) return json({ error: "Chemin invalide" }, 400);
+      const { data, error } = await service.storage.from("exclusif").createSignedUrl(chemin, 600);
+      return error ? json({ error: `Stockage ${error.message}` }, 404) : json({ url: data.signedUrl });
+    }
+    if (d.op === "supprimer") {
+      const chemins = Array.isArray(d.chemins) ? (d.chemins as unknown[]).map(String) : [];
+      if (!chemins.length || chemins.length > 200) return json({ error: "De 1 à 200 chemins" }, 400);
+      const { data: c1, error: e1 } = await service.from("contenus").select("fichier").not("fichier", "is", null).limit(100000);
+      const { data: c2, error: e2 } = await service.from("documents_pages").select("contenu_id, fichier").limit(100000);
+      if (e1 || e2 || !c1 || !c2) return json({ error: "Lecture des contenus impossible" }, 500);
+      const utilises = new Set<string>([...c1.map((x) => x.fichier), ...c2.map((x) => x.fichier)]);
+      const empreinte = async (s: string) =>
+        Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))))
+          .map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+      const prefixes = await Promise.all(c2.map(async (x) => `pages/${x.contenu_id}/${await empreinte(x.fichier)}/`));
+      const refuses: string[] = [], aEffacer: string[] = [];
+      for (const c of chemins) {
+        if (!dossierPermis(c) || utilises.has(c) || prefixes.some((p) => c.startsWith(p))) refuses.push(c);
+        else aEffacer.push(c);
+      }
+      if (!aEffacer.length) return json({ effaces: [], refuses });
+      const { data, error } = await service.storage.from("exclusif").remove(aEffacer);
+      if (error) return json({ error: `Stockage ${error.message}`, refuses }, 500);
+      return json({ effaces: (data ?? []).map((o) => o.name), refuses });
+    }
+    return json({ error: "Opération inconnue" }, 400);
+  }
   const estTexte = (m: unknown) => /^(texte officiel|jurisprudence)/i.test(String(m ?? ""));
   if (d.action === "lecture") {
     const { data: c } = await service.from("contenus").select("fichier, matiere").eq("id", Number(d.contenu_id)).maybeSingle();
