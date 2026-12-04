@@ -118,6 +118,7 @@ node tools/build.js
 | 131 à 140 | Procédures collectives (AUPC) : organes, période suspecte, production et vérification des créances, salariés, bailleur, coobligés et conjoint, revendications, contrats en cours, concordat de redressement, liquidation des biens, comblement du passif et extension, faillite personnelle et réhabilitation | 342 à 351 |
 | 141 à 150 | Banqueroute (AUPC) ; Constitution : droits civils et politiques, droits économiques et sociaux, devoirs, État et souveraineté, Président (élection, pouvoirs), vice-Président, Gouvernement, Parlement | 352 à 361 |
 | 151 à 160 | Constitution : domaine de la loi et lois organiques, ordonnances et état de siège, procédure législative, lois de finances, communication et contrôle, traités, Conseil économique et Médiateur, collectivités territoriales et chefferie ; successions : administration et succession vacante, salaire différé et partage d'ascendant | 555 à 564 |
+| 161 à 164 | OHADA : registre du commerce et du crédit mobilier, entreprenant, intermédiaires de commerce (AUDCG) ; saisies conservatoires (AUPSRVE révisé de 2023) | 578 à 581 |
 
 Les fiches 2, 13, 14 et 16 ont été republiées en version 2 (`fiche-NNNN-v2.pdf`) après correction de l'espace des
 milliers dans `rendu.py` : « 3.000.000 » s'affichait « 3 000.000 ».
