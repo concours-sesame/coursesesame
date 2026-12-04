@@ -7508,5 +7508,1213 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 4
+ },
+ {
+  "numero": 269,
+  "slug": "269-le-mariage-civil-et-les-causes-de-sa-dissolution",
+  "titre": "Le mariage civil et les causes de sa dissolution",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 1er, 13, 14, 25 et 103.",
+  "essentiel": [
+   "En droit ivoirien, seul compte le mariage civil, union d'un homme et d'une femme célébrée par un officier de l'état civil ; il se dissout par le décès, le divorce, l'absence ou le décès judiciairement déclarés et l'annulation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments de la définition",
+   "Le monopole de l'officier de l'état civil",
+   "Les causes de dissolution",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 270,
+  "slug": "270-l-age-du-mariage-et-l-interdiction-de-la-bigamie",
+  "titre": "L'âge du mariage et l'interdiction de la bigamie",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 2, 3, 16, 26, 27 et 29.",
+  "essentiel": [
+   "Nul ne peut se marier avant dix-huit ans révolus, homme ou femme, ni contracter un nouveau mariage avant la dissolution du précédent ; ces deux règles sont sanctionnées par la nullité absolue, mais la nullité pour défaut d'âge se couvre lorsque l'âge est atteint."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'âge matrimonial",
+   "L'interdiction de la bigamie",
+   "La sanction : une nullité absolue",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 271,
+  "slug": "271-le-consentement-au-mariage",
+  "titre": "Le consentement au mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 4, 5, 23, 26 et 30 à 32.",
+  "essentiel": [
+   "Chaque futur époux doit consentir personnellement et seul à son mariage ; l'absence de consentement entraîne une nullité absolue, tandis que la violence, l'erreur sur l'identité et l'ignorance d'une incapacité physique ou de l'impossibilité de procréer de l'autre sont des vices sanctionnés par une nullité relative."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Un consentement personnel et libre",
+   "Défaut et vices du consentement",
+   "L'action en nullité relative",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 272,
+  "slug": "272-le-delai-de-viduite",
+  "titre": "Le délai de viduité",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 6, 26 et 30 ; loi n° 2019-571 du 26 juin 2019 relative à la filiation, article 2.",
+  "essentiel": [
+   "La femme dont le mariage est dissous ne peut se remarier qu'après un délai de viduité de trois cents jours, que le président du tribunal peut abréger et qui prend fin par l'accouchement ; il sert à éviter les conflits de paternité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le fondement",
+   "Le régime",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 273,
+  "slug": "273-les-prohibitions-du-mariage-pour-parente-et-alliance",
+  "titre": "Les prohibitions du mariage pour parenté et alliance",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 7, 8, 26 et 27.",
+  "essentiel": [
+   "L'article 7 de la loi sur le mariage interdit le mariage entre proches parents, alliés, personnes liées par l'allaitement ou par l'adoption ; seul le procureur de la République peut lever, pour causes graves, certaines prohibitions entre alliés lorsque la personne qui a créé l'alliance est décédée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les quatre familles de prohibitions",
+   "La levée des prohibitions",
+   "La sanction",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 274,
+  "slug": "274-l-opposition-au-mariage",
+  "titre": "L'opposition au mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 8 à 12 et 19.",
+  "essentiel": [
+   "En droit ivoirien, seul le procureur de la République peut former opposition au mariage, lorsqu'un empêchement lui est signalé par l'officier de l'état civil ou porté directement à sa connaissance ; l'opposition bloque la célébration jusqu'à sa mainlevée par le tribunal."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Qui peut s'opposer ?",
+   "La procédure",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 275,
+  "slug": "275-les-formalites-prealables-au-mariage",
+  "titre": "Les formalités préalables au mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 15 à 19.",
+  "essentiel": [
+   "Avant le mariage, chaque futur époux dépose son extrait d'acte de naissance au moins dix jours francs à l'avance, déclare son choix de régime matrimonial et fait l'objet d'une publication par affichage un mois avant la célébration ; l'officier de l'état civil vérifie ensuite que toutes les conditions sont réunies."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le dossier de mariage",
+   "Le choix du régime matrimonial",
+   "La publication",
+   "Le contrôle de l'officier de l'état civil",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 276,
+  "slug": "276-la-celebration-du-mariage",
+  "titre": "La célébration du mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 20 à 24, 26 et 29.",
+  "essentiel": [
+   "Le mariage est célébré publiquement, au siège de la circonscription ou du centre d'état civil du domicile ou de la résidence d'un époux, en présence des futurs époux et de deux témoins majeurs ; le procureur peut autoriser ou requérir un autre lieu, et le péril imminent de mort permet une célébration d'urgence."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le lieu de la célébration",
+   "Le déroulement",
+   "La sanction de l'irrégularité du lieu",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 277,
+  "slug": "277-le-mariage-celebre-a-l-etranger",
+  "titre": "Le mariage célébré à l'étranger",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 1er à 7, 25, 26 et 34.",
+  "essentiel": [
+   "Le mariage d'un Ivoirien à l'étranger est valable s'il respecte les formes du pays de célébration ou s'il est célébré par un agent diplomatique ou consulaire ivoirien, mais l'Ivoirien reste soumis aux conditions de fond de la loi ivoirienne."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte",
+   "Deux voies de célébration",
+   "Les conditions de fond qui suivent l'Ivoirien",
+   "La publicité de la nullité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 278,
+  "slug": "278-les-nullites-absolues-du-mariage",
+  "titre": "Les nullités absolues du mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 1er à 4, 7, 20 et 26 à 29.",
+  "essentiel": [
+   "Le mariage contraire à l'ordre public matrimonial (altérité des sexes, âge, bigamie, absence de consentement, inceste, lieu de célébration) doit être annulé à la demande des époux, de tout intéressé ou du ministère public ; la nullité ne se confirme pas, sauf à être couverte dans deux cas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les causes",
+   "Les titulaires de l'action",
+   "Le régime",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 279,
+  "slug": "279-les-nullites-relatives-du-mariage",
+  "titre": "Les nullités relatives du mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 4 et 30 à 32.",
+  "essentiel": [
+   "Le mariage conclu sous l'empire d'un vice du consentement peut être annulé à la demande du seul époux victime, dans un délai de trente ans, sauf si celui-ci a cohabité six mois après avoir recouvré sa liberté ou découvert l'erreur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les causes",
+   "Nullité absolue et nullité relative",
+   "La fin de non-recevoir de l'article 32",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 280,
+  "slug": "280-les-effets-de-la-nullite-et-le-mariage-putatif",
+  "titre": "Les effets de la nullité et le mariage putatif",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 33 à 38.",
+  "essentiel": [
+   "Le mariage annulé produit ses effets comme s'il avait été valable jusqu'à ce que la décision soit irrévocable, au profit de l'époux de bonne foi, la bonne foi étant présumée ; les enfants conservent toujours leur qualité, et seul le mariage contraire à l'article 1er est exclu du bénéfice de la putativité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le principe : une nullité sans rétroactivité",
+   "Le rôle de la bonne foi",
+   "La publicité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 281,
+  "slug": "281-la-preuve-du-mariage-et-la-possession-d-etat-d-epoux",
+  "titre": "La preuve du mariage et la possession d'état d'époux",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 29 et 39 à 43.",
+  "essentiel": [
+   "Le mariage se prouve par l'acte de célébration ; la possession d'état d'époux ne peut pas le remplacer, mais elle purge les irrégularités de l'acte représenté et protège la légitimité des enfants dont un parent est décédé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le principe : la preuve par l'acte de célébration",
+   "Les éléments de la possession d'état d'époux",
+   "Les fonctions de la possession d'état",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 282,
+  "slug": "282-l-obligation-alimentaire-familiale",
+  "titre": "L'obligation alimentaire familiale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 47 à 50 ; loi n° 2019-572 du 26 juin 2019 relative à la minorité, article 23.",
+  "essentiel": [
+   "Les époux doivent nourrir, entretenir et éduquer leurs enfants, qui doivent à leur tour des aliments à leurs ascendants dans le besoin, de même que gendres et belles-filles envers leurs beaux-parents ; les aliments sont proportionnés aux besoins du créancier et aux ressources du débiteur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les débiteurs et les créanciers",
+   "Le montant",
+   "Le juge compétent",
+   "Le cas des parents déchus",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 283,
+  "slug": "283-le-domicile-de-la-famille-et-la-residence-separee-des-epoux",
+  "titre": "Le domicile de la famille et la résidence séparée des époux",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 45, 46 et 56 ; loi n° 2019-572 du 26 juin 2019 relative à la minorité, article 6.",
+  "essentiel": [
+   "Les époux choisissent ensemble le domicile de la famille, fixé par le tribunal en cas de désaccord ; lorsque la cohabitation présente un danger physique ou moral, l'époux menacé peut obtenir du président du tribunal l'autorisation de résider séparément, pour une durée déterminée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le domicile de la famille",
+   "La résidence séparée",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 284,
+  "slug": "284-la-protection-du-logement-de-la-famille-et-les-mesures-urgentes",
+  "titre": "La protection du logement de la famille et les mesures urgentes",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-570 du 26 juin 2019 relative au mariage, articles 52 à 54 et 84.",
+  "essentiel": [
+   "Quel que soit le régime matrimonial, un époux ne peut disposer seul du logement de la famille ni des meubles qui le garnissent ; et si un époux manque gravement à son obligation de contribuer aux charges du ménage, le tribunal peut prendre des mesures urgentes, pour deux ans au plus."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La protection du logement familial",
+   "Les mesures urgentes",
+   "Le recours plus simple de l'article 52",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 285,
+  "slug": "285-la-presomption-de-paternite",
+  "titre": "La présomption de paternité",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-571 du 26 juin 2019 relative à la filiation, articles 1er à 5 et 19.",
+  "essentiel": [
+   "L'enfant conçu pendant le mariage ou né moins de trois cents jours après sa dissolution a pour père le mari de sa mère ; cette présomption est écartée dans certaines situations de séparation et peut être combattue par l'action en désaveu."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le fondement",
+   "Le champ d'application",
+   "La présomption écartée par l'article 3",
+   "La présomption combattue",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 286,
+  "slug": "286-le-desaveu-de-paternite",
+  "titre": "Le désaveu de paternité",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-571 du 26 juin 2019 relative à la filiation, articles 4 à 8.",
+  "essentiel": [
+   "Le mari peut renverser la présomption de paternité par une action en désaveu, fondée sur l'impossibilité physique de cohabiter pendant la période de conception ou sur la preuve scientifique qu'il ne peut être le père, à intenter dans un délai bref de deux mois."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les causes du désaveu",
+   "Les fins de non-recevoir (article 5)",
+   "La procédure",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 287,
+  "slug": "287-la-preuve-de-la-filiation-dans-le-mariage",
+  "titre": "La preuve de la filiation dans le mariage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-571 du 26 juin 2019 relative à la filiation, articles 9 à 11 ; loi n° 2019-570 du 26 juin 2019 relative au mariage, article 43.",
+  "essentiel": [
+   "La filiation de l'enfant né dans le mariage se prouve par l'acte de naissance et, à défaut, par la possession d'état ; lorsque le titre et la possession d'état concordent, l'état de l'enfant devient incontestable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La hiérarchie des preuves",
+   "Les éléments de la possession d'état d'enfant",
+   "L'effet de la concordance du titre et de la possession",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 288,
+  "slug": "288-l-action-en-reclamation-d-etat",
+  "titre": "L'action en réclamation d'état",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-571 du 26 juin 2019 relative à la filiation, articles 12 à 18.",
+  "essentiel": [
+   "L'enfant qui n'a ni titre ni possession constante, ou qui a été inscrit sous de faux noms ou comme né de parents inconnus, peut réclamer son état devant les tribunaux civils et prouver sa filiation par témoins, à condition de disposer d'un commencement de preuve par écrit ou d'indices graves ; l'action est imprescriptible à son égard."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les cas d'ouverture",
+   "La preuve",
+   "Le régime de l'action",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 289,
+  "slug": "289-la-minorite-et-les-devoirs-de-l-enfant",
+  "titre": "La minorité et les devoirs de l'enfant",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 1er à 4, 32, 33, 119 et 159 ; loi n° 2019-570 du 26 juin 2019 relative au mariage, article 2.",
+  "essentiel": [
+   "Est mineure la personne qui n'a pas dix-huit ans accomplis ; jusqu'à sa majorité ou son émancipation, l'enfant est soumis à l'autorité parentale, doit obéissance à ses parents et ne peut accomplir seul les actes de la vie civile."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le calcul de la majorité",
+   "Les devoirs de l'enfant",
+   "Les conséquences de la minorité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 290,
+  "slug": "290-l-exercice-de-l-autorite-parentale-selon-la-situation-des-parents",
+  "titre": "L'exercice de l'autorité parentale selon la situation des parents",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 5 à 12.",
+  "essentiel": [
+   "L'autorité parentale est exercée en commun par les parents mariés ou par les deux parents ayant établi la filiation hors mariage ; en cas de séparation, elle revient au parent gardien, l'autre conservant des droits de visite, de surveillance et de consentement, et elle est dévolue à l'autre parent en cas de décès ou d'incapacité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau des situations",
+   "Les actes usuels et les conflits",
+   "La perte et la dévolution de l'exercice",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 291,
+  "slug": "291-la-delegation-volontaire-de-l-autorite-parentale",
+  "titre": "La délégation volontaire de l'autorité parentale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 11, 13 à 15, 18, 19 et 146.",
+  "essentiel": [
+   "Les parents peuvent, dans l'intérêt du mineur, déléguer temporairement à une personne physique les droits de garde, d'instruction, d'éducation et de surveillance, par déclaration conjointe reçue par le juge des tutelles ; le droit de consentir à l'adoption ne peut jamais être délégué."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions",
+   "L'extension et la fin",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 292,
+  "slug": "292-l-enfant-recueilli-et-la-delegation-judiciaire-de-l-autorite-parentale",
+  "titre": "L'enfant recueilli et la délégation judiciaire de l'autorité parentale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 16 à 20 et 147.",
+  "essentiel": [
+   "Celui qui recueille un mineur sans l'intervention de ses parents ou de son tuteur doit le déclarer au juge des tutelles dans les soixante-douze heures, sous peine de sanction pénale ; si personne ne réclame l'enfant dans les trois mois, il peut demander que l'exercice de tout ou partie de l'autorité parentale lui soit confié."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'obligation de déclaration",
+   "La délégation judiciaire",
+   "Le retour de l'enfant et les changements",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 293,
+  "slug": "293-la-decheance-de-plein-droit-de-l-autorite-parentale",
+  "titre": "La déchéance de plein droit de l'autorité parentale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 21, 23, 24, 53, 83, 148 et 151.",
+  "essentiel": [
+   "Les parents condamnés pour proxénétisme sur leurs enfants, pour un crime ou délit commis sur leur enfant, ou comme complices d'un crime ou délit commis par leur enfant, sont déchus de l'autorité parentale à l'égard de tous leurs enfants ; ils ne peuvent retrouver leurs droits qu'après réhabilitation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois cas de l'article 21",
+   "Le régime",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 294,
+  "slug": "294-la-decheance-facultative-le-retrait-partiel-et-la-restitution-de-l-autorite-parentale",
+  "titre": "La déchéance facultative, le retrait partiel et la restitution de l'autorité parentale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 22, 25, 26 et 148 à 152.",
+  "essentiel": [
+   "Même sans condamnation pénale, le parent qui met en danger l'épanouissement, la sécurité, la santé ou la moralité de l'enfant peut être déchu ou privé d'une partie de ses droits ; il peut en demander la restitution après un an, mais perd cette faculté s'il attend plus de trois ans."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les comportements visés (article 22)",
+   "Comparaison avec la déchéance de plein droit",
+   "La restitution",
+   "La procédure",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 295,
+  "slug": "295-les-mesures-de-protection-et-d-assistance-educative",
+  "titre": "Les mesures de protection et d'assistance éducative",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 27 à 31.",
+  "essentiel": [
+   "Le juge des tutelles peut ordonner des mesures de protection lorsque la santé, la moralité ou l'éducation du mineur sont compromises par l'immoralité ou l'incapacité de ses parents, et des mesures d'assistance éducative lorsque le mineur donne des sujets de mécontentement très graves ; le maintien dans le milieu de vie est privilégié."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Deux types de mesures",
+   "Le contenu des mesures",
+   "La révision et les frais",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 296,
+  "slug": "296-la-procedure-d-assistance-educative",
+  "titre": "La procédure d'assistance éducative",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 27 à 29, 127 à 133, 140 et 142 à 145.",
+  "essentiel": [
+   "Devant le juge des tutelles, le mineur visé par une mesure de protection ou d'assistance éducative est obligatoirement assisté d'un défenseur ; le juge enquête, entend les intéressés, recueille les conclusions écrites du ministère public et peut toujours modifier sa décision."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le défenseur du mineur",
+   "L'instruction",
+   "La décision et sa révision",
+   "Les voies de recours",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 297,
+  "slug": "297-l-incapacite-du-mineur",
+  "titre": "L'incapacité du mineur",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 32 à 36 et 125.",
+  "essentiel": [
+   "Le mineur est incapable d'accomplir seul les actes de la vie civile et agit par un représentant, administrateur légal ou tuteur ; mais il peut faire seul les actes conservatoires, il doit consentir aux actes qui le concernent personnellement après seize ans, et il répond de ses délits et quasi-délits."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le principe : une incapacité d'exercice générale",
+   "Les tempéraments",
+   "La responsabilité du mineur",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 298,
+  "slug": "298-la-nullite-et-la-rescision-des-actes-du-mineur",
+  "titre": "La nullité et la rescision des actes du mineur",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 37 à 41.",
+  "essentiel": [
+   "L'acte accompli seul par le mineur est valable s'il entre dans les pouvoirs propres de son représentant, mais rescindable pour lésion ; il est nul s'il aurait exigé une autorisation ; ces nullités sont relatives, se prescrivent par cinq ans à compter de la majorité et le mineur ne restitue que ce qui a tourné à son profit."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La classification des actes",
+   "Le régime de l'action",
+   "Les restitutions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 4
+ },
+ {
+  "numero": 299,
+  "slug": "299-l-administration-legale-des-biens-du-mineur",
+  "titre": "L'administration légale des biens du mineur",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 42 à 51.",
+  "essentiel": [
+   "Le parent qui exerce l'autorité parentale administre les biens de son enfant mineur et dispose de ses revenus ; l'administration légale est pure et simple quand les deux parents exercent ensemble l'autorité parentale, et placée sous le contrôle du juge des tutelles dans les autres cas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux formes",
+   "Les pouvoirs dans l'administration pure et simple (article 44)",
+   "Les règles communes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 300,
+  "slug": "300-le-juge-des-tutelles",
+  "titre": "Le juge des tutelles",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 55, 56, 61, 77, 117 et 127 à 131.",
+  "essentiel": [
+   "Le juge des tutelles, magistrat du tribunal du domicile ou de la résidence du mineur, surveille les administrations légales et les tutelles de son ressort, préside le conseil de famille et statue par ordonnances motivées, dans le mois de sa saisine."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La désignation et la compétence",
+   "Les pouvoirs de surveillance (article 56)",
+   "La procédure",
+   "Les autres rôles",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 301,
+  "slug": "301-le-conseil-de-famille",
+  "titre": "Le conseil de famille",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 69 à 80 et 153 à 158.",
+  "essentiel": [
+   "Le conseil de famille, composé de quatre à six membres choisis par le juge des tutelles parmi les parents et alliés du mineur, ou à défaut parmi des amis, prend les décisions importantes de la tutelle sous la présidence du juge ; ses délibérations ont force exécutoire mais peuvent être déférées à la cour d'appel."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La composition",
+   "Le fonctionnement",
+   "Les recours",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 302,
+  "slug": "302-les-charges-tutelaires-incapacites-exclusions-et-excuses",
+  "titre": "Les charges tutélaires : incapacités, exclusions et excuses",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 52, 57 à 68 et 81 à 87.",
+  "essentiel": [
+   "La tutelle est une charge publique et personnelle que nul ne peut refuser hors des excuses légales ; certaines personnes en sont incapables (mineurs, majeurs protégés), d'autres en sont exclues de plein droit ou peuvent l'être, et le tuteur ne peut être destitué qu'après avoir été entendu ou appelé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La désignation du tuteur",
+   "Excuses et dispenses",
+   "Exclusions et destitutions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 303,
+  "slug": "303-les-pouvoirs-du-tuteur-sur-les-biens-du-mineur",
+  "titre": "Les pouvoirs du tuteur sur les biens du mineur",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 88, 93 à 109.",
+  "essentiel": [
+   "Le tuteur représente le mineur et accomplit seul les actes d'administration ; les actes de disposition exigent l'autorisation du conseil de famille, que le juge des tutelles peut remplacer pour les biens de faible valeur ; certains actes lui sont interdits."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La classification des actes",
+   "Les règles particulières",
+   "Le juge des tutelles en relais",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 304,
+  "slug": "304-le-compte-de-tutelle-et-la-responsabilite",
+  "titre": "Le compte de tutelle et la responsabilité",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 61 et 111 à 118.",
+  "essentiel": [
+   "Le tuteur rend compte de sa gestion pendant la tutelle et à sa fin, dans les trois mois ; le mineur devenu majeur ou émancipé ne peut approuver ce compte qu'après un délai d'un mois, et son action en responsabilité, dirigée contre le tuteur, les organes tutélaires ou l'État, se prescrit par cinq ans à compter de la majorité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le contrôle en cours de tutelle",
+   "Le compte de fin de tutelle",
+   "Les nullités protectrices (article 116)",
+   "La responsabilité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 305,
+  "slug": "305-l-appel-des-ordonnances-du-juge-des-tutelles",
+  "titre": "L'appel des ordonnances du juge des tutelles",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-572 du 26 juin 2019 relative à la minorité, articles 129 et 131 à 141.",
+  "essentiel": [
+   "Les ordonnances du juge des tutelles ne sont pas susceptibles d'opposition mais d'un appel, à former dans les quinze jours par déclaration au greffe accompagnée d'un mémoire ; l'appel est suspensif et la cour statue d'urgence en chambre du conseil."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Qui peut faire appel ?",
+   "Les formes",
+   "Les règles générales de la procédure",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 306,
+  "slug": "306-l-ouverture-de-la-succession-et-la-saisine-des-heritiers",
+  "titre": "L'ouverture de la succession et la saisine des héritiers",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 1er à 6, 12, 13 et 59.",
+  "essentiel": [
+   "La succession s'ouvre par la mort ou par le jugement déclaratif de décès, au dernier domicile du défunt ; les héritiers sont saisis de plein droit de ses biens, à charge d'en payer les dettes, et tout pacte sur une succession non ouverte est nul."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le moment de l'ouverture",
+   "Le lieu de l'ouverture",
+   "La saisine",
+   "La prohibition des pactes sur succession future",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 307,
+  "slug": "307-la-capacite-de-succeder-et-les-comourants",
+  "titre": "La capacité de succéder et les comourants",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 7 et 8.",
+  "essentiel": [
+   "Pour succéder, il faut exister au moment de l'ouverture de la succession : l'enfant non encore conçu et l'enfant qui n'est pas né vivant sont incapables de succéder ; lorsque deux personnes appelées à la succession l'une de l'autre meurent dans le même événement sans qu'on puisse établir l'ordre des décès, aucune n'hérite de l'autre."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'exigence d'existence",
+   "Les comourants",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 308,
+  "slug": "308-l-indignite-successorale",
+  "titre": "L'indignité successorale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 9 et 10 ; loi n° 2019-572 du 26 juin 2019 relative à la minorité, article 49.",
+  "essentiel": [
+   "L'héritier condamné pour avoir donné ou tenté de donner la mort au défunt ou pour lui avoir porté des coups mortels est indigne de plein droit ; d'autres comportements graves permettent de le faire déclarer indigne en justice ; l'indignité est personnelle et cesse par le pardon du défunt."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux formes d'indignité",
+   "L'action en déclaration d'indignité",
+   "Les effets",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 309,
+  "slug": "309-la-parente-les-lignes-et-le-calcul-des-degres",
+  "titre": "La parenté, les lignes et le calcul des degrés",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 14 à 19, 27 et 35.",
+  "essentiel": [
+   "La proximité de parenté se mesure en degrés, un degré par génération : en ligne directe, on compte les générations entre les deux personnes ; en ligne collatérale, on remonte jusqu'à l'auteur commun puis on redescend, sans le compter ; les collatéraux au-delà du sixième degré ne succèdent pas."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les lignes (article 17)",
+   "Le calcul des degrés",
+   "La fente entre lignes paternelle et maternelle",
+   "La limite successorale",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 310,
+  "slug": "310-la-representation-successorale",
+  "titre": "La représentation successorale",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 8, 10, 20 à 25, 28, 33 et 56.",
+  "essentiel": [
+   "La représentation permet aux descendants d'un héritier prédécédé de prendre sa place, son degré et ses droits ; admise à l'infini en ligne directe descendante et au profit des descendants de frères et sœurs, elle est exclue pour les ascendants et le partage se fait alors par souche."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le domaine",
+   "Les conditions",
+   "Le partage par souche",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 311,
+  "slug": "311-les-droits-successoraux-du-conjoint-survivant",
+  "titre": "Les droits successoraux du conjoint survivant",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 26, 27, 36, 103 et 134 ; loi n° 2019-570 du 26 juin 2019 relative au mariage, article 96.",
+  "essentiel": [
+   "Le conjoint survivant est un héritier à part entière : il reçoit un quart en concours avec les enfants, la moitié en concours avec les père et mère ou avec les frères et sœurs, et toute la succession à défaut de ces parents, à condition de ne pas être séparé de corps par une décision passée en force de chose jugée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau des droits (articles 26 et 27)",
+   "La condition : l'absence de séparation de corps",
+   "Les droits complémentaires",
+   "Les coépouses survivantes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 312,
+  "slug": "312-le-paiement-des-dettes-de-la-succession",
+  "titre": "Le paiement des dettes de la succession",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 4, 65 et 108 à 116.",
+  "essentiel": [
+   "Les héritiers sont tenus des dettes du défunt personnellement pour leur part et hypothécairement pour le tout ; entre eux, chacun contribue dans la proportion de ce qu'il prend, les incapables ne payant jamais au-delà de leur part, et le légataire particulier n'est pas tenu des dettes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Obligation et contribution",
+   "Les recours entre cohéritiers",
+   "Les titres exécutoires",
+   "L'héritier bénéficiaire",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 313,
+  "slug": "313-la-separation-des-patrimoines-et-les-creanciers-des-heritiers",
+  "titre": "La séparation des patrimoines et les créanciers des héritiers",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 57 et 117 à 119.",
+  "essentiel": [
+   "Les créanciers du défunt peuvent demander que le patrimoine du défunt soit séparé de celui de l'héritier, afin d'être payés sur les biens successoraux avant les créanciers personnels de l'héritier ; les créanciers de l'héritier, eux, ne peuvent demander cette séparation mais peuvent intervenir au partage pour éviter une fraude."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le fondement",
+   "Le régime",
+   "Les créanciers de l'héritier",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 314,
+  "slug": "314-la-rescision-du-partage",
+  "titre": "La rescision du partage",
+  "matiere": "Droit de la famille",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-573 du 26 juin 2019 relative aux successions, articles 120 et 123 à 128.",
+  "essentiel": [
+   "Le partage peut être rescindé pour violence, pour dol ou pour une lésion de plus du quart, appréciée selon la valeur des biens à l'époque du partage ; le défendeur peut arrêter l'action en fournissant au demandeur le supplément de sa part."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les causes",
+   "Les actes concernés",
+   "Le régime",
+   "L'enjeu : l'effet déclaratif",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
