@@ -14092,5 +14092,569 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 519,
+  "slug": "519-le-corps-judiciaire-et-sa-hierarchie",
+  "titre": "Le corps judiciaire et sa hiérarchie",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 1 à 3.",
+  "essentiel": [
+   "Le corps judiciaire réunit, dans un statut unique, les magistrats du siège et du parquet de toutes les juridictions ainsi que ceux de l'Administration centrale du ministère de la Justice, répartis en deux grades de deux groupes chacun."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Un corps unique pour trois ordres",
+   "La hiérarchie",
+   "Les fonctions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 520,
+  "slug": "520-independance-du-siege-inamovibilite-et-subordination-du-parquet",
+  "titre": "Indépendance du siège, inamovibilité et subordination du parquet",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 4 à 7.",
+  "essentiel": [
+   "Le magistrat du siège, inamovible, n'obéit qu'à la loi, tandis que le magistrat du parquet est soumis à la subordination hiérarchique sous l'autorité du ministre de la Justice, tout en gardant la liberté de sa parole à l'audience."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'indépendance du siège (article 4)",
+   "L'inamovibilité et ses limites (article 5)",
+   "Le parquet (article 7)",
+   "Le secret (article 6)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 521,
+  "slug": "521-le-serment-l-installation-et-le-droit-syndical-des-magistrats",
+  "titre": "Le serment, l'installation et le droit syndical des magistrats",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 8 à 10.",
+  "essentiel": [
+   "Avant d'entrer en fonction, le magistrat prête un serment dont il ne peut être relevé, puis il est installé en audience solennelle. La loi lui reconnaît aussi la liberté syndicale."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Où prêter serment (article 8)",
+   "Les cas particuliers",
+   "L'installation (article 9)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 522,
+  "slug": "522-la-protection-et-la-responsabilite-du-magistrat",
+  "titre": "La protection et la responsabilité du magistrat",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 11 et 12.",
+  "essentiel": [
+   "L'État protège le magistrat et sa famille contre les menaces et attaques liées à ses fonctions, et ne laisse peser sur lui qu'une responsabilité civile pour faute personnelle, garantie par l'État qui peut ensuite se retourner contre lui."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La protection (article 11)",
+   "La responsabilité civile (article 12)",
+   "La responsabilité pénale",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 523,
+  "slug": "523-residence-costume-et-interim-des-magistrats",
+  "titre": "Résidence, costume et intérim des magistrats",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 13 à 16.",
+  "essentiel": [
+   "Le magistrat réside au siège de sa juridiction, ne peut être requis pour d'autres services publics, porte le costume fourni par l'État et peut, en cas de manque d'effectifs, être nommé à titre intérimaire dans une autre juridiction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La résidence (article 13)",
+   "Le costume (article 15)",
+   "L'intérim (article 16)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 524,
+  "slug": "524-le-recrutement-des-magistrats-par-concours-et-le-statut-d-auditeur-de-justice",
+  "titre": "Le recrutement des magistrats par concours et le statut d'auditeur de justice",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 17 à 19.",
+  "essentiel": [
+   "Sauf exceptions, nul ne devient magistrat sans avoir accompli un stage de formation professionnelle et réussi ses examens de fin de stage. Le stage est ouvert par concours ou sur titre, et le candidat admis devient auditeur de justice."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les conditions du concours (article 18)",
+   "L'auditeur de justice (article 19)",
+   "Ce que peut faire l'auditeur (article 19)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 525,
+  "slug": "525-l-acces-direct-a-la-magistrature",
+  "titre": "L'accès direct à la magistrature",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 20 à 22.",
+  "essentiel": [
+   "La loi ouvre deux voies d'accès direct, limitées en nombre : la nomination directe comme auditeur de justice et la nomination directe comme magistrat du deuxième grade, cette dernière soumise à l'avis conforme du Conseil supérieur de la Magistrature."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Nomination directe comme auditeur (article 20)",
+   "Nomination directe au deuxième grade (article 21)",
+   "Le stage probatoire (article 22)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 526,
+  "slug": "526-la-formation-la-nomination-et-l-avancement-des-magistrats",
+  "titre": "La formation, la nomination et l'avancement des magistrats",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 23 à 32.",
+  "essentiel": [
+   "Formé par la structure chargée de la formation des magistrats, l'auditeur est nommé au second groupe du second grade, puis progresse par le tableau d'avancement et les listes d'aptitude arrêtés par une Commission d'avancement, sous le contrôle du Conseil d'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La formation (articles 23 à 25)",
+   "La nomination (articles 26 et 27)",
+   "L'avancement (articles 28 à 32)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 527,
+  "slug": "527-les-magistrats-hors-hierarchie-et-les-magistrats-honoraires",
+  "titre": "Les magistrats hors hiérarchie et les magistrats honoraires",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 33 à 39.",
+  "essentiel": [
+   "Au sommet du corps, les magistrats hors hiérarchie échappent aux règles d'avancement. À la retraite, le magistrat peut recevoir l'honorariat, qui le maintient attaché à sa juridiction."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Qui est hors hiérarchie (article 34)",
+   "Autres affectations (articles 35 et 36)",
+   "L'honorariat (articles 37 à 39)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 528,
+  "slug": "528-les-positions-du-magistrat-activite-detachement-disponibilite",
+  "titre": "Les positions du magistrat : activité, détachement, disponibilité",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 40 à 50.",
+  "essentiel": [
+   "Le magistrat est en activité, en détachement ou en disponibilité. Le détachement préserve l'avancement et la retraite, la disponibilité les suspend."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'activité (article 41)",
+   "Le détachement (articles 42 à 46)",
+   "La disponibilité (articles 47 à 49)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 529,
+  "slug": "529-la-cessation-des-fonctions-et-la-remuneration-des-magistrats",
+  "titre": "La cessation des fonctions et la rémunération des magistrats",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 51 à 57.",
+  "essentiel": [
+   "La qualité de magistrat se perd dans six cas limitativement énumérés. La retraite intervient en principe à soixante-cinq ans, et la loi garantit au magistrat une rémunération suffisante."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les causes de cessation (article 51)",
+   "La démission (article 52)",
+   "Les limites d'âge (article 53)",
+   "Rémunération et avantages (articles 54 à 57)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 530,
+  "slug": "530-la-deontologie-du-magistrat-devoirs-generaux-et-devoirs-dans-l-exercice-des-fonctions",
+  "titre": "La déontologie du magistrat : devoirs généraux et devoirs dans l'exercice des fonctions",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 58 à 75.",
+  "essentiel": [
+   "La loi de 2022 codifie la déontologie du magistrat : rendre la justice selon la loi, avec honneur, impartialité et diligence, dans et hors de ses fonctions."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les devoirs généraux (articles 58 à 63)",
+   "Dans l'exercice des fonctions (articles 64 à 70)",
+   "En dehors des fonctions (articles 71 à 75)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 531,
+  "slug": "531-les-incompatibilites-et-les-interdictions-applicables-aux-magistrats",
+  "titre": "Les incompatibilités et les interdictions applicables aux magistrats",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 76 à 86.",
+  "essentiel": [
+   "La fonction de magistrat est incompatible avec toute autre activité professionnelle et avec tout mandat électif, et toute activité politique lui est interdite."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les incompatibilités professionnelles (articles 76 à 78)",
+   "Mandats et liens personnels (articles 79 à 83)",
+   "Les interdictions (articles 84 à 86)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 532,
+  "slug": "532-la-discipline-des-magistrats-faute-sanctions-et-procedure",
+  "titre": "La discipline des magistrats : faute, sanctions et procédure",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2022-194 du 11 mars 2022 portant Statut de la Magistrature, articles 87 à 101.",
+  "essentiel": [
+   "Le Conseil supérieur de la Magistrature, en formation disciplinaire, sanctionne les fautes des magistrats du siège comme du parquet, au terme d'une procédure contradictoire tenue à huis clos."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'avertissement et les sanctions (articles 89 à 91)",
+   "La suspension provisoire",
+   "La procédure (articles 93 à 101)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 533,
+  "slug": "533-la-cour-des-comptes-nature-statut-de-ses-magistrats-et-attributions",
+  "titre": "La Cour des comptes : nature, statut de ses magistrats et attributions",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 1 à 22.",
+  "essentiel": [
+   "Juridiction suprême et institution supérieure de contrôle des finances publiques, la Cour des comptes exerce des attributions juridictionnelles, de contrôle et de consultation sur tout le territoire."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Ressort et statut (articles 3 à 8)",
+   "Les attributions juridictionnelles (article 10)",
+   "Contrôle et consultation (articles 12 à 22)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 534,
+  "slug": "534-la-composition-et-l-organisation-de-la-cour-des-comptes",
+  "titre": "La composition et l'organisation de la Cour des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 23 à 38.",
+  "essentiel": [
+   "La Cour des comptes réunit des magistrats du siège hiérarchisés, un greffe et un service de vérification, sous la direction d'un Président nommé pour cinq ans et assisté d'un secrétaire général."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les magistrats du siège (articles 23 à 29)",
+   "Greffe, vérification, secrétariat (articles 30 à 33)",
+   "Les pouvoirs du Président (articles 34 à 38)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 535,
+  "slug": "535-les-formations-de-la-cour-des-comptes",
+  "titre": "Les formations de la Cour des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 39 à 45.",
+  "essentiel": [
+   "La Cour des comptes siège en cinq formations, de l'audience solennelle à l'assemblée générale, chacune ayant sa composition et ses missions, et le ministère public est présent devant toutes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Tableau des formations",
+   "La présidence (article 39)",
+   "Le ministère public (article 45)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 536,
+  "slug": "536-le-parquet-general-pres-la-cour-des-comptes",
+  "titre": "Le Parquet général près la Cour des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 46 à 52.",
+  "essentiel": [
+   "Placé sous l'autorité du ministre de la Justice et dirigé par un Procureur général, le Parquet général près la Cour des comptes requiert l'application de la loi devant toutes les chambres, défère les gestions de fait et suit l'exécution des arrêts."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Composition (articles 46 à 49)",
+   "Les missions (article 52)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 537,
+  "slug": "537-la-procedure-devant-la-cour-des-comptes-et-le-jugement-des-comptes",
+  "titre": "La procédure devant la Cour des comptes et le jugement des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 53 à 80.",
+  "essentiel": [
+   "La Cour juge les comptes des comptables publics au terme d'une procédure écrite et contradictoire, par arrêts provisoires puis définitifs, qui les déclarent déchargés, quittes, en avance ou en débet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Principes et pouvoirs (articles 53 à 61)",
+   "La production des comptes (articles 62 à 69)",
+   "Le jugement (articles 71 à 80)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 538,
+  "slug": "538-la-gestion-de-fait-et-la-faute-de-gestion-devant-la-cour-des-comptes",
+  "titre": "La gestion de fait et la faute de gestion devant la Cour des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 81 à 98.",
+  "essentiel": [
+   "La Cour des comptes poursuit ceux qui manient sans titre les deniers publics (comptables de fait) et ceux qui violent les règles des finances publiques (auteurs de fautes de gestion)."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La gestion de fait (articles 81 à 89)",
+   "La faute de gestion (articles 90 à 97)",
+   "La prescription (article 98)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 539,
+  "slug": "539-les-sanctions-l-execution-et-les-voies-de-recours-devant-la-cour-des-comptes",
+  "titre": "Les sanctions, l'exécution et les voies de recours devant la Cour des comptes",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 99 à 119.",
+  "essentiel": [
+   "La Cour des comptes prononce le débet et des amendes. Ses arrêts définitifs, exécutés à la diligence du Procureur général, ne peuvent être attaqués que par la révision et la cassation devant les chambres réunies."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le barème des amendes (articles 100 à 105)",
+   "Notification et exécution (articles 107 à 110)",
+   "Les voies de recours (articles 111 à 119)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 540,
+  "slug": "540-le-controle-non-juridictionnel-de-la-cour-des-comptes-et-son-autonomie-financiere",
+  "titre": "Le contrôle non juridictionnel de la Cour des comptes et son autonomie financière",
+  "matiere": "Institutions juridictionnelles",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi organique n° 2018-979 du 27 décembre 2018 déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes, articles 120 à 157.",
+  "essentiel": [
+   "Au-delà du jugement des comptes, la Cour des comptes contrôle la gestion des organismes publics et assimilés, assiste le Gouvernement et le Parlement et publie ses rapports, tout en jouissant de l'autonomie financière."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les organismes contrôlés et les outils (articles 121 à 145)",
+   "L'assistance aux pouvoirs publics (articles 146 à 152)",
+   "Les dispositions financières (articles 153 à 157)",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
