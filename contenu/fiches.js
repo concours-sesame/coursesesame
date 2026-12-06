@@ -13233,5 +13233,864 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 486,
+  "slug": "486-la-notion-d-etablissement-public-national",
+  "titre": "La notion d'établissement public national",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 1, 2, 53 et 62.",
+  "essentiel": [
+   "L'établissement public national (EPN) est une personne morale de droit public, dotée de l'autonomie administrative et financière, dont l'objet exclusif et spécialisé est de remplir une mission de service public."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les éléments de la définition",
+   "Un critère matériel, pas nominal",
+   "Le contexte",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 487,
+  "slug": "487-les-deux-categories-d-etablissements-publics-nationaux",
+  "titre": "Les deux catégories d'établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 2, 3, 34, 54, 56, 58 et 59.",
+  "essentiel": [
+   "La loi crée deux catégories d'EPN, les établissements publics à caractère administratif, social, culturel et environnemental, et les établissements publics à caractère industriel et commercial (EPIC), qui se distinguent par la nature de la mission et l'origine des ressources."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le tableau des deux catégories (article 2)",
+   "Le statut particulier de l'EPIC",
+   "Qui classe l'établissement ?",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 488,
+  "slug": "488-la-creation-de-l-etablissement-public-national-et-le-principe-de-specialite",
+  "titre": "La création de l'établissement public national et le principe de spécialité",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 3, 4, 8 et 60.",
+  "essentiel": [
+   "L'EPN est créé par décret pris en Conseil des ministres, qui fixe sa mission et sa catégorie ; il ne peut accomplir aucun acte étranger à cet objet, et ses deniers sont des deniers publics."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le décret de création",
+   "Le principe de spécialité",
+   "Le patrimoine et les deniers",
+   "Mise en conformité",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 489,
+  "slug": "489-la-double-tutelle-des-etablissements-publics-nationaux",
+  "titre": "La double tutelle des établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 5 à 8.",
+  "essentiel": [
+   "Chaque EPN relève d'une tutelle économique et financière, exercée par le ministre du Budget, et d'une tutelle administrative et technique, exercée par le ministre du secteur, le premier coordonnant l'ensemble dans le respect de l'autonomie de l'établissement."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les deux tutelles",
+   "La coordination",
+   "Tutelle et hiérarchie",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 490,
+  "slug": "490-le-conseil-de-gestion-et-le-conseil-scientifique-de-l-etablissement-public-national",
+  "titre": "Le conseil de gestion et le conseil scientifique de l'établissement public national",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 9 à 12 et 52.",
+  "essentiel": [
+   "Chaque EPN est placé sous le contrôle et l'autorité d'un conseil de gestion présidé par le ministre de tutelle technique ; les établissements scientifiques, technologiques ou d'enseignement peuvent en outre avoir un conseil scientifique."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le conseil de gestion",
+   "Ses attributions",
+   "Le conseil scientifique (article 12)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 491,
+  "slug": "491-le-directeur-ordonnateur-de-l-etablissement-public-national",
+  "titre": "Le directeur, ordonnateur de l'établissement public national",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 2, 13, 14 et 51.",
+  "essentiel": [
+   "Le directeur, nommé par décret sur proposition du ministre de tutelle technique, dirige l'EPN, en est l'ordonnateur et engage sa responsabilité disciplinaire, pénale, civile et financière."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Nomination et titre (article 13)",
+   "Les pouvoirs (article 14)",
+   "La responsabilité",
+   "Séparation des fonctions",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 492,
+  "slug": "492-l-agent-comptable-et-le-controleur-budgetaire-de-l-etablissement-public-national",
+  "titre": "L'agent comptable et le contrôleur budgétaire de l'établissement public national",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 2, 15 à 18 et 24.",
+  "essentiel": [
+   "Auprès de chaque EPN sont nommés un agent comptable, comptable public responsable personnellement et pécuniairement des opérations financières, et un contrôleur budgétaire, qui contrôle l'exécution du budget et conseille l'ordonnateur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "L'agent comptable",
+   "Le contrôleur budgétaire",
+   "La sanction du retard de l'agent comptable (article 24)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 493,
+  "slug": "493-le-budget-et-le-compte-financier-de-l-etablissement-public-national",
+  "titre": "Le budget et le compte financier de l'établissement public national",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 19 à 23.",
+  "essentiel": [
+   "Le directeur prépare le budget, que le conseil de gestion arrête en équilibre ; inclus dans la loi de finances, il devient exécutoire à sa publication ; en fin d'exercice, le compte financier remonte jusqu'à la Cour des comptes dans les six mois."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le budget",
+   "Le calendrier du compte financier",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 494,
+  "slug": "494-les-regles-administratives-particulieres-aux-etablissements-publics-nationaux",
+  "titre": "Les règles administratives particulières aux établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 25 à 29 et 59.",
+  "essentiel": [
+   "Les EPN passent leurs marchés selon le Code des marchés publics, leurs travaux immobiliers sont des travaux publics, ils échappent aux voies d'exécution et leur personnel mêle fonctionnaires et contractuels, avec une majorité de fonctionnaires dans les établissements administratifs."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Marchés et travaux",
+   "Voies d'exécution et transaction (article 27)",
+   "Le personnel",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 495,
+  "slug": "495-les-ressources-les-depenses-et-les-regles-financieres-des-etablissements-publics-nationaux",
+  "titre": "Les ressources, les dépenses et les règles financières des établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 4 et 30 à 34, 55 et 57.",
+  "essentiel": [
+   "L'EPN vit de subventions, de dons et legs, de redevances et de produits de ses biens ; ses fonds sont déposés au Trésor ; il relève de la comptabilité publique et du contrôle de la Cour des comptes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les ressources (article 55)",
+   "Les dépenses (article 57)",
+   "Les règles financières particulières",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 496,
+  "slug": "496-la-fusion-la-scission-et-le-transfert-d-activite-des-etablissements-publics-nationaux",
+  "titre": "La fusion, la scission et le transfert d'activité des établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 35 à 44 et 50.",
+  "essentiel": [
+   "L'EPN peut être fusionné, scindé ou voir son activité transférée, par décret et après un audit d'évaluation, lorsque l'opération améliore l'accomplissement ou la rentabilité des missions ; les biens non transférés reviennent à l'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois opérations",
+   "Le sort du patrimoine",
+   "Les conséquences",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 497,
+  "slug": "497-la-dissolution-et-la-liquidation-des-etablissements-publics-nationaux",
+  "titre": "La dissolution et la liquidation des établissements publics nationaux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-627 du 14 août 2020 fixant les règles générales relatives aux établissements publics nationaux, articles 45 à 49.",
+  "essentiel": [
+   "La dissolution d'un EPN est prononcée par décret pris en Conseil des ministres ; un liquidateur assisté d'un comité réalise l'actif, puis les biens restants reviennent au domaine de l'État et le passif non apuré est transféré à l'État."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La dissolution (article 45)",
+   "Les organes de la liquidation (article 46)",
+   "Les opérations (articles 47 à 49)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 498,
+  "slug": "498-la-reforme-hospitaliere-objet-principes-et-types-d-etablissements",
+  "titre": "La réforme hospitalière : objet, principes et types d'établissements",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 2 à 5, 38, 49 et 52.",
+  "essentiel": [
+   "La loi de 2019 fixe le cadre général de la réforme hospitalière pour les établissements qui assurent une mission de service public, autour de sept principes, et distingue l'établissement public hospitalier (EPH) de l'établissement hospitalier privé (EHP)."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les sept principes (article 4)",
+   "Les deux types d'établissements (article 5)",
+   "Qui assure le service public hospitalier ? (article 38)",
+   "Le lien avec les principes du service public",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 499,
+  "slug": "499-les-missions-de-l-etablissement-public-hospitalier-et-la-demarche-qualite",
+  "titre": "Les missions de l'établissement public hospitalier et la démarche qualité",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 6 et 16 à 24.",
+  "essentiel": [
+   "L'EPH assure les soins, la permanence et la continuité du service, l'enseignement et la recherche, l'aide médicale urgente et des missions de santé publique ; il doit en outre mener une démarche qualité, lutter contre les infections et disposer d'un système d'information."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les principales missions (article 6)",
+   "Les obligations de fonctionnement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 500,
+  "slug": "500-les-droits-et-devoirs-des-usagers-de-l-etablissement-public-hospitalier",
+  "titre": "Les droits et devoirs des usagers de l'établissement public hospitalier",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 7 à 15 et 39.",
+  "essentiel": [
+   "L'usager de l'EPH a droit au respect de sa dignité, au libre choix de son praticien et de son établissement et à un dossier médical ; il doit respecter l'hygiène, le règlement intérieur et, hors urgence, les formalités préalables."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les droits",
+   "Les devoirs",
+   "Articulation avec le service public",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 501,
+  "slug": "501-le-service-public-hospitalier-et-la-delegation-aux-etablissements-prives",
+  "titre": "Le service public hospitalier et la délégation aux établissements privés",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 38 à 51.",
+  "essentiel": [
+   "Le service public hospitalier garantit à tous un accès équitable aux soins, accueille jour et nuit, ne discrimine pas entre les malades, et peut être délégué à un établissement hospitalier privé par convention."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les obligations du service public (articles 39 et 40)",
+   "La planification",
+   "La délégation à l'EHP (articles 49 à 51)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 502,
+  "slug": "502-la-creation-les-categories-et-la-tutelle-de-l-etablissement-public-hospitalier",
+  "titre": "La création, les catégories et la tutelle de l'établissement public hospitalier",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 52 à 60.",
+  "essentiel": [
+   "L'EPH est un établissement public à caractère sanitaire et social, créé par décret, classé en catégories (national, régional, départemental) et en trois niveaux, placé sous tutelle technique et financière et lié à l'État par un contrat de performance."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Catégories et niveaux",
+   "La tutelle (article 58)",
+   "Les contrats (articles 59 et 60)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 503,
+  "slug": "503-les-organes-de-l-etablissement-public-hospitalier",
+  "titre": "Les organes de l'établissement public hospitalier",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 61 à 74.",
+  "essentiel": [
+   "L'EPH comprend un conseil d'orientation et de surveillance, qui supervise et approuve les actes majeurs, et une direction, dont le directeur ou directeur général est l'ordonnateur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le conseil d'orientation et de surveillance",
+   "La direction",
+   "Organisation interne",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 504,
+  "slug": "504-le-regime-financier-et-le-controle-de-l-etablissement-public-hospitalier",
+  "titre": "Le régime financier et le contrôle de l'établissement public hospitalier",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 75 à 87.",
+  "essentiel": [
+   "L'EPH applique la comptabilité publique dans un régime financier spécifique justifié par l'urgence de ses activités ; ses recettes reposent sur la tarification des prestations, et ses comptes font l'objet d'audits et du contrôle a posteriori de la Cour des comptes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Ressources et charges",
+   "Les acteurs financiers (article 77)",
+   "Budget, tarifs, trésorerie",
+   "Les contrôles (articles 83 à 87)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 505,
+  "slug": "505-le-personnel-de-l-etablissement-public-hospitalier-et-les-sanctions",
+  "titre": "Le personnel de l'établissement public hospitalier et les sanctions",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2019-678 du 23 juillet 2019 portant réforme hospitalière, articles 88 à 97.",
+  "essentiel": [
+   "Le personnel de l'EPH, placé sous la responsabilité du directeur, réunit fonctionnaires, agents de l'État et contractuels ; le soignant fonctionnaire ne peut exercer dans le privé que par convention, sous peine de suspension."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Recrutement et affectation (article 89)",
+   "Conditions de service",
+   "Le cumul public et privé",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 506,
+  "slug": "506-la-societe-d-etat-definition-et-regime-juridique",
+  "titre": "La société d'État : définition et régime juridique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 1 à 5, 71, 73 et 77.",
+  "essentiel": [
+   "La société d'État est une société anonyme unipersonnelle dont l'État détient tout le capital ; personne morale de droit privé, commerciale par sa forme, elle relève à titre principal du droit commun des sociétés anonymes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Pourquoi créer une société d'État ? (article 1)",
+   "Le régime",
+   "Société d'État et EPIC",
+   "Dispositions finales",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 507,
+  "slug": "507-la-creation-et-la-constitution-de-la-societe-d-etat",
+  "titre": "La création et la constitution de la société d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 6 à 14.",
+  "essentiel": [
+   "La société d'État est créée par décret en Conseil des ministres après une étude de faisabilité, mais elle n'a la personnalité juridique qu'à son immatriculation au registre du commerce et du crédit mobilier, préparée par un mandataire ad hoc."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les étapes",
+   "La période avant immatriculation",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 508,
+  "slug": "508-le-conseil-d-administration-de-la-societe-d-etat",
+  "titre": "Le conseil d'administration de la société d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 15 à 25.",
+  "essentiel": [
+   "La société d'État est administrée par un conseil d'administration de trois à douze administrateurs nommés par décret pour trois ans renouvelables une fois, révocables ad nutum, choisis pour leur compétence et comprenant au moins un administrateur indépendant."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Composition et nomination",
+   "Vacances et incompatibilités",
+   "Fonctionnement",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 509,
+  "slug": "509-la-direction-generale-et-les-conventions-reglementees-de-la-societe-d-etat",
+  "titre": "La direction générale et les conventions réglementées de la société d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 26 à 32.",
+  "essentiel": [
+   "Le conseil d'administration nomme, hors de ses membres, un directeur général révocable pour justes motifs ; les conventions intéressant un dirigeant ou l'État doivent être autorisées par le conseil et approuvées par le ministre du Portefeuille, à peine de nullité."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Le directeur général",
+   "Les conventions réglementées (articles 31 et 32)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 510,
+  "slug": "510-le-controle-contractuel-de-la-societe-d-etat",
+  "titre": "Le contrôle contractuel de la société d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 33 à 36.",
+  "essentiel": [
+   "Lorsque l'État confie une mission de service public à une société d'État ou lui impose une activité déficitaire, une convention écrite est obligatoire ; l'État peut en outre conclure un contrat d'objectif et de performance."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois conventions",
+   "Le contenu de la convention de service public",
+   "La convention de sujétion (article 34)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 511,
+  "slug": "511-la-tutelle-des-societes-d-etat",
+  "titre": "La tutelle des sociétés d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 42 à 53.",
+  "essentiel": [
+   "La société d'État est sous tutelle financière du ministre du Portefeuille de l'État, qui coordonne, et sous tutelle technique du ministre du secteur ; ses actes majeurs (emprunts, immeubles, filiales, marchés) sont soumis à autorisation."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Principes (articles 43 et 44)",
+   "Les actes contrôlés",
+   "Les contrôles spécifiques",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 512,
+  "slug": "512-le-controle-des-comptes-le-budget-et-les-controles-externes-de-la-societe-d-etat",
+  "titre": "Le contrôle des comptes, le budget et les contrôles externes de la société d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 37 à 41 et 54 à 64.",
+  "essentiel": [
+   "La société d'État est contrôlée par deux commissaires aux comptes nommés par le ministre du Portefeuille, exécute un budget annuel approuvé par ce ministre, publie ses états financiers et relève du contrôle du Parlement et de la Cour des comptes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les commissaires aux comptes (articles 37 à 41)",
+   "Budget et états financiers",
+   "Contrôles externes",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 513,
+  "slug": "513-la-transformation-la-dissolution-et-les-sanctions-des-societes-d-etat",
+  "titre": "La transformation, la dissolution et les sanctions des sociétés d'État",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-626 du 14 août 2020 portant définition et organisation des sociétés d'État, articles 65 à 70, 72, 74 et 75.",
+  "essentiel": [
+   "Les changements majeurs de la société d'État (capital, activité, forme, fusion) sont décidés par décret ; si ses capitaux propres tombent sous la moitié du capital, un décret choisit entre dissolution et continuation ; ses dirigeants encourent les sanctions du droit des sociétés commerciales."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les modifications",
+   "Pertes et dissolution",
+   "Sanctions et dispositions financières",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 514,
+  "slug": "514-la-participation-financiere-publique-et-la-societe-a-participation-financiere-publique",
+  "titre": "La participation financière publique et la société à participation financière publique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-886 du 21 octobre 2020 relative aux sociétés à participation financière publique, articles 1 à 5 et 60.",
+  "essentiel": [
+   "La société à participation financière publique (SPFP) est une société commerciale dont une partie du capital est détenue directement par l'État, une personne morale de droit public, une société d'État ou une SPFP majoritaire ; elle est réputée contrôlée par l'État lorsque celui-ci y exerce une influence dominante."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "La participation financière publique (article 1)",
+   "Le contrôle par l'État (article 1)",
+   "Le régime",
+   "Société d'État et SPFP",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 515,
+  "slug": "515-la-prise-de-participation-financiere-publique",
+  "titre": "La prise de participation financière publique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-886 du 21 octobre 2020 relative aux sociétés à participation financière publique, articles 6 à 12.",
+  "essentiel": [
+   "Toute prise de participation publique au capital d'une société, son augmentation, sa réduction ou la prise et la perte du contrôle doivent être autorisées par décret, à peine de nullité absolue, sauf les opérations mineures autorisées par arrêté."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Décret ou arrêté ?",
+   "La procédure",
+   "Le seuil du tiers",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 516,
+  "slug": "516-la-representation-de-l-etat-dans-les-societes-a-participation-financiere-publique",
+  "titre": "La représentation de l'État dans les sociétés à participation financière publique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-886 du 21 octobre 2020 relative aux sociétés à participation financière publique, articles 13 à 23.",
+  "essentiel": [
+   "Les personnes publiques actionnaires disposent au conseil d'administration d'un nombre de sièges au moins proportionnel à leur part du capital, avec au moins un siège dès 10 % et au moins deux sièges pour l'État dans les sociétés stratégiques ; leurs représentants permanents sont désignés par le ministre du Portefeuille."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les sièges",
+   "Les représentants permanents",
+   "Assemblées et dirigeants",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 517,
+  "slug": "517-le-controle-contractuel-et-les-commissaires-aux-comptes-des-societes-a-participation-financiere-publique",
+  "titre": "Le contrôle contractuel et les commissaires aux comptes des sociétés à participation financière publique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-886 du 21 octobre 2020 relative aux sociétés à participation financière publique, articles 24 à 33.",
+  "essentiel": [
+   "Comme pour la société d'État, la mission de service public confiée à une SPFP exige une convention ; les activités déficitaires imposées appellent une convention de compensation ; deux commissaires aux comptes, dont un proposé par le ministre du Portefeuille, contrôlent ces engagements."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Les trois conventions (articles 24 à 27)",
+   "Les commissaires aux comptes (articles 28 à 33)",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 518,
+  "slug": "518-la-tutelle-et-les-controles-externes-des-societes-a-participation-financiere-publique",
+  "titre": "La tutelle et les contrôles externes des sociétés à participation financière publique",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Loi n° 2020-886 du 21 octobre 2020 relative aux sociétés à participation financière publique, articles 34 à 59.",
+  "essentiel": [
+   "Toute SPFP est sous tutelle financière du ministre du Portefeuille et tutelle technique du ministre du secteur ; les SPFP majoritaires et les sociétés contrôlées par l'État subissent en outre des règles renforcées (emprunts, budget, publication) et le contrôle de la Cour des comptes."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Les textes",
+   "Règles communes à toutes les SPFP",
+   "Règles propres aux SPFP majoritaires et aux sociétés contrôlées",
+   "Contrôles externes",
+   "Dispositions transitoires",
+   "Exemple",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
