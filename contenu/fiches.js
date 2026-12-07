@@ -14656,5 +14656,1058 @@ module.exports = [
    "Testez-vous"
   ],
   "questions": 3
+ },
+ {
+  "numero": 541,
+  "slug": "541-arret-n-202-du-27-mai-2020-le-contrat-administratif-echappe-au-recours-pour-exces-de-pouvoir",
+  "titre": "Arrêt n° 202 du 27 mai 2020 : le contrat administratif échappe au recours pour excès de pouvoir",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 202 du 27 mai 2020, O.A et autres c/ Ministère de l'Agriculture et du Développement rural ; loi organique n° 2020-968 du 17 décembre 2020, article 69.",
+  "essentiel": [
+   "Le recours pour excès de pouvoir n'est ouvert que contre les actes administratifs unilatéraux : le bail emphytéotique conclu par l'État, contrat administratif, ne peut pas être attaqué par cette voie."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 542,
+  "slug": "542-arret-n-203-du-27-mai-2020-vice-de-procedure-erreur-manifeste-d-appreciation-et-erreur-de-fait",
+  "titre": "Arrêt n° 203 du 27 mai 2020 : vice de procédure, erreur manifeste d'appréciation et erreur de fait",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 203 du 27 mai 2020, Commune de Bouaké c/ Préfet du département de Bouaké.",
+  "essentiel": [
+   "Le certificat foncier collectif délivré par le préfet au vu d'une enquête officielle validée par le comité de gestion foncière rurale n'est entaché ni de vice de procédure, ni d'erreur manifeste d'appréciation, ni d'erreur de fait."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 543,
+  "slug": "543-arret-n-204-du-27-mai-2020-le-recours-doit-viser-le-certificat-de-propriete-non-l-arrete-de-concession",
+  "titre": "Arrêt n° 204 du 27 mai 2020 : le recours doit viser le certificat de propriété, non l'arrêté de concession",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 204 du 27 mai 2020, M.C et M.A c/ Ministère de la Construction et de l'Urbanisme.",
+  "essentiel": [
+   "Lorsque le terrain a fait l'objet d'un certificat de propriété foncière, c'est ce certificat qu'il faut attaquer, et non l'arrêté de concession provisoire antérieur auquel il s'est substitué."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 544,
+  "slug": "544-arret-n-205-du-27-mai-2020-le-defaut-de-motifs-n-ouvre-pas-le-recours-en-retractation",
+  "titre": "Arrêt n° 205 du 27 mai 2020 : le défaut de motifs n'ouvre pas le recours en rétractation",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 205 du 27 mai 2020, K.L et K.N c/ Ministre de l'Économie et des Finances ; loi organique n° 2020-968 du 17 décembre 2020, article 99.",
+  "essentiel": [
+   "Le recours en rétractation n'est ouvert que dans les cas limitativement prévus par la loi ; le grief tiré d'un manque de base légale ou d'une insuffisance de motifs n'en fait pas partie, et il manque en fait lorsque l'arrêt attaqué est motivé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 545,
+  "slug": "545-arret-n-206-du-27-mai-2020-connaissance-acquise-et-lettre-d-attribution-sortie-de-vigueur",
+  "titre": "Arrêt n° 206 du 27 mai 2020 : connaissance acquise et lettre d'attribution sortie de vigueur",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 206 du 27 mai 2020, E.A c/ Ministère de la Construction et de l'Urbanisme ; loi organique n° 2020-968 du 17 décembre 2020, article 72.",
+  "essentiel": [
+   "La simple mention d'un acte dans un exploit d'appel non notifié à la personne du requérant ne prouve pas sa connaissance acquise ; au fond, l'arrêté de concession définitive pris alors que la lettre d'attribution du requérant avait été annulée n'est pas illégal, même si cette annulation est ensuite elle-même annulée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 546,
+  "slug": "546-arret-n-207-du-27-mai-2020-la-connaissance-acquise-revelee-par-un-arret-contradictoire",
+  "titre": "Arrêt n° 207 du 27 mai 2020 : la connaissance acquise révélée par un arrêt contradictoire",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 207 du 27 mai 2020, Veuve E et autres c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme ; loi organique n° 2020-968 du 17 décembre 2020, article 71.",
+  "essentiel": [
+   "Les parties à un procès civil où une lettre d'attribution a été discutée en ont connaissance acquise au plus tard à la date de l'arrêt contradictoire qui la mentionne ; leur recours gracieux formé plus de deux ans après est tardif et la requête irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 547,
+  "slug": "547-arret-n-208-du-27-mai-2020-le-requerant-trahi-par-son-propre-recours-gracieux",
+  "titre": "Arrêt n° 208 du 27 mai 2020 : le requérant trahi par son propre recours gracieux",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 208 du 27 mai 2020, A.V c/ Ministère de la Construction et de l'Urbanisme ; loi organique n° 2020-968 du 17 décembre 2020, article 74.",
+  "essentiel": [
+   "La connaissance certaine des actes attaqués peut être établie par les déclarations du requérant lui-même et les pièces jointes à son recours gracieux ; formé plus de seize mois après, ce recours est tardif et la requête irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 548,
+  "slug": "548-arret-n-209-du-27-mai-2020-le-recours-prealable-adresse-a-une-autorite-etrangere-a-l-acte",
+  "titre": "Arrêt n° 209 du 27 mai 2020 : le recours préalable adressé à une autorité étrangère à l'acte",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 209 du 27 mai 2020, A.B épouse A c/ Conservateur de la Propriété foncière et des Hypothèques de Cocody ; loi organique n° 2020-968 du 17 décembre 2020, article 72.",
+  "essentiel": [
+   "Le recours dirigé contre des certificats délivrés par le conservateur de la propriété foncière mais adressé au ministre de la Construction, qui n'est ni l'auteur de l'acte ni son supérieur hiérarchique, ne vaut pas recours administratif préalable : la requête est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 549,
+  "slug": "549-arret-n-211-du-27-mai-2020-cassation-personne-publique-partie-et-notion-de-remuneration",
+  "titre": "Arrêt n° 211 du 27 mai 2020 : cassation, personne publique partie et notion de rémunération",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 211 du 27 mai 2020, G.S c/ Chambre de commerce et d'industrie de Côte d'Ivoire ; loi organique n° 2020-968 du 17 décembre 2020, article 13.",
+  "essentiel": [
+   "Sous l'empire de la loi sur la Cour suprême, la chambre administrative jugeait les pourvois dans les procédures où une personne morale de droit public était partie ; elle casse ici l'arrêt qui avait nié l'existence d'un contrat de travail en refusant de voir un salaire dans les avantages en nature."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 550,
+  "slug": "550-arret-n-212-du-27-mai-2020-droits-coutumiers-contre-certificat-de-propriete-fonciere",
+  "titre": "Arrêt n° 212 du 27 mai 2020 : droits coutumiers contre certificat de propriété foncière",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 212 du 27 mai 2020, Association Cité de la Réconciliation c/ Conservateur de la Propriété foncière et des Hypothèques de Grand-Bassam.",
+  "essentiel": [
+   "La revendication de droits coutumiers n'est pas un moyen d'annulation d'un certificat de propriété foncière devant le juge de l'excès de pouvoir : elle relève du juge du plein contentieux ; et la fraude suppose des manœuvres du bénéficiaire de l'acte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 551,
+  "slug": "551-arret-n-213-du-27-mai-2020-l-annulation-posterieure-de-la-concession-provisoire-laisse-intact-le-certificat",
+  "titre": "Arrêt n° 213 du 27 mai 2020 : l'annulation postérieure de la concession provisoire laisse intact le certificat",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 213 du 27 mai 2020, B.N c/ Ministère de la Construction et de l'Urbanisme.",
+  "essentiel": [
+   "L'annulation par le ministre, en 2007, d'un arrêté de concession provisoire est sans influence sur la légalité du certificat de propriété foncière délivré en 2006, qui s'était déjà substitué à cet arrêté."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 552,
+  "slug": "552-arret-n-222-du-10-juin-2020-les-cas-d-ouverture-fermes-de-la-retractation",
+  "titre": "Arrêt n° 222 du 10 juin 2020 : les cas d'ouverture fermés de la rétractation",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 222 du 10 juin 2020, Société ivoirienne de fabrication et de distribution de chaussures plastiques (IFDCP) c/ Ministère de l'Économie et des Finances ; loi organique n° 2020-968 du 17 décembre 2020, article 99.",
+  "essentiel": [
+   "Reprocher à un arrêt de ne pas avoir tiré les conséquences de l'annulation de l'arrêté du vendeur ou du caractère industriel des terrains n'entre dans aucun des cas d'ouverture de la rétractation : la requête est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 553,
+  "slug": "553-arret-n-223-du-10-juin-2020-usurpation-d-identite-et-nullite-du-certificat-de-propriete",
+  "titre": "Arrêt n° 223 du 10 juin 2020 : usurpation d'identité et nullité du certificat de propriété",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 223 du 10 juin 2020, K.B c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme.",
+  "essentiel": [
+   "Juge de l'action et juge de l'exception, le juge de l'excès de pouvoir peut apprécier le caractère frauduleux de la convention privée qui fonde un certificat de propriété foncière ; obtenu sur la base d'une fausse pièce d'identité, ce certificat est nul et de nul effet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 554,
+  "slug": "554-arret-n-224-du-10-juin-2020-le-cedant-qui-cache-la-vente-commet-une-manoeuvre-frauduleuse",
+  "titre": "Arrêt n° 224 du 10 juin 2020 : le cédant qui cache la vente commet une manœuvre frauduleuse",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 224 du 10 juin 2020, Banque de l'Habitat de Côte d'Ivoire (BHCI) c/ Préfet de la Région des Lacs.",
+  "essentiel": [
+   "Le cédant qui obtient un arrêté de concession définitive sur un lot déjà vendu, sans révéler la vente à l'administration, commet une manœuvre frauduleuse ; l'arrêté est annulé, et avec lui le certificat de mutation délivré à son propre acquéreur."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 555,
+  "slug": "555-arret-n-226-du-17-juin-2020-la-double-attribution-d-une-meme-parcelle",
+  "titre": "Arrêt n° 226 du 17 juin 2020 : la double attribution d'une même parcelle",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 226 du 17 juin 2020, T.C c/ Sous-Préfet de Bingerville.",
+  "essentiel": [
+   "La lettre d'attribution est un acte créateur de droits qui reste en vigueur tant qu'elle n'est pas annulée, et il ne peut en être délivré qu'une seule sur un lot : les trente-cinq lettres délivrées sur la même parcelle sont annulées."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 556,
+  "slug": "556-arret-n-227-du-17-juin-2020-sans-titre-sur-le-lot-pas-d-interet-pour-agir",
+  "titre": "Arrêt n° 227 du 17 juin 2020 : sans titre sur le lot, pas d'intérêt pour agir",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 227 du 17 juin 2020, L.I c/ Conservateur de la Propriété foncière et des Hypothèques de Cocody et B.K ; Code de procédure civile, commerciale et administrative, article 3.",
+  "essentiel": [
+   "Celui qui ne détient aucun titre sur un lot n'a pas d'intérêt juridiquement protégé pour demander l'annulation du certificat de propriété foncière délivré à un autre sur ce lot : sa requête est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 557,
+  "slug": "557-arret-n-231-du-17-juin-2020-la-retractation-reservee-aux-parties-a-l-instance",
+  "titre": "Arrêt n° 231 du 17 juin 2020 : la rétractation réservée aux parties à l'instance",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, troisième chambre, arrêt n° 231 du 17 juin 2020, S.M c/ arrêt n° 90 du 19 avril 2017 de la chambre administrative de la Cour suprême ; loi organique n° 2020-968 du 17 décembre 2020, article 98.",
+  "essentiel": [
+   "La rétractation n'est ouverte qu'aux parties à l'instance qui a abouti à l'arrêt attaqué ; le tiers qui n'y était pas partie est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 558,
+  "slug": "558-arret-n-236-du-24-juin-2020-le-donner-acte-du-desistement-pur-et-simple",
+  "titre": "Arrêt n° 236 du 24 juin 2020 : le donner acte du désistement pur et simple",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 236 du 24 juin 2020, V.P c/ Ministère de l'Économie et des Finances ; loi organique n° 2020-968 du 17 décembre 2020, article 78.",
+  "essentiel": [
+   "Lorsque le requérant déclare, par la voie de son conseil, se désister purement et simplement de son recours pour excès de pouvoir, le juge lui en donne acte et l'instance s'éteint sans examen de la légalité de l'acte."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 559,
+  "slug": "559-arret-n-233-du-24-juin-2020-prenotation-anteriorite-de-l-attribution-et-erreur-materielle",
+  "titre": "Arrêt n° 233 du 24 juin 2020 : prénotation, antériorité de l'attribution et erreur matérielle",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 233 du 24 juin 2020, K.A c/ Ministère de la Construction et de l'Urbanisme.",
+  "essentiel": [
+   "La prénotation n'interdit pas à l'administration de délivrer des titres sur l'immeuble ; la première lettre d'attribution l'emporte sur la seconde ; et l'erreur matérielle n'entache la légalité d'un acte que si elle est substantielle et déterminante."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 560,
+  "slug": "560-arret-n-234-du-24-juin-2020-pas-de-retrait-de-la-lettre-d-attribution-sans-mise-en-demeure",
+  "titre": "Arrêt n° 234 du 24 juin 2020 : pas de retrait de la lettre d'attribution sans mise en demeure",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 234 du 24 juin 2020, K.K c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme.",
+  "essentiel": [
+   "Le retrait d'une lettre d'attribution doit être précédé d'une mise en demeure régulièrement notifiée ; à défaut, la décision d'annulation méconnaît une formalité substantielle, elle est annulée et la lettre d'attribution retrouve son plein effet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 561,
+  "slug": "561-arret-n-236-du-24-juin-2020-le-lotissement-approuve-sans-enquete-de-commodo-et-incommodo",
+  "titre": "Arrêt n° 236 du 24 juin 2020 : le lotissement approuvé sans enquête de commodo et incommodo",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 236 du 24 juin 2020, M.S c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme.",
+  "essentiel": [
+   "Le planteur dont la plantation est empiétée par un lotissement a intérêt à agir même sans titre de propriété ; l'arrêté approuvant ce lotissement sans enquête de commodo et incommodo méconnaît une formalité substantielle et doit être annulé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 562,
+  "slug": "562-arret-n-238-du-24-juin-2020-l-autorite-de-la-chose-jugee-etrangere-aux-cas-de-retractation",
+  "titre": "Arrêt n° 238 du 24 juin 2020 : l'autorité de la chose jugée, étrangère aux cas de rétractation",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 238 du 24 juin 2020, S.D c/ Société PANIDA ; loi organique n° 2020-968 du 17 décembre 2020, article 99.",
+  "essentiel": [
+   "La violation de l'autorité de la chose jugée n'est pas un cas d'ouverture de la rétractation ; au surplus, un jugement frappé d'appel n'est pas passé en force de chose jugée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 563,
+  "slug": "563-arret-n-240-du-24-juin-2020-requete-tardive-et-requete-sans-moyen",
+  "titre": "Arrêt n° 240 du 24 juin 2020 : requête tardive et requête sans moyen",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, quatrième chambre, arrêt n° 240 du 24 juin 2020, L.H c/ Ministère de la Fonction publique ; loi organique n° 2020-968 du 17 décembre 2020, articles 74 et 75.",
+  "essentiel": [
+   "La requête déposée plus de deux mois après le rejet du recours gracieux est tardive, et celle qui ne contient aucun moyen est irrecevable : le fonctionnaire révoqué perd son recours sans examen du fond."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 564,
+  "slug": "564-arret-n-241-du-24-juin-2020-pas-de-sursis-a-execution-sans-recours-prealable-regulier",
+  "titre": "Arrêt n° 241 du 24 juin 2020 : pas de sursis à exécution sans recours préalable régulier",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 241 du 24 juin 2020, A.S c/ Ministère de la Fonction publique ; loi organique n° 2020-968 du 17 décembre 2020, articles 72 et 87.",
+  "essentiel": [
+   "La demande de sursis à exécution n'est recevable qu'après un recours administratif préalable régulier ; une lettre demandant la « mise à jour » de sa situation, tardive et adressée au directeur de cabinet, n'en est pas un."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 565,
+  "slug": "565-arret-n-242-du-24-juin-2020-l-etat-foncier-n-est-pas-une-decision-et-le-titre-de-l-auteur-protege-l-acquereur",
+  "titre": "Arrêt n° 242 du 24 juin 2020 : l'état foncier n'est pas une décision et le titre de l'auteur protège l'acquéreur",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 242 du 24 juin 2020, SCI Cap Ouest Immobilier c/ Conservateur de la Propriété foncière et des Hypothèques de Treichville.",
+  "essentiel": [
+   "L'état foncier et la lettre rejetant un recours gracieux ne sont pas des décisions attaquables ; le voisin mitoyen a intérêt à agir contre le certificat de mutation, mais ne peut l'obtenir annulé sans remettre en cause le titre foncier dont l'acquéreur tient ses droits."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 566,
+  "slug": "566-arret-n-243-du-24-juin-2020-l-attestation-coutumiere-signee-par-un-chef-de-village-incompetent",
+  "titre": "Arrêt n° 243 du 24 juin 2020 : l'attestation coutumière signée par un chef de village incompétent",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 243 du 24 juin 2020, B.A c/ Sous-Préfet d'Anyama.",
+  "essentiel": [
+   "Les lettres d'attribution du sous-préfet fondées sur des attestations coutumières délivrées par le chef d'un village dont la parcelle ne relève pas sont illégales et doivent être annulées."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 567,
+  "slug": "567-arret-n-244-du-24-juin-2020-le-refus-de-radiation-du-conservateur-exige-aussi-un-recours-prealable",
+  "titre": "Arrêt n° 244 du 24 juin 2020 : le refus de radiation du conservateur exige aussi un recours préalable",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, chambre présidentielle, arrêt n° 244 du 24 juin 2020, I.M c/ Conservateur de la Propriété foncière et des Hypothèques de Marcory ; loi organique n° 2020-968 du 17 décembre 2020, article 71.",
+  "essentiel": [
+   "La décision du conservateur refusant de radier une inscription au livre foncier est une décision administrative : la requête qui la vise sans recours administratif préalable est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 568,
+  "slug": "568-arret-n-245-du-24-juin-2020-jonction-des-requetes-et-attaque-des-seules-lettres-d-attribution",
+  "titre": "Arrêt n° 245 du 24 juin 2020 : jonction des requêtes et attaque des seules lettres d'attribution",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 245 du 24 juin 2020, P.H et autres c/ Ministre du Logement et de l'Urbanisme.",
+  "essentiel": [
+   "Le juge joint les requêtes connexes ; mais les héritiers qui attaquent les seules lettres d'attribution obtenues par leur frère, alors que des certificats de propriété foncière s'y sont substitués, sont irrecevables."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 569,
+  "slug": "569-arret-n-247-du-24-juin-2020-le-lotissement-d-initiative-associative-et-la-qualite-de-la-mere",
+  "titre": "Arrêt n° 247 du 24 juin 2020 : le lotissement d'initiative associative et la qualité de la mère",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 247 du 24 juin 2020, S.O épouse K c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme.",
+  "essentiel": [
+   "La mère a qualité pour défendre les biens de sa fille mineure ; et l'arrêté de concession définitive délivré sur la base d'une seconde attestation, en dehors de l'attribution faite par l'association initiatrice du lotissement, est irrégulier et doit être annulé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 570,
+  "slug": "570-arret-n-256-du-15-juillet-2020-autorite-de-la-chose-jugee-et-incompetence-du-ministre-face-a-l-agef",
+  "titre": "Arrêt n° 256 du 15 juillet 2020 : autorité de la chose jugée et incompétence du ministre face à l'AGEF",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 256 du 15 juillet 2020, Agence de gestion foncière (AGEF) c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme ; Code civil, article 1351.",
+  "essentiel": [
+   "L'autorité de la chose jugée suppose l'identité de chose, de cause et de parties ; et les arrêtés de concession définitive pris par le ministre sur des lots dont la cession relevait de la compétence exclusive de l'AGEF sont nuls et de nul effet, sans considération de délai."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 571,
+  "slug": "571-arret-n-257-du-15-juillet-2020-la-tierce-opposition-deja-jugee-ne-peut-etre-renouvelee",
+  "titre": "Arrêt n° 257 du 15 juillet 2020 : la tierce opposition déjà jugée ne peut être renouvelée",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, deuxième chambre, arrêt n° 257 du 15 juillet 2020, T.N c/ arrêt n° 152 du 21 juin 2017 de la chambre administrative ; Code civil, article 1351 ; loi organique n° 2020-968 du 17 décembre 2020, article 98.",
+  "essentiel": [
+   "La seconde tierce opposition qui vise le même arrêt, entre les mêmes parties et pour la même cause qu'une première déjà rejetée est irrecevable en vertu de l'autorité de la chose jugée."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 572,
+  "slug": "572-arret-n-258-du-15-juillet-2020-sursis-a-la-radiation-d-un-policier-prive-de-salaire",
+  "titre": "Arrêt n° 258 du 15 juillet 2020 : sursis à la radiation d'un policier privé de salaire",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 258 du 15 juillet 2020, K.N c/ Ministre de la Sécurité et de la Protection civile ; loi organique n° 2020-968 du 17 décembre 2020, article 88.",
+  "essentiel": [
+   "La privation d'un salaire à caractère alimentaire cause un préjudice grave ; jointe à un moyen sérieux (inexactitude matérielle des faits), elle justifie le sursis à l'exécution de la radiation d'un policier."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 573,
+  "slug": "573-arret-n-259-du-15-juillet-2020-le-retrait-du-lot-au-reservataire-releve-du-juge-du-contrat",
+  "titre": "Arrêt n° 259 du 15 juillet 2020 : le retrait du lot au réservataire relève du juge du contrat",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, deuxième chambre, arrêt n° 259 du 15 juillet 2020, Veuve S née B.B c/ Agence de gestion foncière (AGEF) ; loi organique n° 2020-968 du 17 décembre 2020, article 70.",
+  "essentiel": [
+   "La lettre de l'AGEF retirant un lot pour défaut de paiement est une résiliation du contrat de réservation : le réservataire dispose du recours de pleine juridiction devant le juge du contrat, et son recours pour excès de pouvoir est irrecevable."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 574,
+  "slug": "574-arret-n-260-du-15-juillet-2020-le-ministre-incompetent-sur-les-terrains-cedes-par-la-setu",
+  "titre": "Arrêt n° 260 du 15 juillet 2020 : le ministre incompétent sur les terrains cédés par la SETU",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 260 du 15 juillet 2020, A.B c/ Ministère de la Construction et de l'Urbanisme.",
+  "essentiel": [
+   "Les terrains aménagés et cédés par la SETU avant le 1er avril 1987 sont sortis du patrimoine de l'État : le ministre qui les réattribue commet une illégalité manifeste qui rend son acte inexistant, et l'arrêté de concession définitive pris sur cette base est nul et de nul effet, sans condition de délai."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 575,
+  "slug": "575-arret-n-261-du-15-juillet-2020-la-requete-devient-sans-objet-quand-l-acte-sort-de-vigueur",
+  "titre": "Arrêt n° 261 du 15 juillet 2020 : la requête devient sans objet quand l'acte sort de vigueur",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 261 du 15 juillet 2020, G.N épouse M c/ Direction générale des Impôts ; loi organique n° 2020-968 du 17 décembre 2020, article 78.",
+  "essentiel": [
+   "La décision de mutation qui abroge les dispositions contraires fait sortir de vigueur la suspension antérieure de l'agent : la requête dirigée contre cette suspension devient sans objet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 576,
+  "slug": "576-arret-n-263-du-15-juillet-2020-la-cession-interdite-de-droits-precaires-en-zone-industrielle",
+  "titre": "Arrêt n° 263 du 15 juillet 2020 : la cession interdite de droits précaires en zone industrielle",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, deuxième chambre, arrêt n° 263 du 15 juillet 2020, Agence de gestion et de développement des infrastructures industrielles (AGEDI) c/ Conservateur de la Propriété foncière et des Hypothèques de Yopougon I.",
+  "essentiel": [
+   "L'attributaire d'un lot industriel, titulaire de simples droits précaires, ne peut les céder sans l'autorisation de l'AGEDI ; le certificat de mutation délivré à l'acquéreur sur la base d'une telle cession est illégal et annulé."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 577,
+  "slug": "577-arret-n-266-du-15-juillet-2020-le-lotissement-approuve-sur-la-propriete-d-autrui",
+  "titre": "Arrêt n° 266 du 15 juillet 2020 : le lotissement approuvé sur la propriété d'autrui",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, arrêt n° 266 du 15 juillet 2020, A.G et Mutuelle du village d'Akandjé c/ Ministère de la Construction, du Logement, de l'Assainissement et de l'Urbanisme.",
+  "essentiel": [
+   "L'arrêté approuvant un plan de redressement de lotissement est attaquable lorsqu'il fait grief ; le ministre qui l'adopte sur une parcelle couverte par un certificat de propriété non annulé porte atteinte à la propriété d'autrui et commet un excès de pouvoir."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 578,
+  "slug": "578-arret-n-268-du-22-juillet-2020-le-chef-de-village-qui-revend-le-lot-deja-attribue",
+  "titre": "Arrêt n° 268 du 22 juillet 2020 : le chef de village qui revend le lot déjà attribué",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, troisième chambre, arrêt n° 268 du 22 juillet 2020, A.L et autres c/ Ministre de la Construction, du Logement et de l'Urbanisme et S.G.",
+  "essentiel": [
+   "L'arrêté de concession définitive obtenu sans justifier d'un lien de droit avec le lot, grâce au chef de village qui a revendu le lot des requérants après avoir encaissé leur argent, repose sur des manœuvres frauduleuses : il est nul et de nul effet, sans condition de délai."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
+ },
+ {
+  "numero": 579,
+  "slug": "579-arret-n-270-du-22-juillet-2020-les-concessions-accordees-pendant-l-enquete-de-commodo-et-incommodo",
+  "titre": "Arrêt n° 270 du 22 juillet 2020 : les concessions accordées pendant l'enquête de commodo et incommodo",
+  "matiere": "Droit administratif",
+  "concours": [
+   "infj",
+   "greffe",
+   "ena"
+  ],
+  "sources": "Conseil d'État, troisième chambre, arrêt n° 270 du 22 juillet 2020, Veuve A.M épouse A et autres c/ Ministre de la Construction, du Logement et de l'Urbanisme.",
+  "essentiel": [
+   "Le ministre qui concède définitivement des lots à des bénéficiaires sans lien de droit, dont le directeur du domaine urbain lui-même, puis fait ouvrir une enquête de commodo et incommodo comme si rien n'était décidé, fonde ses décisions sur des manœuvres frauduleuses : les onze arrêtés sont nuls et de nul effet."
+  ],
+  "plan": [
+   "L'essentiel en une phrase",
+   "Le texte de l'arrêt",
+   "Les faits",
+   "Le problème de droit",
+   "La solution",
+   "La portée",
+   "Exemple d'utilisation",
+   "Les pièges des correcteurs",
+   "Testez-vous"
+  ],
+  "questions": 3
  }
 ];
