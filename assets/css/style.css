@@ -1444,6 +1444,10 @@ a.ea-outil-carte{text-decoration:none}
 .ad-panne details ul{margin:.4rem 0 0;padding-left:1.1rem}
 .ad-panne details li{display:list-item;padding:.15rem 0;background:none;border:0}
 .ad-panne details small{display:block;opacity:.85;word-break:break-word}
+.ad-plus{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin:1rem 0 .3rem}
+.ad-matiere-c select{max-width:100%}
+.ad-fb-extrait{display:block;margin-top:.25rem;color:var(--muted,#5a6472)}
+.ad-fb-erreur{display:block;margin-top:.25rem;color:#7a1c1c;word-break:break-word}
 .ad-ligne-demande{border-left:3px solid #2f8a4a}
 .ad-demande{background:#e6f4e8;color:#1f6b35}
 .ad-demande-ligne{margin:.35rem 0 0;padding:.35rem .6rem;border-left:3px solid #2f8a4a;background:#f1f8f2;font-size:.92rem}
