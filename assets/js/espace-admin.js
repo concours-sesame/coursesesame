@@ -1590,12 +1590,12 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     const enCoursParConcours = regrouper(abonnes.filter(a => a.actif), a => a.concours ? nomConcours(a.concours) : "Non précisé", () => 1).map(([k, v]) => [k, v[0]]);
     return `<div class="ad-stats ad-stats-3">
         <div><b>${fcfa(paiements.reduce((t, p) => t + (p.montant || 0), 0) + vendues.reduce((t, k) => t + k.montant, 0))}</b><span>Recettes depuis l'ouverture (abonnements et ouvrages)</span></div>
-        <div><b>${taux == null ? "–" : taux + " %"}</b><span>Renouvellement${eligibles.length ? ` (${renouveles} sur ${eligibles.length} comptes arrivés au terme d'une période)` : " : pas encore de période terminée"}</span></div>
+        <div><b>${taux == null ? "pas encore" : taux + " %"}</b><span>Renouvellement${eligibles.length ? ` (${renouveles} sur ${eligibles.length} comptes arrivés au terme d'une période)` : " : pas encore de période terminée"}</span></div>
         <div><b>${abonnes.filter(a => a.actif).length}</b><span>Abonnements en cours</span></div>
       </div>
       <div class="ad-stats ad-stats-3">
-        <div><b>${usage.total ? Math.round(usage.lecteurs * 100 / usage.total) + " %" : "–"}</b><span>Abonnés en cours qui ont ouvert un contenu ces 7 derniers jours (${usage.lecteurs} sur ${usage.total})</span></div>
-        <div><b>${abonnes.length ? Math.round(payants * 100 / abonnes.length) + " %" : "–"}</b><span>Comptes devenus payants (${payants} sur ${abonnes.length})</span></div>
+        <div><b>${usage.total ? Math.round(usage.lecteurs * 100 / usage.total) + " %" : "aucun abonné"}</b><span>Abonnés en cours qui ont ouvert un contenu ces 7 derniers jours (${usage.lecteurs} sur ${usage.total})</span></div>
+        <div><b>${abonnes.length ? Math.round(payants * 100 / abonnes.length) + " %" : "aucun compte"}</b><span>Comptes devenus payants (${payants} sur ${abonnes.length})</span></div>
         <div><b>${jamaisOuverts.length}</b><span>Contenus publiés depuis plus de 30 jours, jamais ouverts en 90 jours</span></div>
       </div>
       ${jamaisOuverts.length ? `<details class="ad-bloc ad-jamais"><summary>Voir les contenus jamais ouverts</summary><ul>${jamaisOuverts.slice(0, 60).map(c => `<li>${esc(c.titre)}<small>${esc(c.matiere || "")}</small></li>`).join("")}</ul></details>` : ""}
@@ -1624,7 +1624,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (entonnoir.erreur) return `${choix}<p class="ea-vide">Chiffres indisponibles : ${esc(entonnoir.erreur)}</p>`;
     const c = entonnoir.courante, a = entonnoir.precedente, j = entonnoir.jours;
     const taux = (x, y) => (y ? Math.round(x * 1000 / y) / 10 : null);
-    const pctTxt = t => (t == null ? "–" : `${String(t).replace(".", ",")} %`);
+    const pctTxt = t => (t == null ? "non disponible" : `${String(t).replace(".", ",")} %`);
     // Écart avec la période précédente ; sans visites mesurées avant, la comparaison n'a pas de sens pour les visiteurs
     const ecart = (k, monnaie) => {
       const d = Number(c[k]) - Number(a[k]);
@@ -1648,7 +1648,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     };
     const recettes = Number(c.recettes_nouveaux) + Number(c.recettes_renouvellements);
     const recettesAvant = Number(a.recettes_nouveaux) + Number(a.recettes_renouvellements);
-    const delai = c.delai_jours == null ? "–" : Number(c.delai_jours) < 1 ? "le jour même" : pluriel(Math.round(Number(c.delai_jours)), "jour");
+    const delai = c.delai_jours == null ? "non disponible" : Number(c.delai_jours) < 1 ? "le jour même" : pluriel(Math.round(Number(c.delai_jours)), "jour");
     return `${choix}
       <div class="ad-stats ad-stats-3">
         <div><b>${fcfa(recettes)}</b><span>Recettes des abonnements sur ${j} jours · ${recettes === recettesAvant ? "comme la période précédente" : `${recettes > recettesAvant ? "+" : "−"}${fcfa(Math.abs(recettes - recettesAvant))} par rapport aux ${j} jours précédents`}</span></div>
@@ -2151,8 +2151,8 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
         <div><b>${faits.length}</b><span>Demandes ce mois-ci</span></div>
         <div><b>${usagers}</b><span>Abonnés utilisateurs</span></div>
         <div><b>${fcfa(cout)}</b><span>Coût estimé ce mois-ci (plafond ${fcfa(r.plafond_mois_fcfa)})</span></div>
-        <div><b>${faits.length ? fcfa(cout / faits.length) : "–"}</b><span>Coût moyen d'une demande</span></div>
-        <div><b>${notes.length ? (notes.reduce((t, e) => t + Number(e.note), 0) / notes.length).toFixed(1).replace(".", ",") + "/20" : "–"}</b><span>Note moyenne des copies corrigées</span></div>
+        <div><b>${faits.length ? fcfa(cout / faits.length) : "pas encore"}</b><span>Coût moyen d'une demande</span></div>
+        <div><b>${notes.length ? (notes.reduce((t, e) => t + Number(e.note), 0) / notes.length).toFixed(1).replace(".", ",") + "/20" : "pas encore"}</b><span>Note moyenne des copies corrigées</span></div>
       </div>
       <details class="ad-ajout">
         <summary>Réglages de l'agent</summary>
