@@ -1437,6 +1437,13 @@ a.ea-outil-carte{text-decoration:none}
 .ad-afaire .ad-direct-retour{margin-top:.8rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
 .ad-afaire-liste{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.4rem}
 .ad-afaire-liste li{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.5rem .7rem;border-radius:var(--r-sm);background:var(--cream)}
+.ad-pannes-titre{color:#7a1c1c}
+.ad-pannes li.ad-panne{flex-wrap:wrap;background:#fdeeee;border:1px solid #e0a0a0;color:#7a1c1c}
+.ad-panne details{flex-basis:100%;font-size:.9rem}
+.ad-panne details summary{cursor:pointer}
+.ad-panne details ul{margin:.4rem 0 0;padding-left:1.1rem}
+.ad-panne details li{display:list-item;padding:.15rem 0;background:none;border:0}
+.ad-panne details small{display:block;opacity:.85;word-break:break-word}
 .ad-ligne-demande{border-left:3px solid #2f8a4a}
 .ad-demande{background:#e6f4e8;color:#1f6b35}
 .ad-demande-ligne{margin:.35rem 0 0;padding:.35rem .6rem;border-left:3px solid #2f8a4a;background:#f1f8f2;font-size:.92rem}
