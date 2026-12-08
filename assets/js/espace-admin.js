@@ -51,7 +51,8 @@
   // (elle le fait à l'ouverture puis chaque minute tant qu'elle est affichée)
   const EN_LIGNE_MS = 3 * 60 * 1000;
   let onglet = "direct", filtre = "tous", recherche = "";
-  let filtreC = "tous", rechercheC = ""; // recherche et filtre de l'onglet Contenus
+  let filtreC = "tous", rechercheC = "", matiereC = "", limiteC = 50; // recherche, filtres et pagination de l'onglet Contenus
+  const PAS_C = 50; // contenus affichés à la fois (près de 1 000 contenus : tout afficher ralentissait la page)
   const retours = {}; // messages affichés sous une ligne après une action (par compte ou contenu)
   // Suivi en direct : changements reçus de Supabase Realtime, et actualisation de secours toutes les 30 secondes
   let canal = null, enDirect = false, majEnAttente = false, derniereMaj = null, minuterieDirect = null, attenteSignal = null;
@@ -130,19 +131,21 @@
   function contenusFiltres() {
     const mots = sansAccents(rechercheC).split(/\s+/).filter(Boolean);
     const test = (FILTRES_C.find(f => f[0] === filtreC) || FILTRES_C[0])[2];
-    return contenus.filter(test).filter(c => {
+    return contenus.filter(test).filter(c => !matiereC || (c.matiere || "") === matiereC).filter(c => {
       const t = sansAccents(`${c.titre} ${c.matiere || ""} ${c.description || ""} ${(c.concours || []).map(nomConcours).join(" ")} ${(c.concours || []).join(" ")}`);
       return mots.every(m => t.includes(m));
     });
   }
   function listeContenus() {
-    const liste = contenusFiltres();
-    return `<p class="ad-note">${liste.length === contenus.length ? pluriel(contenus.length, "contenu") : `${liste.length} sur ${pluriel(contenus.length, "contenu")}`}</p>
-      ${liste.length ? liste.map(ligneContenu).join("") : `<p class="ea-vide">${contenus.length ? "Aucun contenu ne correspond. Essayez un autre mot." : "Aucun contenu pour le moment."}</p>`}`;
+    const liste = contenusFiltres(), vus = liste.slice(0, limiteC), reste = liste.length - vus.length;
+    return `<p class="ad-note">${liste.length === contenus.length ? pluriel(contenus.length, "contenu") : `${liste.length} sur ${pluriel(contenus.length, "contenu")}`}${reste > 0 ? `, ${vus.length} affichés` : ""}</p>
+      ${liste.length ? vus.map(ligneContenu).join("") : `<p class="ea-vide">${contenus.length ? "Aucun contenu ne correspond. Essayez un autre mot ou une autre matière." : "Aucun contenu pour le moment."}</p>`}
+      ${reste > 0 ? `<div class="ad-plus"><button class="btn btn-ghost btn-sm" type="button" data-action="contenus-plus">Afficher ${Math.min(PAS_C, reste)} de plus</button><button class="btn btn-ghost btn-sm" type="button" data-action="contenus-tout">Tout afficher (${liste.length})</button></div>` : ""}`;
   }
   function zoneContenus() {
     return `<div class="ad-outils ad-outils-c">
         <label class="search"><span class="sr-only">Rechercher un contenu</span>${icone("i-search")}<input type="search" id="adRechercheC" placeholder="Rechercher un ouvrage par titre, matière ou concours" value="${esc(rechercheC)}" autocomplete="off"></label>
+        <label class="ad-matiere-c"><span class="sr-only">Matière</span><select id="adMatiereC" class="select"><option value="">Toutes les matières</option>${[...new Set(contenus.map(c => c.matiere || "").filter(Boolean))].sort((x, y) => x.localeCompare(y, "fr")).map(m => `<option value="${esc(m)}"${m === matiereC ? " selected" : ""}>${esc(m)} (${contenus.filter(c => c.matiere === m).length})</option>`).join("")}</select></label>
         <div class="chips" role="group" aria-label="Filtrer les contenus">${FILTRES_C.map(([v, l, f]) => `<button class="chip" type="button" data-filtrec="${v}" aria-pressed="${filtreC === v}">${l}<span class="n">${contenus.filter(f).length}</span></button>`).join("")}</div>
       </div>
       <div class="ad-liste" id="adListeC">${listeContenus()}</div>`;
@@ -674,7 +677,7 @@
     ["abonnes", "Abonnés", [["direct", "En direct"], ["abonnes", `Abonnés (${abonnes.length})`], ["demandes", `Demandes${demandesEnAttente().length + suppressions.length ? ` (${demandesEnAttente().length + suppressions.length})` : ""}`],
       ["relances", `Relances${nbRelances() ? ` (${nbRelances()})` : ""}`], ["paiements", "Paiements"], ["commandes", `Commandes${commandesATraiter() ? ` (${commandesATraiter()})` : ""}`]], demandesEnAttente().length + nbRelances() + commandesATraiter()],
     ["contenus", "Contenus", [["contenus", `Contenus (${contenus.length})`], ["copies", `Copies VIP${copiesACorriger().length ? ` (${copiesACorriger().length})` : ""}`], ["blancs", "Concours blancs"], ["telechargements", "Téléchargements"]], copiesACorriger().length],
-    ["communication", "Communication", [["emails", "E-mails"], ["tiktok", "TikTok"], ["agent", "Agent"]], alertes.length],
+    ["communication", "Communication", [["emails", "E-mails"], ["facebook", "Facebook"], ["tiktok", "TikTok"], ["agent", "Agent"]], alertes.length],
     ["pilotage", "Pilotage", [["ventes", "Ventes"], ["stats", "Statistiques"], ["visites", "Visites du site"], ["journal", "Journal"]], 0]
   ];
   const groupeDe = o => GROUPES().find(g => g[2].some(t => t[0] === o)) || GROUPES()[0];
@@ -734,7 +737,7 @@
   // ou dès que la publication est reprogrammée ou annulée.
   const SOURCES_ALERTE = [
     ["tiktok", "publication TikTok en échec", "publications TikTok en échec", "tiktok"],
-    ["facebook", "publication Facebook en échec", "publications Facebook en échec", ""],
+    ["facebook", "publication Facebook en échec", "publications Facebook en échec", "facebook"],
     ["email", "e-mail non envoyé", "e-mails non envoyés", "emails"],
     ["tache", "tâche planifiée en échec", "tâches planifiées en échec", ""]
   ];
@@ -748,7 +751,7 @@
     }).join("");
     return `<h4 class="ad-pannes-titre">Envois automatiques en panne</h4>
       <ul class="ad-afaire-liste ad-pannes">${lignes}</ul>
-      <p class="ad-note">Une publication en échec ou manquée ne repart pas seule. Reprogrammez-la ou annulez-la (onglet TikTok), ou demandez-nous de la corriger.</p>`;
+      <p class="ad-note">Une publication en échec ou manquée ne repart pas seule. Reprogrammez-la ou annulez-la (onglets TikTok et Facebook), ou demandez-nous de la corriger.</p>`;
   }
   // Onglet Demandes : toutes les demandes d'activation, les plus récentes d'abord
   function panneauDemandes() {
@@ -809,7 +812,7 @@
   // Redessine la page (onglets compris) sans bouger la position de lecture
   const redessiner = () => { const y = scrollY; afficher(); scrollTo(0, y); };
   const PANNEAUX = { demandes: () => panneauDemandes(), direct: () => panneauDirect(), visites: () => panneauVisites(), abonnes: () => panneauAbonnes(), relances: () => panneauRelances(), commandes: () => panneauCommandes(),
-    contenus: () => panneauContenus(), copies: () => panneauCopies(), paiements: () => panneauPaiements(), stats: () => panneauStats(), ventes: () => panneauVentes(), agent: () => panneauAgent(), blancs: () => panneauBlancs(), telechargements: () => panneauTelechargements(), emails: () => panneauEmails(), tiktok: () => panneauTiktok(), journal: () => panneauJournal() };
+    contenus: () => panneauContenus(), copies: () => panneauCopies(), paiements: () => panneauPaiements(), stats: () => panneauStats(), ventes: () => panneauVentes(), agent: () => panneauAgent(), blancs: () => panneauBlancs(), telechargements: () => panneauTelechargements(), emails: () => panneauEmails(), tiktok: () => panneauTiktok(), facebook: () => panneauFacebook(), journal: () => panneauJournal() };
   const panneau = () => (PANNEAUX[onglet] || PANNEAUX.direct)();
 
   /* ---------- Visites du site public, actualisées toutes les 15 secondes ---------- */
@@ -1676,7 +1679,8 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     contenu_publie: "Contenu publié", contenu_retire: "Contenu retiré", contenu_modifie: "Contenu modifié", commande_ajoutee: "Commande enregistrée",
     commande_supprimee: "Commande supprimée", commande_payee: "Commande payée", commande_expediee: "Commande expédiée", commande_livree: "Commande livrée",
     commande_annulee: "Commande annulée", commande_nouvelle: "Commande remise en « nouvelle »", commande_modifiee: "Commande modifiée",
-    compte_deconnecte: "Abonné déconnecté de ses appareils", compte_supprime: "Compte supprimé", vip_ajoute: "Passage en VIP", vip_retire: "VIP retiré"
+    compte_deconnecte: "Abonné déconnecté de ses appareils", compte_supprime: "Compte supprimé", vip_ajoute: "Passage en VIP", vip_retire: "VIP retiré",
+    facebook_modifiee: "Publication Facebook modifiée", facebook_annulee: "Publication Facebook annulée"
   };
   function detailJournal(j) {
     const x = j.details || {};
@@ -1685,6 +1689,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (j.action.startsWith("commande")) return `${esc(x.client || "")}${x.montant != null ? ` · ${fcfa(x.montant)}` : ""}`;
     if (j.action === "compte_deconnecte") return esc(nomAbonne(j.cible));
     if (j.action === "compte_supprime") return esc(x.email || "");
+    if (j.action.startsWith("facebook_")) return `${esc(x.titre || "")}${x.avant ? ` · prévue le ${dateHeure(x.avant)}` : ""}${x.apres ? `, déplacée au ${dateHeure(x.apres)}` : ""}`;
     return "";
   }
   function panneauJournal() {
@@ -1794,6 +1799,108 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
       <section class="ad-bloc"><h3>Historique <span class="n">${passees.length}</span></h3>${passees.length ? tableau(passees, "Publications TikTok passées") : `<p class="ea-vide">Aucune publication TikTok pour le moment.</p>`}</section>`;
   }
   const redessinerTiktok = () => { const z = $("#adPanneau"); if (z && onglet === "tiktok") z.innerHTML = panneauTiktok(); };
+
+  /* ---------- Facebook : plan de publication de la page (table facebook_publications) ---------- */
+  // Les publications partent seules à leur heure (tâche planifiée toutes les cinq minutes). Ici, l'administrateur
+  // les relit, corrige le texte, change la date ou annule ; une publication en échec ou manquée se reprogramme.
+  // Chargées à l'ouverture de l'onglet seulement.
+  const STATUTS_FB = { programmee: ["Programmée", "avenir"], en_cours: ["Envoi en cours", "avenir"], publiee: ["Publiée", "actif"], erreur: ["Erreur", "partage"], manquee: ["Manquée", "partage"], annulee: ["Annulée", "attente"] };
+  let fbPubs = null, chargementFb = false, fbOuvert = null, fbHisto = 20;
+  async function chargerFacebook() {
+    if (chargementFb) return;
+    chargementFb = true;
+    const r = await client.from("facebook_publications").select("id, prevue_le, rubrique, concours, titre, message, lien, images, video, statut, fb_id, erreur, publiee_le").order("prevue_le", { ascending: true });
+    chargementFb = false;
+    fbPubs = r.error ? { erreur: messageErreur(r.error) } : r.data;
+    redessinerFacebook();
+  }
+  const redessinerFacebook = () => { const z = $("#adPanneau"); if (z && onglet === "facebook" && !occupe()) { const y = scrollY; z.innerHTML = panneauFacebook(); scrollTo(0, y); } };
+  const modifiableFb = p => ["programmee", "erreur", "manquee"].includes(p.statut);
+  function formFacebook(p) {
+    return `<form class="form ad-form" data-form="facebook" data-fbid="${p.id}" novalidate>
+        <div class="field full"><label for="fbMsg${p.id}">Texte de la publication</label><textarea id="fbMsg${p.id}" name="message" rows="9" maxlength="5000" required>${esc(p.message || "")}</textarea></div>
+        <div class="field"><label for="fbQuand${p.id}">Date et heure</label><input id="fbQuand${p.id}" name="quand" type="datetime-local" required value="${p.statut === "programmee" ? heureLocale(p.prevue_le) : ""}"><small class="ad-note">Heure de Côte d'Ivoire. Deux publications ne peuvent pas partir à la même minute.</small></div>
+        <p class="ea-msg full" role="alert"></p>
+        <div class="ad-actions full"><button class="btn btn-gold btn-sm" type="submit">${p.statut === "programmee" ? "Enregistrer" : "Reprogrammer"}</button><button class="btn btn-ghost btn-sm" type="button" data-action="fb-fermer">Fermer</button></div>
+      </form>`;
+  }
+  function ligneFacebook(p) {
+    const [lib, cl] = STATUTS_FB[p.statut] || [p.statut, "attente"];
+    const media = p.video ? "vidéo" : (p.images || []).length ? pluriel(p.images.length, "image") : p.lien ? "lien" : "texte seul";
+    const extrait = (p.message || "").replace(/\s+/g, " ").trim();
+    const ouvert = fbOuvert === p.id;
+    return `<article class="ad-ligne" data-fbid="${p.id}">
+        <div class="ad-ident">
+          <div class="ad-nom"><b>${esc(p.titre || "Sans titre")}</b><span class="ad-badge ad-${cl}">${lib}</span></div>
+          <small>${dateHeure(p.publiee_le || p.prevue_le)}${p.rubrique ? ` · ${esc(p.rubrique)}` : ""} · ${media}${p.fb_id ? ` · <a href="https://www.facebook.com/${esc(p.fb_id)}" target="_blank" rel="noopener">Voir sur Facebook</a>` : ""}</small>
+          <small class="ad-fb-extrait">${esc(extrait.slice(0, 160))}${extrait.length > 160 ? "…" : ""}</small>
+          ${p.erreur ? `<small class="ad-fb-erreur">${esc(String(p.erreur).slice(0, 300))}</small>` : ""}
+        </div>
+        ${modifiableFb(p) ? `<div class="ad-actions">
+          <button class="btn ${p.statut === "programmee" ? "btn-ghost" : "btn-gold"} btn-sm" type="button" data-action="fb-ouvrir">${p.statut === "programmee" ? "Modifier" : "Reprogrammer"}</button>
+          <button class="btn btn-ghost btn-sm ad-danger" type="button" data-action="fb-annuler">Annuler</button></div>` : ""}
+        <div class="ad-zone"${ouvert ? "" : " hidden"}>${ouvert ? formFacebook(p) : ""}</div>
+      </article>`;
+  }
+  function panneauFacebook() {
+    if (!fbPubs) { setTimeout(chargerFacebook, 0); return `<p class="ea-attente">Lecture du plan Facebook…</p>`; }
+    if (fbPubs.erreur) return `<p class="ea-vide">${esc(fbPubs.erreur)}</p><button class="btn btn-ghost btn-sm" type="button" data-action="fb-actualiser">Réessayer</button>`;
+    const avenir = fbPubs.filter(p => ["programmee", "en_cours"].includes(p.statut));
+    const reprendre = fbPubs.filter(p => ["erreur", "manquee"].includes(p.statut)).reverse();
+    const passees = fbPubs.filter(p => ["publiee", "annulee"].includes(p.statut)).sort((x, y) => new Date(y.publiee_le || y.prevue_le) - new Date(x.publiee_le || x.prevue_le));
+    const il30 = Date.now() - 30 * 864e5, publiees30 = passees.filter(p => p.statut === "publiee" && new Date(p.publiee_le || p.prevue_le) >= il30).length;
+    const dernier = avenir.length ? avenir[avenir.length - 1].prevue_le : null;
+    return `<div class="ad-direct-tete"><p class="ad-direct-etat">Les publications partent seules à leur heure, vérifiées toutes les cinq minutes.</p>
+        <button class="btn btn-ghost btn-sm" type="button" data-action="fb-actualiser">Actualiser</button></div>
+      <div class="ad-stats ad-stats-3">
+        <div><b>${avenir.length}</b><span>À venir${dernier ? `, jusqu'au ${dateFr(String(dernier).slice(0, 10))}` : ""}</span></div>
+        <div><b>${publiees30}</b><span>Publiées ces 30 derniers jours</span></div>
+        <div><b>${reprendre.length}</b><span>En échec ou manquées</span></div>
+      </div>
+      ${reprendre.length ? `<section class="ad-bloc"><h3>À reprendre <span class="n">${reprendre.length}</span></h3>
+        <p class="ad-note">Ces publications ne sont pas parties. Reprogrammez-les à une nouvelle date, ou annulez-les.</p>
+        <div class="ad-liste">${reprendre.map(ligneFacebook).join("")}</div></section>` : ""}
+      <section class="ad-bloc"><h3>À venir <span class="n">${avenir.length}</span></h3>
+        ${avenir.length ? `<div class="ad-liste">${avenir.map(ligneFacebook).join("")}</div>` : `<p class="ea-vide">Aucune publication Facebook programmée. Le plan est à prolonger.</p>`}
+        <p class="ad-note">Les nouvelles publications sont préparées avec nous, puis ajoutées au plan après votre accord. Une modification ou une annulation est inscrite au journal.</p></section>
+      <section class="ad-bloc"><h3>Historique <span class="n">${passees.length}</span></h3>
+        ${passees.length ? `<div class="ad-liste">${passees.slice(0, fbHisto).map(ligneFacebook).join("")}</div>
+          ${passees.length > fbHisto ? `<div class="ad-plus"><button class="btn btn-ghost btn-sm" type="button" data-action="fb-histo">Afficher 20 de plus</button></div>` : ""}` : `<p class="ea-vide">Aucune publication passée.</p>`}</section>`;
+  }
+  async function actionFacebook(act, b) {
+    if (act === "fb-actualiser") { fbPubs = null; fbOuvert = null; const z = $("#adPanneau"); if (z) z.innerHTML = panneauFacebook(); return; }
+    if (act === "fb-histo") { fbHisto += 20; redessinerFacebook(); return; }
+    if (act === "fb-fermer") { fbOuvert = null; const z = b.closest(".ad-zone"); if (z) { z.hidden = true; z.innerHTML = ""; } return; }
+    const id = Number(b.closest("[data-fbid]").dataset.fbid), p = (fbPubs || []).find(x => x.id === id);
+    if (!p) return;
+    if (act === "fb-ouvrir") {
+      fbOuvert = id;
+      $$(".ad-zone", $("#adPanneau")).forEach(z => { if (z.closest("[data-fbid]")) { z.hidden = true; z.innerHTML = ""; } });
+      const z = $(".ad-zone", b.closest(".ad-ligne")); z.innerHTML = formFacebook(p); z.hidden = false;
+      const t = $("textarea", z); if (t) t.focus();
+      return;
+    }
+    if (act === "fb-annuler") {
+      if (!confirm(`Annuler la publication « ${p.titre || "sans titre"} » prévue le ${dateHeure(p.prevue_le)} ? Elle ne partira pas.`)) return;
+      b.disabled = true;
+      const { error } = await client.rpc("admin_facebook_annuler", { p_id: id });
+      if (error) { b.disabled = false; toast(messageErreur(error)); return; }
+      fbOuvert = null; fbPubs = null; await chargerFacebook(); toast("Publication annulée."); chargerAbonnes().then(() => { const m = $(".ad-afaire"); if (m) m.outerHTML = aFaireHTML(); }).catch(() => {});
+    }
+  }
+  async function soumettreFacebook(f, msg, bouton) {
+    const id = Number(f.dataset.fbid), message = f.elements.message.value.trim(), quand = f.elements.quand.value;
+    if (!message) { msg.textContent = "Le texte est vide."; return; }
+    if (!quand) { msg.textContent = "Choisissez la date et l'heure."; return; }
+    const date = new Date(quand);
+    if (isNaN(date) || date.getTime() < Date.now() + 5 * 60 * 1000) { msg.textContent = "Choisissez une date et une heure à venir (au moins cinq minutes)."; return; }
+    bouton.disabled = true;
+    const { error } = await client.rpc("admin_facebook_modifier", { p_id: id, p_message: message, p_prevue_le: date.toISOString() });
+    bouton.disabled = false;
+    if (error) { msg.textContent = messageErreur(error); return; }
+    fbOuvert = null; fbPubs = null; await chargerFacebook(); toast("Publication enregistrée.");
+    chargerAbonnes().then(() => { const m = $(".ad-afaire"); if (m) m.outerHTML = aFaireHTML(); }).catch(() => {});
+  }
   async function actionTiktok(act, b) {
     const id = Number(b.dataset.ttid), p = tiktokPubs.find(x => x.id === id);
     if (act === "tiktok-actualiser") { tiktok = null; await chargerTiktok(); redessinerTiktok(); return; }
@@ -2104,11 +2211,13 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
       return;
     }
     if (b.dataset.filtre) { filtre = b.dataset.filtre; $("#adPanneau").innerHTML = panneauAbonnes(); return; }
-    if (b.dataset.filtrec) { filtreC = b.dataset.filtrec; $("#adZoneC").innerHTML = zoneContenus(); return; }
+    if (b.dataset.filtrec) { filtreC = b.dataset.filtrec; limiteC = PAS_C; $("#adZoneC").innerHTML = zoneContenus(); return; }
     if (b.dataset.filtrev) { filtreV = b.dataset.filtrev; $("#adPanneau").innerHTML = panneauVisites(); return; }
     if (b.dataset.periodev) { periodeVentes = Number(b.dataset.periodev); entonnoir = null; $("#adPanneau").innerHTML = panneauVentes(); return; }
     const act = b.dataset.action;
     if (act && act.startsWith("tiktok-")) { await actionTiktok(act, b); return; }
+    if (act && act.startsWith("fb-")) { await actionFacebook(act, b); return; }
+    if (act === "contenus-plus" || act === "contenus-tout") { limiteC = act === "contenus-tout" ? Infinity : limiteC + PAS_C; $("#adListeC").innerHTML = listeContenus(); return; }
     if (act === "suppression-executer") {
       const uid = b.dataset.uid, a = abonnes.find(y => y.user_id === uid);
       if (!confirm(`Supprimer définitivement le compte${a ? ` de ${a.prenom} ${a.nom}` : ""}, à sa demande ?\n\nLe compte, le profil, les lectures, la progression et les copies du mois sont effacés. Les paiements sont gardés pour la comptabilité, sans nom. Cette action est irréversible.`)) return;
@@ -2427,7 +2536,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (e.target.form && e.target.form.id === "adCommande" && e.target.name !== "montant") { majTotalCommande(e.target.form, e.target); return; }
     if (e.target.form && e.target.form.id === "adCommande" && e.target.name === "montant") { e.target.dataset.manuel = "1"; return; }
     if (e.target.id === "adRechercheT") { rechercheT = e.target.value; $("#adTablesT").innerHTML = tablesTelechargements(); return; }
-    if (e.target.id === "adRechercheC") { rechercheC = e.target.value; $("#adListeC").innerHTML = listeContenus(); return; }
+    if (e.target.id === "adRechercheC") { rechercheC = e.target.value; limiteC = PAS_C; $("#adListeC").innerHTML = listeContenus(); return; }
     if (e.target.id === "adRecherche") {
       recherche = e.target.value;
       const pos = e.target.selectionStart;
@@ -2438,6 +2547,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     }
   });
   racine.addEventListener("change", async e => {
+    if (e.target.id === "adMatiereC") { matiereC = e.target.value; limiteC = PAS_C; $("#adListeC").innerHTML = listeContenus(); return; }
     if (e.target.dataset.ebchoix) {
       choixEb[e.target.dataset.ebchoix] = e.target.value;
       const f = e.target.closest("form");
@@ -2472,6 +2582,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     msg.textContent = "";
 
     if (f.dataset.form === "tiktok") { await soumettreTiktok(f, msg, bouton); return; }
+    if (f.dataset.form === "facebook") { await soumettreFacebook(f, msg, bouton); return; }
     if (f.dataset.form === "eb-choix") { await telechargerEpreuveB(Number(choixEb.id), bouton, choixEb.format === "word" ? "word" : "pdf"); return; }
     if (f.dataset.form === "mfa") {
       const code = v("code").replace(/\D/g, "");
