@@ -37,6 +37,7 @@
   let telechargements = [], pagesLues = [], limitesTele = null, rechercheT = "";
   let visites = [], visitesJours = [], provenances = [], retombeesFb = [], prospects = [], temoignages = [], calendrier = [], filtreV = "tous", minuterieVisites = null; // onglet Visites (site public)
   let emailsReglages = null, emailsEnvoyes = [], etatBrevo = null;
+  let alertes = []; // pannes des envois automatiques des 7 derniers jours (fonction admin_alertes de la base)
   let essai = null; // essai gratuit : réglage et compteurs (fonction admin_essai de la base)
   let entonnoir = null, periodeVentes = 30, chargementVentes = false; // onglet Ventes (admin_entonnoir, chargé à l'ouverture)
   let deuxEtapes = true; // validation en deux étapes activée pour ce compte
@@ -200,15 +201,55 @@
     }
     racine.removeAttribute("aria-busy");
   }
+  // Chargement en deux parties. La partie légère (abonnés, paiements, demandes, alertes) est relue par le suivi
+  // en direct ; la partie lourde (contenus, lectures, statistiques, e-mails, agent…) seulement à l'ouverture,
+  // après une action de l'administrateur, et au plus une fois tous les quarts d'heure : le trafic de la base
+  // (offre gratuite, 5 Go par mois) n'est plus consommé toutes les 30 secondes.
+  const DELAI_COMPLET = 15 * 60 * 1000;
+  let derniereMajComplete = 0;
   async function toutCharger() {
-    const [a, p, c, ap, act, cmd, nt, lec, ann, jr, bil, ar, ac, ae, tl, pl, lt, er, ee, cb, eb, vi, vj, da, pv, fr, pr, pvip, cv] = await Promise.all([
+    await Promise.all([chargerAbonnes(), chargerReste()]);
+  }
+  async function chargerAbonnes() {
+    const [a, p, ap, act, cmd, nt, da, pvip, cv, al] = await Promise.all([
       client.rpc("admin_liste_abonnes"),
       client.rpc("admin_paiements"),
-      client.from("contenus").select("*").order("publie_le", { ascending: false }),
       client.rpc("admin_appareils"),
       client.rpc("admin_activite"),
       client.from("commandes").select("*").order("cree_le", { ascending: false }),
       client.from("notes_abonnes").select("user_id, note"),
+      client.from("demandes_activation").select("*").order("cree_le", { ascending: false }).limit(500),
+      client.rpc("admin_periodes_vip"),
+      client.from("copies_vip").select("*").order("cree_le", { ascending: false }).limit(300),
+      client.rpc("admin_alertes", { p_jours: 7 })
+    ]);
+    const err = a.error || p.error;
+    if (err) throw err;
+    abonnes = a.data;
+    try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
+    try { const r = await client.from("demandes_suppression").select("id, user_id, cree_le, motif").eq("statut", "en_attente").order("cree_le"); suppressions = r.error ? [] : r.data; } catch (e) { suppressions = []; }
+    // Périodes VIP (admin_periodes_vip) : marque vip sur chaque paiement
+    const vips = new Set((pvip.data || []).map(x => x.id));
+    paiements = p.data.map(x => Object.assign(x, { vip: vips.has(x.id) }));
+    copies = cv.data || [];
+    // Outils ajoutés en octobre 2026 : tables absentes ou vides, la page fonctionne quand même
+    commandes = cmd.data || []; notes = new Map((nt.data || []).map(x => [x.user_id, x.note]));
+    demandes = da.data || [];
+    // Pannes des envois automatiques (TikTok, Facebook, e-mails, tâches planifiées) : fonction ajoutée en décembre 2026
+    alertes = al.error ? [] : (al.data || []);
+    // Appareils utilisés ces 7 derniers jours (un compte ne s'utilise que sur un appareil à la fois)
+    const appareils = new Map((ap.data || []).map(x => [x.user_id, Number(x.appareils_7j)]));
+    // Dernier passage sur l'espace abonnés, dernière connexion et suspension en cours
+    const activite = new Map((act.data || []).map(x => [x.user_id, x]));
+    abonnes.forEach(x => {
+      const v = activite.get(x.user_id) || {};
+      Object.assign(x, { appareils: appareils.get(x.user_id) || 0, vu_le: v.vu_le || null, derniere_connexion: v.derniere_connexion || null, suspendu_depuis: v.suspendu_depuis || null });
+    });
+    derniereMaj = new Date(); majEnAttente = false;
+  }
+  async function chargerReste() {
+    const [c, lec, ann, jr, bil, ar, ac, ae, tl, pl, lt, er, ee, cb, eb, vi, vj, pv, fr, pr] = await Promise.all([
+      client.from("contenus").select("*").order("publie_le", { ascending: false }),
       client.from("lectures").select("user_id, contenu_id, ouvert_le").gte("ouvert_le", new Date(Date.now() - 90 * 864e5).toISOString()).order("ouvert_le", { ascending: false }).limit(5000),
       client.from("annonces").select("*").order("cree_le", { ascending: false }),
       client.from("journal_admin").select("*").order("quand", { ascending: false }).limit(300),
@@ -226,23 +267,11 @@
       client.from("epreuves_blanches").select("id, concours, serie, ordre, epreuve, titre, nature, duree_minutes, publie").order("serie").order("ordre"),
       client.rpc("admin_visites", { p_heures: 48 }),
       client.rpc("admin_visites_jours", { p_jours: 30 }),
-      client.from("demandes_activation").select("*").order("cree_le", { ascending: false }).limit(500),
       client.rpc("admin_provenances", { p_jours: 30 }), client.rpc("admin_facebook_retombees", { p_jours: 90 }),
-      client.from("prospects").select("id, cree_le, prenom, email, whatsapp, concours, fiche, source, resultat, accepte_offres, email_envoye, desinscrit_le").order("cree_le", { ascending: false }).limit(500),
-      client.rpc("admin_periodes_vip"),
-      client.from("copies_vip").select("*").order("cree_le", { ascending: false }).limit(300)
+      client.from("prospects").select("id, cree_le, prenom, email, whatsapp, concours, fiche, source, resultat, accepte_offres, email_envoye, desinscrit_le").order("cree_le", { ascending: false }).limit(500)
     ]);
-    const err = a.error || p.error || c.error;
-    if (err) throw err;
-    abonnes = a.data; contenus = c.data;
-    try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
-    try { const r = await client.from("demandes_suppression").select("id, user_id, cree_le, motif").eq("statut", "en_attente").order("cree_le"); suppressions = r.error ? [] : r.data; } catch (e) { suppressions = []; }
-    // Périodes VIP (admin_periodes_vip) : marque vip sur chaque paiement
-    const vips = new Set((pvip.data || []).map(x => x.id));
-    paiements = p.data.map(x => Object.assign(x, { vip: vips.has(x.id) }));
-    copies = cv.data || [];
-    // Outils ajoutés en octobre 2026 : tables absentes ou vides, la page fonctionne quand même
-    commandes = cmd.data || []; notes = new Map((nt.data || []).map(x => [x.user_id, x.note]));
+    if (c.error) throw c.error;
+    contenus = c.data;
     lectures = lec.data || []; annonces = ann.data || []; journal = jr.data || [];
     lireBilan(bil);
     emailsReglages = er.data || null; emailsEnvoyes = ee.data || [];
@@ -253,18 +282,9 @@
     try { const es = await client.rpc("admin_essai"); essai = (es.data || [])[0] || null; } catch (e) { essai = null; }
     try { const cal = await client.from("calendrier_concours").select("*").order("debut", { ascending: false }).limit(300); calendrier = cal.data || []; } catch (e) { calendrier = []; }
     try { const tg = await client.from("temoignages_admis").select("*").order("cree_le", { ascending: false }).limit(200); temoignages = tg.data || []; } catch (e) { temoignages = []; }
-    demandes = da.data || [];
     telechargements = tl.data || []; pagesLues = pl.data || []; limitesTele = (lt.data || [])[0] || null;
     agentReglages = ar.data || null; agentConsignes = new Map((ac.data || []).map(x => [x.cle, x])); agentEchanges = ae.data || [];
-    // Appareils utilisés ces 7 derniers jours (un compte ne s'utilise que sur un appareil à la fois)
-    const appareils = new Map((ap.data || []).map(x => [x.user_id, Number(x.appareils_7j)]));
-    // Dernier passage sur l'espace abonnés, dernière connexion et suspension en cours
-    const activite = new Map((act.data || []).map(x => [x.user_id, x]));
-    abonnes.forEach(x => {
-      const v = activite.get(x.user_id) || {};
-      Object.assign(x, { appareils: appareils.get(x.user_id) || 0, vu_le: v.vu_le || null, derniere_connexion: v.derniere_connexion || null, suspendu_depuis: v.suspendu_depuis || null });
-    });
-    derniereMaj = new Date(); majEnAttente = false;
+    derniereMajComplete = Date.now();
   }
 
   /* ---------- Validation en deux étapes : activation et clés de secours ---------- */
@@ -654,7 +674,7 @@
     ["abonnes", "Abonnés", [["direct", "En direct"], ["abonnes", `Abonnés (${abonnes.length})`], ["demandes", `Demandes${demandesEnAttente().length + suppressions.length ? ` (${demandesEnAttente().length + suppressions.length})` : ""}`],
       ["relances", `Relances${nbRelances() ? ` (${nbRelances()})` : ""}`], ["paiements", "Paiements"], ["commandes", `Commandes${commandesATraiter() ? ` (${commandesATraiter()})` : ""}`]], demandesEnAttente().length + nbRelances() + commandesATraiter()],
     ["contenus", "Contenus", [["contenus", `Contenus (${contenus.length})`], ["copies", `Copies VIP${copiesACorriger().length ? ` (${copiesACorriger().length})` : ""}`], ["blancs", "Concours blancs"], ["telechargements", "Téléchargements"]], copiesACorriger().length],
-    ["communication", "Communication", [["emails", "E-mails"], ["tiktok", "TikTok"], ["agent", "Agent"]], 0],
+    ["communication", "Communication", [["emails", "E-mails"], ["tiktok", "TikTok"], ["agent", "Agent"]], alertes.length],
     ["pilotage", "Pilotage", [["ventes", "Ventes"], ["stats", "Statistiques"], ["visites", "Visites du site"], ["journal", "Journal"]], 0]
   ];
   const groupeDe = o => GROUPES().find(g => g[2].some(t => t[0] === o)) || GROUPES()[0];
@@ -698,14 +718,37 @@
       [cmd, cmd > 1 ? `${cmd} commandes d'ouvrages à traiter` : "1 commande d'ouvrages à traiter", "commandes"],
       [copiesACorriger().length, copiesACorriger().length > 1 ? `${copiesACorriger().length} copies VIP à corriger` : "1 copie VIP à corriger", "copies"]
     ].filter(x => x[0]);
-    const total = att.length + rappels.length;
+    const pannes = blocAlertes();
+    const total = att.length + rappels.length + (pannes ? 1 : 0);
     return `<details class="ad-afaire"${total || retourAFaire ? " open" : ""}>
-        <summary><h3>À faire aujourd'hui</h3><span class="n">${total ? `${att.length + rappels.reduce((n, x) => n + x[0], 0)}` : "0"}</span></summary>
+        <summary><h3>À faire aujourd'hui</h3><span class="n">${total ? `${att.length + rappels.reduce((n, x) => n + x[0], 0) + alertes.length}` : "0"}</span></summary>
         ${retourAFaire ? `<div class="ad-direct-retour">${retourAFaire}<button class="btn btn-ghost btn-sm" type="button" data-action="masquer-retour">Masquer</button></div>` : ""}
+        ${pannes}
         ${att.length ? `<h4>${att.length > 1 ? `${att.length} demandes d'activation à vérifier` : "1 demande d'activation à vérifier"}</h4><div class="ad-liste">${att.map(ligneDemande).join("")}</div>` : ""}
         ${rappels.length ? `<ul class="ad-afaire-liste">${rappels.map(([, t, o]) => `<li><span>${t}</span><button class="btn btn-ghost btn-sm" type="button" data-aller="${o}">Voir</button></li>`).join("")}</ul>` : ""}
         ${total ? "" : `<p class="ea-vide">Rien d'urgent. Tout est à jour.</p>`}
       </details>`;
+  }
+  // Pannes des envois automatiques, en tête de « À faire aujourd'hui » : une ligne par service, avec le détail
+  // de chaque échec (date, titre, message d'erreur). Une alerte disparaît d'elle-même au bout de 7 jours,
+  // ou dès que la publication est reprogrammée ou annulée.
+  const SOURCES_ALERTE = [
+    ["tiktok", "publication TikTok en échec", "publications TikTok en échec", "tiktok"],
+    ["facebook", "publication Facebook en échec", "publications Facebook en échec", ""],
+    ["email", "e-mail non envoyé", "e-mails non envoyés", "emails"],
+    ["tache", "tâche planifiée en échec", "tâches planifiées en échec", ""]
+  ];
+  function blocAlertes() {
+    if (!alertes.length) return "";
+    const lignes = SOURCES_ALERTE.map(([src, un, plusieurs, ong]) => {
+      const l = alertes.filter(x => x.source === src);
+      if (!l.length) return "";
+      return `<li class="ad-panne"><span><b>${l.length > 1 ? `${l.length} ${plusieurs}` : `1 ${un}`}</b> ces 7 derniers jours</span>${ong ? `<button class="btn btn-ghost btn-sm" type="button" data-aller="${ong}">Voir</button>` : ""}
+          <details><summary>Détail</summary><ul>${l.map(x => `<li>${dateHeure(x.quand)}${x.titre ? ` · ${esc(x.titre)}` : ""}<small>${esc(x.erreur || "Sans message d'erreur")}</small></li>`).join("")}</ul></details></li>`;
+    }).join("");
+    return `<h4 class="ad-pannes-titre">Envois automatiques en panne</h4>
+      <ul class="ad-afaire-liste ad-pannes">${lignes}</ul>
+      <p class="ad-note">Une publication en échec ou manquée ne repart pas seule. Reprogrammez-la ou annulez-la (onglet TikTok), ou demandez-nous de la corriger.</p>`;
   }
   // Onglet Demandes : toutes les demandes d'activation, les plus récentes d'abord
   function panneauDemandes() {
@@ -1994,7 +2037,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
   async function actualiserEnDirect() {
     if (!moi || document.hidden) return;
     if (occupe()) { majEnAttente = true; majIndicateur(); return; }
-    try { await toutCharger(); } catch (e) { return; }
+    try { await (Date.now() - derniereMajComplete > DELAI_COMPLET ? toutCharger() : chargerAbonnes()); } catch (e) { return; }
     const y = scrollY;
     afficher();
     scrollTo(0, y);
