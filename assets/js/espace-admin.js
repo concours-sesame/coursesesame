@@ -37,6 +37,7 @@
   let telechargements = [], pagesLues = [], limitesTele = null, rechercheT = "";
   let visites = [], visitesJours = [], provenances = [], retombeesFb = [], prospects = [], temoignages = [], calendrier = [], filtreV = "tous", minuterieVisites = null; // onglet Visites (site public)
   let emailsReglages = null, emailsEnvoyes = [], etatBrevo = null;
+  let capacite = null, sauvegardes = []; // onglet Capacité : place occupée (admin_capacite) et sauvegardes hors de Supabase
   let alertes = []; // pannes des envois automatiques des 7 derniers jours (fonction admin_alertes de la base)
   let essai = null; // essai gratuit : réglage et compteurs (fonction admin_essai de la base)
   let entonnoir = null, periodeVentes = 30, chargementVentes = false; // onglet Ventes (admin_entonnoir, chargé à l'ouverture)
@@ -214,7 +215,7 @@
     await Promise.all([chargerAbonnes(), chargerReste()]);
   }
   async function chargerAbonnes() {
-    const [a, p, ap, act, cmd, nt, da, pvip, cv, al] = await Promise.all([
+    const [a, p, ap, act, cmd, nt, da, pvip, cv, al, sv] = await Promise.all([
       client.rpc("admin_liste_abonnes"),
       client.rpc("admin_paiements"),
       client.rpc("admin_appareils"),
@@ -224,7 +225,8 @@
       client.from("demandes_activation").select("*").order("cree_le", { ascending: false }).limit(500),
       client.rpc("admin_periodes_vip"),
       client.from("copies_vip").select("*").order("cree_le", { ascending: false }).limit(300),
-      client.rpc("admin_alertes", { p_jours: 7 })
+      client.rpc("admin_alertes", { p_jours: 7 }),
+      client.from("sauvegardes").select("*").order("faite_le", { ascending: false }).limit(12)
     ]);
     const err = a.error || p.error;
     if (err) throw err;
@@ -240,6 +242,7 @@
     demandes = da.data || [];
     // Pannes des envois automatiques (TikTok, Facebook, e-mails, tâches planifiées) : fonction ajoutée en décembre 2026
     alertes = al.error ? [] : (al.data || []);
+    sauvegardes = sv.error ? [] : (sv.data || []);
     // Appareils utilisés ces 7 derniers jours (un compte ne s'utilise que sur un appareil à la fois)
     const appareils = new Map((ap.data || []).map(x => [x.user_id, Number(x.appareils_7j)]));
     // Dernier passage sur l'espace abonnés, dernière connexion et suspension en cours
@@ -251,7 +254,7 @@
     derniereMaj = new Date(); majEnAttente = false;
   }
   async function chargerReste() {
-    const [c, lec, ann, jr, bil, ar, ac, ae, tl, pl, lt, er, ee, cb, eb, vi, vj, pv, fr, pr] = await Promise.all([
+    const [c, lec, ann, jr, bil, ar, ac, ae, tl, pl, lt, er, ee, cb, eb, vi, vj, pv, fr, pr, cap] = await Promise.all([
       client.from("contenus").select("*").order("publie_le", { ascending: false }),
       client.from("lectures").select("user_id, contenu_id, ouvert_le").gte("ouvert_le", new Date(Date.now() - 90 * 864e5).toISOString()).order("ouvert_le", { ascending: false }).limit(5000),
       client.from("annonces").select("*").order("cree_le", { ascending: false }),
@@ -271,7 +274,8 @@
       client.rpc("admin_visites", { p_heures: 48 }),
       client.rpc("admin_visites_jours", { p_jours: 30 }),
       client.rpc("admin_provenances", { p_jours: 30 }), client.rpc("admin_facebook_retombees", { p_jours: 90 }),
-      client.from("prospects").select("id, cree_le, prenom, email, whatsapp, concours, fiche, source, resultat, accepte_offres, email_envoye, desinscrit_le").order("cree_le", { ascending: false }).limit(500)
+      client.from("prospects").select("id, cree_le, prenom, email, whatsapp, concours, fiche, source, resultat, accepte_offres, email_envoye, desinscrit_le").order("cree_le", { ascending: false }).limit(500),
+      client.rpc("admin_capacite")
     ]);
     if (c.error) throw c.error;
     contenus = c.data;
@@ -287,6 +291,7 @@
     try { const tg = await client.from("temoignages_admis").select("*").order("cree_le", { ascending: false }).limit(200); temoignages = tg.data || []; } catch (e) { temoignages = []; }
     telechargements = tl.data || []; pagesLues = pl.data || []; limitesTele = (lt.data || [])[0] || null;
     agentReglages = ar.data || null; agentConsignes = new Map((ac.data || []).map(x => [x.cle, x])); agentEchanges = ae.data || [];
+    capacite = cap.error ? null : cap.data;
     derniereMajComplete = Date.now();
   }
 
@@ -678,7 +683,7 @@
       ["relances", `Relances${nbRelances() ? ` (${nbRelances()})` : ""}`], ["paiements", "Paiements"], ["commandes", `Commandes${commandesATraiter() ? ` (${commandesATraiter()})` : ""}`]], demandesEnAttente().length + nbRelances() + commandesATraiter()],
     ["contenus", "Contenus", [["contenus", `Contenus (${contenus.length})`], ["copies", `Copies VIP${copiesACorriger().length ? ` (${copiesACorriger().length})` : ""}`], ["blancs", "Concours blancs"], ["telechargements", "Téléchargements"]], copiesACorriger().length],
     ["communication", "Communication", [["emails", "E-mails"], ["facebook", "Facebook"], ["tiktok", "TikTok"], ["agent", "Agent"]], alertes.length],
-    ["pilotage", "Pilotage", [["ventes", "Ventes"], ["stats", "Statistiques"], ["visites", "Visites du site"], ["journal", "Journal"]], 0]
+    ["pilotage", "Pilotage", [["ventes", "Ventes"], ["stats", "Statistiques"], ["visites", "Visites du site"], ["capacite", "Capacité et sauvegardes"], ["journal", "Journal"]], alertesPilotage().length]
   ];
   const groupeDe = o => GROUPES().find(g => g[2].some(t => t[0] === o)) || GROUPES()[0];
   function ongletsHTML() {
@@ -719,7 +724,8 @@
       [inactifs.length, inactifs.length > 1 ? `${inactifs.length} abonnés payants ne sont pas passés depuis ${JOURS_INACTIF} jours ou plus` : `1 abonné payant n'est pas passé depuis ${JOURS_INACTIF} jours ou plus`, "relances"],
       [nouveaux.length, nouveaux.length > 1 ? `${nouveaux.length} comptes créés depuis 48 heures, sans demande d'activation` : "1 compte créé depuis 48 heures, sans demande d'activation", "abonnes:attente"],
       [cmd, cmd > 1 ? `${cmd} commandes d'ouvrages à traiter` : "1 commande d'ouvrages à traiter", "commandes"],
-      [copiesACorriger().length, copiesACorriger().length > 1 ? `${copiesACorriger().length} copies VIP à corriger` : "1 copie VIP à corriger", "copies"]
+      [copiesACorriger().length, copiesACorriger().length > 1 ? `${copiesACorriger().length} copies VIP à corriger` : "1 copie VIP à corriger", "copies"],
+      ...alertesPilotage().map(t => [1, t, "capacite"])
     ].filter(x => x[0]);
     const pannes = blocAlertes();
     const total = att.length + rappels.length + (pannes ? 1 : 0);
@@ -812,7 +818,7 @@
   // Redessine la page (onglets compris) sans bouger la position de lecture
   const redessiner = () => { const y = scrollY; afficher(); scrollTo(0, y); };
   const PANNEAUX = { demandes: () => panneauDemandes(), direct: () => panneauDirect(), visites: () => panneauVisites(), abonnes: () => panneauAbonnes(), relances: () => panneauRelances(), commandes: () => panneauCommandes(),
-    contenus: () => panneauContenus(), copies: () => panneauCopies(), paiements: () => panneauPaiements(), stats: () => panneauStats(), ventes: () => panneauVentes(), agent: () => panneauAgent(), blancs: () => panneauBlancs(), telechargements: () => panneauTelechargements(), emails: () => panneauEmails(), tiktok: () => panneauTiktok(), facebook: () => panneauFacebook(), journal: () => panneauJournal() };
+    contenus: () => panneauContenus(), copies: () => panneauCopies(), paiements: () => panneauPaiements(), stats: () => panneauStats(), ventes: () => panneauVentes(), agent: () => panneauAgent(), blancs: () => panneauBlancs(), telechargements: () => panneauTelechargements(), emails: () => panneauEmails(), tiktok: () => panneauTiktok(), facebook: () => panneauFacebook(), capacite: () => panneauCapacite(), journal: () => panneauJournal() };
   const panneau = () => (PANNEAUX[onglet] || PANNEAUX.direct)();
 
   /* ---------- Visites du site public, actualisées toutes les 15 secondes ---------- */
@@ -1800,6 +1806,59 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
   }
   const redessinerTiktok = () => { const z = $("#adPanneau"); if (z && onglet === "tiktok") z.innerHTML = panneauTiktok(); };
 
+  /* ---------- Capacité de l'offre gratuite et sauvegardes hors de Supabase ---------- */
+  // Seuils d'alerte : 80 % de la place permise ; sauvegarde de plus de 9 jours (la tâche planifiée est hebdomadaire)
+  const SEUIL_CAPACITE = 80, JOURS_SAUVEGARDE = 9;
+  // Unités de 1 024, comme le tableau de bord de Supabase (1 Go = 1 024 Mo)
+  const octets = n => { n = Number(n) || 0; const k = 1024; return n >= k ** 3 ? `${(n / k ** 3).toFixed(2).replace(".", ",").replace(/,00$/, "")} Go` : n >= k * k ? `${Math.round(n / k / k)} Mo` : `${Math.max(1, Math.round(n / k))} Ko`; };
+  const partDe = (n, max) => (max ? Math.round(Number(n) * 100 / Number(max)) : 0);
+  const joursDepuis = t => Math.floor((Date.now() - new Date(t)) / 864e5);
+  function alertesPilotage() {
+    const l = [];
+    if (capacite) {
+      const ps = partDe(capacite.stockage, capacite.stockage_limite), pb = partDe(capacite.base, capacite.base_limite);
+      if (ps >= SEUIL_CAPACITE) l.push(`Stockage occupé à ${ps} % (${octets(capacite.stockage)} sur ${octets(capacite.stockage_limite)})`);
+      if (pb >= SEUIL_CAPACITE) l.push(`Base de données occupée à ${pb} % (${octets(capacite.base)} sur ${octets(capacite.base_limite)})`);
+    }
+    const s = sauvegardes[0];
+    if (!s) l.push("Aucune sauvegarde hors de Supabase n'est enregistrée");
+    else if (joursDepuis(s.faite_le) > JOURS_SAUVEGARDE) l.push(`Dernière sauvegarde hors de Supabase il y a ${joursDepuis(s.faite_le)} jours (le ${dateFr(String(s.faite_le).slice(0, 10))})`);
+    return l;
+  }
+  function jauge(titre, n, max) {
+    const p = partDe(n, max), cl = p >= 90 ? "rouge" : p >= SEUIL_CAPACITE ? "orange" : "vert";
+    return `<div class="ad-jauge ad-jauge-${cl}"><div class="ad-jauge-tete"><b>${titre}</b><span>${octets(n)} sur ${octets(max)} · <b>${p} %</b></span></div>
+        <div class="ad-jauge-barre" role="progressbar" aria-label="${titre}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><span style="width:${Math.min(100, p)}%"></span></div></div>`;
+  }
+  function panneauCapacite() {
+    const c = capacite, s = sauvegardes[0];
+    const retard = !s || joursDepuis(s.faite_le) > JOURS_SAUVEGARDE;
+    const blocSauvegardes = `<section class="ad-bloc"><h3>Sauvegardes hors de Supabase</h3>
+        ${s ? `<p class="${retard ? "ad-alerte" : "ad-note"}"><b>Dernière sauvegarde : le ${dateFr(String(s.faite_le).slice(0, 10))}</b>, il y a ${pluriel(joursDepuis(s.faite_le), "jour")}${s.drive ? ", déposée sur Google Drive" : ", non déposée sur Google Drive"}.${retard ? ` Au-delà de ${JOURS_SAUVEGARDE} jours, la sauvegarde hebdomadaire n'a sans doute pas tourné.` : ""}</p>`
+          : `<p class="ad-alerte"><b>Aucune sauvegarde enregistrée.</b></p>`}
+        ${sauvegardes.length ? `<div class="ad-tableau" role="region" aria-label="Sauvegardes" tabindex="0"><table><thead><tr><th>Date</th><th>Comptes</th><th>Contenus</th><th>Drive</th><th>Note</th></tr></thead>
+          <tbody>${sauvegardes.map(x => `<tr><td>${dateHeure(x.faite_le)}</td><td>${x.comptes ?? ""}</td><td>${x.contenus ?? ""}</td><td>${x.drive ? "Oui" : "Non"}</td><td>${esc(x.note || "")}</td></tr>`).join("")}</tbody></table></div>` : ""}
+        <p class="ad-note">Supabase garde ses propres sauvegardes dans le même projet : si le projet était perdu, elles le seraient aussi. La tâche planifiée « Sauvegarde hebdomadaire coursesesame » (claude.ai/code, le dimanche matin) dépose une copie dans le dossier Google Drive « Sauvegardes coursesesame (privé) » et s'inscrit ici. Elle a besoin des connecteurs Supabase et Google Drive, à ajouter dans les réglages de la tâche.</p></section>`;
+    if (!c) return `<div class="ad-direct-tete"><p class="ad-direct-etat">Capacité de l'offre gratuite de Supabase.</p><button class="btn btn-ghost btn-sm" type="button" data-action="capacite-actualiser">Actualiser</button></div>
+      <p class="ea-vide">Lecture de la place occupée impossible pour le moment.</p>${blocSauvegardes}`;
+    const liste = (l, f) => l.length ? `<div class="ad-tableau" role="region" tabindex="0"><table><tbody>${l.map(f).join("")}</tbody></table></div>` : `<p class="ea-vide">Aucun.</p>`;
+    const totalSans = (c.sans_contenu || []).reduce((t, x) => t + Number(x.octets), 0);
+    return `<div class="ad-direct-tete"><p class="ad-direct-etat">Capacité de l'offre gratuite de Supabase (${pluriel(c.fichiers, "fichier")}).</p><button class="btn btn-ghost btn-sm" type="button" data-action="capacite-actualiser">Actualiser</button></div>
+      <section class="ad-bloc">
+        ${jauge("Stockage des fichiers", c.stockage, c.stockage_limite)}
+        ${jauge("Base de données", c.base, c.base_limite)}
+        <p class="ad-note">Une alerte apparaît dans « À faire aujourd'hui » à ${SEUIL_CAPACITE} %. À 100 %, Supabase bloque les nouveaux dépôts de fichiers ou les écritures. Solutions : faire le ménage des fichiers inutiles, ou passer à l'offre Pro de Supabase (25 dollars par mois), qui offre bien plus de place.</p>
+      </section>
+      <section class="ad-bloc"><h3>Place par dossier</h3>
+        ${liste(c.dossiers || [], x => `<tr><td>${esc(x.dossier)}</td><td>${pluriel(x.n, "fichier")}</td><td><b>${octets(x.octets)}</b></td></tr>`)}</section>
+      <section class="ad-bloc"><h3>Les 10 fichiers les plus lourds</h3>
+        ${liste(c.gros || [], x => `<tr><td>${esc(x.nom)}</td><td><b>${octets(x.octets)}</b></td></tr>`)}</section>
+      <section class="ad-bloc"><h3>Documents sans contenu associé <span class="n">${(c.sans_contenu || []).length}</span></h3>
+        <p class="ad-note">Fichiers du dossier textes/ qu'aucun contenu de l'espace abonnés n'utilise : le plus souvent d'anciennes versions d'ouvrages remplacées depuis (${octets(totalSans)} en tout). Ils ne sont pas supprimés automatiquement : certains peuvent servir de pièces de travail. Demandez-nous le ménage si vous voulez libérer cette place. Les ${pluriel(c.sources ? c.sources.n : 0, "archive")} de sources des fiches (${octets(c.sources ? c.sources.octets : 0)}) sont gardées volontairement.</p>
+        <details><summary>Voir la liste</summary>${liste(c.sans_contenu || [], x => `<tr><td>${esc(x.nom)}</td><td>${dateFr(String(x.cree_le).slice(0, 10))}</td><td><b>${octets(x.octets)}</b></td></tr>`)}</details></section>
+      ${blocSauvegardes}`;
+  }
+
   /* ---------- Facebook : plan de publication de la page (table facebook_publications) ---------- */
   // Les publications partent seules à leur heure (tâche planifiée toutes les cinq minutes). Ici, l'administrateur
   // les relit, corrige le texte, change la date ou annule ; une publication en échec ou manquée se reprogramme.
@@ -2217,6 +2276,13 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     const act = b.dataset.action;
     if (act && act.startsWith("tiktok-")) { await actionTiktok(act, b); return; }
     if (act && act.startsWith("fb-")) { await actionFacebook(act, b); return; }
+    if (act === "capacite-actualiser") {
+      b.disabled = true;
+      const [cap, sv] = await Promise.all([client.rpc("admin_capacite"), client.from("sauvegardes").select("*").order("faite_le", { ascending: false }).limit(12)]);
+      if (cap.error) toast(messageErreur(cap.error)); else capacite = cap.data;
+      if (!sv.error) sauvegardes = sv.data || [];
+      redessiner(); return;
+    }
     if (act === "contenus-plus" || act === "contenus-tout") { limiteC = act === "contenus-tout" ? Infinity : limiteC + PAS_C; $("#adListeC").innerHTML = listeContenus(); return; }
     if (act === "suppression-executer") {
       const uid = b.dataset.uid, a = abonnes.find(y => y.user_id === uid);
