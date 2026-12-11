@@ -300,8 +300,9 @@ a.concours-card{text-decoration:none}
 .cs-actions{display:flex;flex-wrap:wrap;gap:8px}
 .cs-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
 .cs-note a{color:var(--navy);font-weight:600}
-.c-mini{aspect-ratio:3/4;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;overflow:hidden}
-.c-mini::after{content:"";flex:0 0 40%;margin-top:30%;background:var(--navy);border-block:2px solid var(--gold)}
+/* Vignette du panier : la couverture du catalogue, composée à 180 px puis réduite au tiers */
+.c-mini{position:relative;width:60px;aspect-ratio:1.414/1;overflow:hidden;border-radius:3px;box-shadow:0 0 0 1px var(--line)}
+.c-mini .cover{position:absolute;left:0;top:0;width:180px;transform:scale(.3333);transform-origin:0 0;border-radius:0}
 
 /* ---------- Méthodologie ---------- */
 .methodo-layout{display:grid;grid-template-columns:260px 1fr;gap:clamp(20px,4vw,40px);align-items:start}
@@ -470,7 +471,7 @@ body.has-cart-bar .wa-float{bottom:84px}
 .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.3rem;border-bottom:1px solid var(--line)}
 .drawer-head h3{font-family:var(--display);font-size:1.4rem;color:var(--navy)}
 .drawer-body{flex:1;overflow-y:auto;padding:.6rem 1.3rem}
-.c-item{display:grid;grid-template-columns:44px 1fr auto;gap:.9rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.c-item{display:grid;grid-template-columns:60px 1fr auto;gap:.9rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--line)}
 .c-item b{display:block;font-family:var(--display);font-size:1rem;line-height:1.25}
 .c-item small{color:var(--muted);font-size:.86rem}
 .c-item .c-price{font-weight:700;font-size:.95rem;margin-top:.1rem;display:block}
@@ -2448,7 +2449,7 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .accueil .paper,.essai{box-shadow:none}
 .wa-float{box-shadow:none;border:2px solid #fff}
 .ea-page{box-shadow:none;border:1px solid var(--line)}
-.c-mini{background:#fff;border-color:#E4DED0}.c-mini::after{background:#002C5F;border-block-color:#EAA726}
+
 .footer-social{margin-top:.8rem}.footer-social a{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold)}
 .drawer-note{margin:.2rem 0 .9rem;font-size:.88rem;line-height:1.45;color:var(--muted)}
 
@@ -2488,7 +2489,8 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .c-coord input::placeholder{color:var(--muted);font-size:.88rem}
 
 /* Le message de confirmation ne recouvre plus le titre du panier ouvert */
-body.panier-ouvert .toast{top:74px}
+body.panier-ouvert .toast{top:74px;translate:-50% 0;opacity:0;transition:opacity .25s;pointer-events:none}
+body.panier-ouvert .toast.show{opacity:1}
 
 /* Page ouvrage sur mobile : le prix et l'ajout au panier passent avant la description */
 @media (max-width:960px){
@@ -2501,3 +2503,7 @@ body.panier-ouvert .toast{top:74px}
   .product-info>.lead{order:5}
   .product-info>.specs{order:6}
 }
+
+/* Couvertures composées : corps réduit pour les titres longs, afin qu'ils ne soient jamais coupés */
+.cover-made.cover-long .cover-title{font-size:clamp(.9rem,6.6cqi,1.6rem)}
+.cover-made.cover-xlong .cover-title{font-size:clamp(.78rem,5.3cqi,1.3rem);-webkit-line-clamp:5;line-height:1.12}

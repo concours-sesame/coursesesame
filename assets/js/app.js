@@ -148,7 +148,7 @@
     $("#cartBody").innerHTML = n ? cart.map(i => {
       const o = OUVRAGES[i];
       const choix = o.papier ? `<label class="c-version"><span class="sr-only">Version de ${o.titre.replace(/"/g, "&quot;")}</span><select data-version-of="${i}"><option value="numerique"${estPapier(i) ? "" : " selected"}>Numérique, ${o.prix} FCFA</option><option value="papier"${estPapier(i) ? " selected" : ""}>Papier, ${o.papier} FCFA</option></select></label>` : "";
-      return `<div class="c-item"><span class="c-mini"></span><div><b>${o.titre}</b><small>${o.concours}${o.numerique ? ", version numérique" : ""}</small>${choix || `<span class="c-price">${o.prix} FCFA</span>`}</div><button class="c-remove" data-remove="${i}" aria-label="Retirer ${o.titre.replace(/"/g, "&quot;")}">${svg("i-x")}</button></div>`;
+      return `<div class="c-item"><span class="c-mini" aria-hidden="true">${coverHTML(o)}</span><div><b>${o.titre}</b><small>${o.concours}${o.numerique ? ", version numérique" : ""}</small>${choix || `<span class="c-price">${o.prix} FCFA</span>`}</div><button class="c-remove" data-remove="${i}" aria-label="Retirer ${o.titre.replace(/"/g, "&quot;")}">${svg("i-x")}</button></div>`;
     }).join("") : `<div class="c-empty"><b>Votre panier est vide</b>Ajoutez des ouvrages depuis le catalogue.</div>`;
     suggestions();
     const note = $("#cartNote");

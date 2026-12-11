@@ -53,7 +53,8 @@
       [/^Les Fiches d'Arrêts de (.+)$/i, "Fiches d'arrêts"],
       [/^Les (\d+ Cas Pratiques Corrigés) de la Magistrature$/i, "Magistrature"],
       [/^Le Droit Administratif en 125 Dissertations Corrigées, (Tome [IV]+)$/i, "125 dissertations · Droit administratif"],
-      [/^La (Logique)$/i, "Entraînement"]
+      [/^La (Logique)$/i, "Entraînement"],
+      [/^Les Annales INFJ, (.+?)(?:, Édition [\d-]+)?$/i, "Annales INFJ"]
     ];
     for (const [re, serie] of rules) {
       const m = t.match(re);
@@ -79,7 +80,9 @@
       return `<div class="cover cover-page"><img src="${src}-600.jpg" srcset="${src}-600.jpg ${w}w, ${src}.jpg ${Math.round(960 * w / 600)}w" sizes="(max-width:960px) 92vw, 460px" width="${w}" height="${h}" alt="Première page de l'ouvrage ${attr(o.titre)}" loading="lazy" decoding="async"></div>`;
     }
     const c = coverParts(o.titre);
-    return `<div class="cover cover-made cover-${coverHabillage(o)}">
+    // Les titres longs prennent un corps plus petit, pour être lus en entier sur la vignette
+    const long = c.sujet.length > 44 ? " cover-xlong" : c.sujet.length > 24 ? " cover-long" : "";
+    return `<div class="cover cover-made cover-${coverHabillage(o)}${long}">
       <div class="cover-top">${svg("logo", 'class="mark" aria-hidden="true"')}<span class="cb">Les Cours Sésame et SAJ</span></div>
       <div class="cover-band">${c.serie ? `<span class="cover-series">${c.serie.replace(/ · /g, ", ")}</span>` : ""}<span class="cover-title">${c.sujet}</span></div>
       <div class="cover-foot">${(o.concoursListe || o.concours).replace(/INFJ\s+/g, "").replace(/ · /g, ", ")}</div>
