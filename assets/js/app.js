@@ -45,9 +45,29 @@
     cart = saved.map(k => OUVRAGES.findIndex(o => keyOf(o) === k)).filter((i, at, all) => i > -1 && all.indexOf(i) === at);
     localStorage.removeItem("sesame-cart-v1");
   } catch (e) { cart = []; }
-  const saveCart = () => { try { localStorage.setItem(CART_KEY, JSON.stringify(cart.map(i => keyOf(OUVRAGES[i])))); } catch (e) {} };
+  // Version choisie pour les ouvrages vendus en numérique et en papier (par défaut, le numérique)
+  const VERSIONS_KEY = "sesame-cart-versions";
+  let versions = {};
+  try { versions = JSON.parse(localStorage.getItem(VERSIONS_KEY)) || {}; } catch (e) { versions = {}; }
+  const estPapier = i => !!OUVRAGES[i].papier && versions[keyOf(OUVRAGES[i])] === "papier";
+  const prixDe = i => estPapier(i) ? OUVRAGES[i].papier : OUVRAGES[i].prix;
+  // Ouvrage livré : papier choisi, ou ouvrage vendu sans version numérique
+  const livre = i => { const o = OUVRAGES[i]; return !o.numerique && (!o.papier || estPapier(i)); };
+  const versionTexte = i => { const o = OUVRAGES[i]; return o.numerique ? "version numérique" : o.papier ? (estPapier(i) ? "version papier" : "version numérique") : ""; };
+  function choisirVersion(i, v) {
+    const k = keyOf(OUVRAGES[i]);
+    if (v === "papier" && OUVRAGES[i].papier) versions[k] = "papier"; else delete versions[k];
+  }
+  const saveCart = () => {
+    try {
+      localStorage.setItem(CART_KEY, JSON.stringify(cart.map(i => keyOf(OUVRAGES[i]))));
+      const garder = new Set(cart.map(i => keyOf(OUVRAGES[i])));
+      Object.keys(versions).forEach(k => { if (!garder.has(k)) delete versions[k]; });
+      localStorage.setItem(VERSIONS_KEY, JSON.stringify(versions));
+    } catch (e) {}
+  };
   const totals = () => {
-    const t = packTotals(cart.map(i => OUVRAGES[i]));
+    const t = packTotals(cart.map(i => Object.assign({}, OUVRAGES[i], { prix: prixDe(i) })));
     return Object.assign(t, { promo: cart.length >= PROMO_MIN });
   };
 
@@ -81,18 +101,26 @@
         b.classList.toggle("in", inCart);
         b.innerHTML = inCart ? svg("i-check") + "Ajouté" : svg("i-plus") + "Panier";
       } else if (b.classList.contains("p-add")) {
-        // Bouton principal d'une page ouvrage (sur fond bleu)
-        b.classList.toggle("btn-gold", !inCart);
-        b.classList.toggle("btn-ghost", inCart);
-        b.innerHTML = inCart ? svg("i-check", IC) + "Dans le panier" : svg("i-plus", IC) + "Ajouter au panier";
+        // Boutons d'une page ouvrage (sur fond bleu) : un par version quand l'ouvrage existe aussi en papier
+        const idx = +b.dataset.add, papier = b.dataset.version === "papier";
+        const actif = inCart && (!OUVRAGES[idx].papier || estPapier(idx) === papier);
+        b.classList.toggle("btn-gold", !actif && !papier);
+        b.classList.toggle("btn-ghost", actif || papier);
+        b.innerHTML = actif ? svg("i-check", IC) + "Dans le panier" : svg("i-plus", IC) + (papier ? "Ajouter la version papier" : OUVRAGES[idx].papier ? "Ajouter la version numérique" : "Ajouter au panier");
       }
     });
   }
 
-  function toggleCart(idx) {
+  function toggleCart(idx, version) {
     const at = cart.indexOf(idx);
-    if (at > -1) cart.splice(at, 1);
+    const papierVoulu = version === "papier";
+    if (at > -1 && version && OUVRAGES[idx].papier && estPapier(idx) !== papierVoulu) {
+      // Déjà au panier dans l'autre version : on change seulement de version
+      choisirVersion(idx, version);
+      toast(papierVoulu ? "Version papier choisie" : "Version numérique choisie");
+    } else if (at > -1) cart.splice(at, 1);
     else {
+      choisirVersion(idx, version);
       cart.push(idx);
       const left = PROMO_MIN - cart.length;
       toast(left > 0 ? `Ajouté. Encore ${left} pour -10 %` : cart.length === PROMO_MIN ? "Remise de 10 % débloquée !" : "Ajouté au panier");
@@ -119,8 +147,14 @@
 
     $("#cartBody").innerHTML = n ? cart.map(i => {
       const o = OUVRAGES[i];
-      return `<div class="c-item"><span class="c-mini"></span><div><b>${o.titre}</b><small>${o.concours}${o.numerique || o.papier ? ", version numérique" : ""}</small><span class="c-price">${o.prix} FCFA</span></div><button class="c-remove" data-remove="${i}" aria-label="Retirer ${o.titre.replace(/"/g, "&quot;")}">${svg("i-x")}</button></div>`;
+      const choix = o.papier ? `<label class="c-version"><span class="sr-only">Version de ${o.titre.replace(/"/g, "&quot;")}</span><select data-version-of="${i}"><option value="numerique"${estPapier(i) ? "" : " selected"}>Numérique, ${o.prix} FCFA</option><option value="papier"${estPapier(i) ? " selected" : ""}>Papier, ${o.papier} FCFA</option></select></label>` : "";
+      return `<div class="c-item"><span class="c-mini"></span><div><b>${o.titre}</b><small>${o.concours}${o.numerique ? ", version numérique" : ""}</small>${choix || `<span class="c-price">${o.prix} FCFA</span>`}</div><button class="c-remove" data-remove="${i}" aria-label="Retirer ${o.titre.replace(/"/g, "&quot;")}">${svg("i-x")}</button></div>`;
     }).join("") : `<div class="c-empty"><b>Votre panier est vide</b>Ajoutez des ouvrages depuis le catalogue.</div>`;
+    suggestions();
+    const note = $("#cartNote");
+    if (note) note.textContent = cart.some(livre)
+      ? "Livraison en plus pour les ouvrages papier, selon le lieu. Nous vous indiquons son prix et le total à payer sur WhatsApp, avant tout paiement."
+      : "Commande numérique, sans frais de livraison. Nous vous confirmons la commande sur WhatsApp avant tout paiement.";
 
     const meter = $("#promoMeter");
     meter.classList.toggle("ok", t.promo);
@@ -142,13 +176,52 @@
     const r = e.target.closest("[data-remove]");
     if (r) toggleCart(+r.dataset.remove);
   });
+  on("#cartBody", "change", e => {
+    const s = e.target.closest("[data-version-of]");
+    if (!s) return;
+    choisirVersion(+s.dataset.versionOf, s.value);
+    afterCartChange();
+  });
+
+  // Suggestions dans le panier : d'autres ouvrages du même concours, de la même étape d'abord
+  function suggestions() {
+    const zone = $("#cartSuggest");
+    if (!zone) return;
+    const n = cart.length;
+    if (!n) { zone.hidden = true; zone.innerHTML = ""; return; }
+    const dernier = OUVRAGES[cart[n - 1]];
+    const dejaTitres = new Set(cart.map(i => OUVRAGES[i].titre));
+    const vus = new Set();
+    const candidats = OUVRAGES.map((o, i) => [o, i]).filter(([o]) => o.categorie === dernier.categorie && !dejaTitres.has(o.titre) && !vus.has(o.titre) && vus.add(o.titre));
+    const memePhase = ([o]) => dernier.phase && o.phase === dernier.phase;
+    const liste = [...candidats.filter(memePhase), ...candidats.filter(c => !memePhase(c))].slice(0, 3);
+    if (!liste.length) { zone.hidden = true; zone.innerHTML = ""; return; }
+    const reste = PROMO_MIN - n;
+    zone.innerHTML = `<p class="c-suggest-titre">${reste > 0 ? `Ajoutez-en ${reste} pour obtenir -10 %` : "Souvent commandés avec"}</p>` +
+      liste.map(([o, i]) => `<div class="c-suggest-item"><div><b>${o.titre}</b><small>${o.prix} FCFA</small></div><button class="btn btn-ghost btn-sm" data-add="${i}">${svg("i-plus")}Ajouter</button></div>`).join("");
+    zone.hidden = false;
+  }
+
+  // Nom et ville, facultatifs, gardés sur l'appareil pour la prochaine commande
+  const COORD_KEY = "sesame-commande-coord";
+  try {
+    const c = JSON.parse(localStorage.getItem(COORD_KEY)) || {};
+    if ($("#cartNom") && c.nom) $("#cartNom").value = c.nom;
+    if ($("#cartVille") && c.ville) $("#cartVille").value = c.ville;
+  } catch (e) {}
 
   on("#cartSend", "click", () => {
     const t = totals();
+    const nom = $("#cartNom") ? $("#cartNom").value.trim() : "";
+    const ville = $("#cartVille") ? $("#cartVille").value.trim() : "";
+    try { localStorage.setItem(COORD_KEY, JSON.stringify({ nom, ville })); } catch (e) {}
+    const aLivrer = cart.some(livre);
     let msg = "Bonjour Les Cours Sésame & SAJ,\n\nJe souhaite commander les ouvrages suivants :\n\n";
-    cart.forEach((i, k) => { const o = OUVRAGES[i]; msg += `${k + 1}. ${o.titre}${o.numerique || o.papier ? " (version numérique)" : ""}\n   ${o.concours} · ${o.prix} FCFA\n\n`; });
+    cart.forEach((i, k) => { const o = OUVRAGES[i]; const v = versionTexte(i); msg += `${k + 1}. ${o.titre}${v ? ` (${v})` : ""}\n   ${o.concours} · ${prixDe(i)} FCFA\n\n`; });
     if (t.promo) msg += `🎁 Remise 10% (3+ ouvrages) : -${fmt(t.disc)} FCFA\n`;
-    msg += `\n💰 Total des ouvrages : ${fmt(t.total)} FCFA, hors frais de livraison\n\nMerci de m'indiquer les frais de livraison et le total à payer.`;
+    msg += (t.promo ? "\n" : "") + (aLivrer ? `💰 Total des ouvrages : ${fmt(t.total)} FCFA, hors frais de livraison\n` : `💰 Total à payer : ${fmt(t.total)} FCFA\n`);
+    if (nom || ville) msg += `\n${nom ? `👤 ${nom}\n` : ""}${ville ? `📍 ${ville}\n` : ""}`;
+    msg += aLivrer ? "\nMerci de m'indiquer les frais de livraison et le total à payer." : "\nMerci de me confirmer la commande et le moyen de paiement.";
     openWhatsApp(msg);
   });
 
@@ -156,6 +229,7 @@
   function setDrawer(open) {
     if (open) lastFocus = document.activeElement;
     $("#drawer").classList.toggle("open", open);
+    document.body.classList.toggle("panier-ouvert", open);
     $("#drawer").setAttribute("aria-hidden", !open);
     $("#overlay").classList.toggle("open", open);
     document.body.style.overflow = open ? "hidden" : "";
@@ -235,7 +309,7 @@
   // Clics sur les ouvrages et les packs, où qu'ils soient dans la page
   document.addEventListener("click", e => {
     const add = e.target.closest("[data-add]");
-    if (add) return toggleCart(+add.dataset.add);
+    if (add) return toggleCart(+add.dataset.add, add.dataset.version);
     const pack = e.target.closest("[data-pack]");
     if (pack) return addMany(pack.dataset.pack.split(",").map(Number));
     const open = e.target.closest("[data-open]");

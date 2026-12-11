@@ -2468,3 +2468,36 @@ body.ea-connecte .espace-section{padding-top:clamp(18px,3vw,32px)}
 .rebours{background:linear-gradient(90deg,#EAA726 0%,#F2BC52 100%)}
 .footer{background:linear-gradient(180deg,#001E42 0%,#00152F 100%)}
 @media (max-width:640px){.accueil main .hero-home::before{width:110vw;top:-30%;right:-62%}.accueil main .hero-home::after{bottom:-12%;left:-30%}}
+
+/* Prix : avec les chiffres à chasse fixe, Lora élargit aussi l'espace des milliers. Chiffres proportionnels pour les montants */
+.price,.offre-prix b,.accueil .price,.hero-sub .price,.prix-geant b,.accueil .hero-stats b,.accueil .annonce-series b,.accueil .formule b,.accueil .about-facts dd,.t-row b,.cart-bar b{font-variant-numeric:lining-nums proportional-nums}
+
+/* Panier : version, suggestions, coordonnées facultatives */
+.c-version select{margin-top:.3rem;font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:var(--r-sm);padding:.3rem .5rem;max-width:100%}
+.c-suggest{margin:.8rem 0 .4rem;padding:.9rem 1rem;background:var(--cream);border-radius:var(--r-sm)}
+.c-suggest[hidden]{display:none}
+.c-suggest-titre{font-weight:700;font-size:.92rem;color:var(--gold-ink);margin:0 0 .5rem}
+.c-suggest-item{display:flex;align-items:center;justify-content:space-between;gap:.7rem;padding:.45rem 0;border-top:1px solid var(--line)}
+.c-suggest-item:first-of-type{border-top:0}
+.c-suggest-item b{display:block;font-family:var(--display);font-size:.95rem;line-height:1.25}
+.c-suggest-item small{color:var(--muted);font-size:.84rem}
+.c-suggest-item .btn{flex:none;min-height:36px;padding:.3rem .75rem;font-size:.86rem}
+.c-suggest-item .btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;margin-right:.3rem}
+.c-coord{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:0 0 .6rem}
+.c-coord input{font:inherit;font-size:16px;padding:.5rem .65rem;border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;min-width:0;width:100%;box-sizing:border-box}
+.c-coord input::placeholder{color:var(--muted);font-size:.88rem}
+
+/* Le message de confirmation ne recouvre plus le titre du panier ouvert */
+body.panier-ouvert .toast{top:74px}
+
+/* Page ouvrage sur mobile : le prix et l'ajout au panier passent avant la description */
+@media (max-width:960px){
+  .product-info{display:flex;flex-direction:column}
+  .product-info>*{order:7}
+  .product-info>.product-concours{order:1}
+  .product-info>.product-title{order:2}
+  .product-info>.product-buy{order:3}
+  .product-info>.product-actions{order:4}
+  .product-info>.lead{order:5}
+  .product-info>.specs{order:6}
+}

@@ -786,7 +786,7 @@
   // Aperçu public : tous les titres publiés, rangés par rubrique comme dans la bibliothèque.
   // Les volumes d'un même ouvrage (« …, volume 2 : … ») n'y font qu'une ligne.
   const ORDRE_APERCU = ["ouvrages", "corriges", "fiches", "qcm", "videos", "autres"];
-  const COMPTES = { ouvrages: ["ouvrage complet", "ouvrages complets"], corriges: ["sujet corrigé", "sujets corrigés"], fiches: ["recueil de fiches", "recueils de fiches"], qcm: ["QCM", "QCM"], videos: ["vidéo", "vidéos"], autres: ["autre contenu", "autres contenus"] };
+  const COMPTES = { ouvrages: ["ouvrage complet", "ouvrages complets"], corriges: ["sujet corrigé", "sujets corrigés"], fiches: ["fiche ou recueil", "fiches et recueils"], qcm: ["QCM", "QCM"], videos: ["vidéo", "vidéos"], autres: ["autre contenu", "autres contenus"] };
   const RE_VOLUME = /,\s*volume\s+\d+\s*:.*$/i;
   async function apercuHTML() {
     const { data, error } = await client.rpc("apercu_contenus");

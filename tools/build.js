@@ -778,7 +778,6 @@ function ouvragePage(l) {
   const pages = apercus(o);
   const pdf = o.extrait ? `${prefix}assets/extraits/${o.extrait}` : "";
   const waMsg = `Bonjour Les Cours Sésame & SAJ,\n\nJe souhaite commander :\n📚 ${o.titre}${o.numerique || o.papier ? " (version numérique)" : ""}\n💰 ${o.prix} FCFA\n\nMerci !`;
-  const waPapier = o.papier ? `Bonjour Les Cours Sésame & SAJ,\n\nJe souhaite commander :\n📚 ${o.titre} (version papier)\n💰 ${o.papier} FCFA\n\nMerci !` : "";
   const autres = byCat(o.categorie).filter(x => x.titre !== o.titre);
   const memePhase = x => o.phase && x.phase === o.phase;
   const suggestions = [...autres.filter(memePhase), ...autres.filter(x => !memePhase(x))].slice(0, 4);
@@ -798,11 +797,11 @@ function ouvragePage(l) {
         <div class="specs">${o.vvip ? `<span class="spec spec-vvip">Ouvrage VVIP</span>` : ""}${o.phase ? `<span class="spec">${o.phase}</span>` : ""}<span class="spec">Niveaux ${o.niveau}</span>${o.numerique ? `<span class="spec spec-num">Version numérique uniquement</span>` : o.papier ? `<span class="spec">Version numérique ou papier</span><span class="spec">Papier livré partout en CI</span>` : `<span class="spec">Livraison partout en CI</span>`}<span class="spec">Paiement Mobile Money</span>${o.abonnement ? `<span class="spec spec-abo">${R.ABO_MENTION}</span>` : ""}</div>
         <div class="product-buy">
           <span class="price">${o.prix}<small>FCFA</small>${o.papier ? `<em class="price-version">Version numérique</em>` : ""}</span>
-          <button class="btn btn-gold p-add" data-add="${idx}">${svg("i-plus", 'fill="none" stroke="currentColor" stroke-width="2.6"')}Ajouter au panier</button>
+          <button class="btn btn-gold p-add" data-add="${idx}"${o.papier ? ` data-version="numerique"` : ""}>${svg("i-plus", 'fill="none" stroke="currentColor" stroke-width="2.6"')}${o.papier ? "Ajouter la version numérique" : "Ajouter au panier"}</button>
         </div>
         ${o.papier ? `<div class="product-buy product-buy-papier">
           <span class="price">${o.papier}<small>FCFA</small><em class="price-version">Version papier</em></span>
-          <a class="btn btn-ghost" href="${WA_URL}?text=${encodeURIComponent(waPapier)}" target="_blank" rel="noopener">${waIcon}Commander la version papier</a>
+          <button class="btn btn-ghost p-add" data-add="${idx}" data-version="papier">${svg("i-plus", 'fill="none" stroke="currentColor" stroke-width="2.6"')}Ajouter la version papier</button>
         </div>` : ""}
         <div class="product-actions">
           <a class="btn btn-wa" href="${WA_URL}?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener">${waIcon}Commander sur WhatsApp</a>
