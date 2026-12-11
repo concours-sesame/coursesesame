@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../../assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=4fa2702273">
+<link rel="stylesheet" href="../../assets/css/style.css?v=603bf9c552">
 <script defer src="../../assets/js/essai.js?v=e5946c41ac"></script>
 <script data-goatcounter="https://coursesesame.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script defer src="../../assets/js/visite.js?v=d40d9eada2"></script>
@@ -171,7 +171,7 @@
       <div class="book-meta">
         <span class="book-concours">Magistrature, Greffe, ENA</span>
         <h3 class="book-title"><a href="../../ouvrages/le-petit-manuel-de-droit-civil/">Le Petit Manuel de Droit Civil</a></h3>
-        <span class="book-niveau">Présélection, niveaux CS / CMS / CM</span><span class="book-extrait">Extrait gratuit à lire</span>
+        <span class="book-niveau">Présélection, niveaux CS / CMS / CM</span><span class="book-extrait">Extrait gratuit à lire</span><a class="book-abo" href="../../espace-abonnes/#inclus">Inclus dans l'espace VIP</a>
         <div class="book-buy">
           <span class="price">12 000<small>FCFA</small></span>
           <button class="add-btn" data-add="0"><svg ><use href="#i-plus"/></svg>Panier</button>
@@ -345,13 +345,14 @@
 <div class="overlay" id="overlay"></div>
 <aside class="drawer" id="drawer" aria-label="Panier" aria-hidden="true">
   <div class="drawer-head"><h3>Mon panier</h3><button class="icon-btn" id="drawerClose" aria-label="Fermer le panier"><svg><use href="#i-x"/></svg></button></div>
-  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-body"><div id="cartBody"></div><div class="c-suggest" id="cartSuggest" hidden></div></div>
   <div class="drawer-foot">
     <div class="promo-meter" id="promoMeter"></div>
     <div class="t-row" id="rowSub"><span>Sous-total</span><span id="cartSub">0 FCFA</span></div>
     <div class="t-row" id="rowDisc" hidden><span>Remise 10 %</span><span id="cartDisc">0 FCFA</span></div>
     <div class="t-row total"><span>Total des ouvrages</span><b id="cartTotal">0 FCFA</b></div>
-    <p class="drawer-note">Livraison en plus pour les ouvrages papier, selon le lieu. Nous vous indiquons son prix et le total à payer sur WhatsApp, avant tout paiement.</p>
+    <div class="c-coord"><input id="cartNom" type="text" autocomplete="name" maxlength="60" placeholder="Votre nom (facultatif)" aria-label="Votre nom, facultatif"><input id="cartVille" type="text" autocomplete="address-level2" maxlength="60" placeholder="Votre ville (facultatif)" aria-label="Votre ville, facultatif"></div>
+    <p class="drawer-note" id="cartNote">Livraison en plus pour les ouvrages papier, selon le lieu. Nous vous indiquons son prix et le total à payer sur WhatsApp, avant tout paiement.</p>
     <button class="btn btn-wa btn-block" id="cartSend" disabled><svg fill="currentColor"><use href="#i-wa"/></svg>Commander via WhatsApp</button>
   </div>
 </aside>
@@ -390,9 +391,9 @@
 </div>
 
 
-<script src="../../assets/js/data.js?v=d8bb457563"></script>
+<script src="../../assets/js/data.js?v=c052da112f"></script>
 <script src="../../assets/js/render.js?v=16c96bd381"></script>
 <script src="../../assets/js/qcm-matieres.js?v=c1d9dddea3"></script>
-<script src="../../assets/js/app.js?v=3628cbfd4d"></script>
+<script src="../../assets/js/app.js?v=f68b34dc65"></script>
 </body>
 </html>
