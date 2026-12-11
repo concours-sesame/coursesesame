@@ -358,8 +358,34 @@ ${bouton("Voir les nouveautés", `${SITE}/espace-abonnes/`)}
   return { sujet, html: gabarit(sujet, corps, pied), texte };
 }
 
-// Campagnes ponctuelles (table emails_campagnes) ; une seule pour l'instant, l'ouverture des concours blancs
+// Campagnes ponctuelles (table emails_campagnes), choisies par leur clé (donnees.campagne). Chaque abonné reçoit une
+// campagne active une seule fois. Clés connues : concours-blancs-magistrature (par défaut), videos-bd
 function campagne(prenom: string, d: Record<string, unknown>) {
+  return d.campagne === "videos-bd" ? campagneVideosBd(prenom, d) : campagneConcoursBlancs(prenom, d);
+}
+
+// Les vidéos en bande dessinée sur les grands arrêts du droit administratif (décembre 2026)
+function campagneVideosBd(prenom: string, d: Record<string, unknown>) {
+  const jeton = String(d.jeton ?? "");
+  const lien = `${SITE}/espace-abonnes/`;
+  const sujet = "54 grands arrêts du droit administratif en bande dessinée";
+  const paras = [
+    "Votre espace abonnés propose désormais 54 vidéos courtes, de l'arrêt Blanco (1873) à l'arrêt Département de Tarn-et-Garonne (2014), en passant par Benjamin, Nicolo, Danthony ou Commune de Béziers.",
+    "Dans chaque vidéo, le vieux père raconte l'arrêt à Awa. Il présente les faits, la question posée au juge et la décision, puis le mémo clef à retenir pour le concours. Chaque vidéo dure environ deux minutes, ce qui permet de réviser un arrêt dans un trajet ou une pause.",
+    "Ces vidéos complètent les fiches d'arrêts et l'ouvrage de 354 fiches d'arrêts de droit administratif de votre espace.",
+  ];
+  const corps = `<p>Bonjour ${esc(prenom)},</p>
+<p style="font-size:20px;line-height:1.3;font-weight:700;color:#0f2a5c">54 GRANDS ARRÊTS DU DROIT ADMINISTRATIF EN BANDE DESSINÉE</p>
+${paras.map((x) => `<p>${esc(x)}</p>`).join("\n")}
+${bouton("Je regarde les vidéos", lien)}
+<p>Bonne préparation,<br>L'équipe des Cours Sésame et SAJ</p>`;
+  const pied = `${piedService} Vous pouvez <a href="${lienDesinscription(jeton)}" style="color:#5b6475">ne plus recevoir nos e-mails d'information</a>, ou changer ce choix dans votre espace, rubrique Mon compte.`;
+  const texte = `Bonjour ${prenom},\n\n54 GRANDS ARRÊTS DU DROIT ADMINISTRATIF EN BANDE DESSINÉE\n\n${paras.join("\n\n")}\n\nJe regarde les vidéos ${lien}\n\nBonne préparation,\nL'équipe des Cours Sésame et SAJ\n\nNe plus recevoir nos e-mails d'information ${lienDesinscription(jeton)}`;
+  return { sujet, html: gabarit(sujet, corps, pied), texte };
+}
+
+// L'ouverture des 10 concours blancs de la magistrature (octobre 2026)
+function campagneConcoursBlancs(prenom: string, d: Record<string, unknown>) {
   const jeton = String(d.jeton ?? "");
   const lien = `${SITE}/concours-blancs/`;
   const sujet = "10 concours blancs de la magistrature, chronométrés, avec leurs corrigés";
