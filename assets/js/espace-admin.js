@@ -15,7 +15,7 @@
   const MOYENS = ["Orange Money", "MTN MoMo", "Wave", "Moov Money", "Espèces", "Autre"];
   // Durées proposées : j = jours, m = mois. Les prix servent à préremplir le montant (modifiable), au tarif VIP quand
   // la case VIP est cochée : seule une période VIP ouvre les ouvrages complets et les vidéos réservées.
-  const DUREES = [["j1", "1 jour"], ["j7", "1 semaine"], ["j14", "2 semaines"], ["m1", "1 mois"], ["m2", "2 mois"], ["m3", "3 mois"], ["m6", "6 mois"], ["m12", "12 mois"], ["date", "Jusqu'à une date…"]];
+  const DUREES = [["j1", "1 jour"], ["j7", "1 semaine"], ["j14", "2 semaines"], ["m1", "1 mois"], ["m2", "2 mois"], ["m3", "3 mois"], ["m6", "6 mois"], ["m12", "12 mois"], ["mx", "Autre nombre de mois…"], ["date", "Jusqu'à une date…"]];
   const PRIX = Object.fromEntries((typeof TARIFS_ABONNEMENT !== "undefined" && TARIFS_ABONNEMENT.length ? TARIFS_ABONNEMENT : [
     { cle: "j1", prix: "500" }, { cle: "j7", prix: "2 000" }, { cle: "j14", prix: "3 500" }, { cle: "m1", prix: "5 000" },
     { cle: "m2", prix: "9 000" }, { cle: "m3", prix: "12 500" }, { cle: "m6", prix: "22 500" }, { cle: "m12", prix: "40 000" }
@@ -1063,6 +1063,7 @@
         <label class="ea-accord full"><input type="checkbox" name="vip"${vip ? " checked" : ""}><span><b>Abonnement VIP</b> (ouvrages complets et vidéos réservées, triple du tarif)</span></label>
         <div class="field"><label>Durée</label><select name="duree">${DUREES.map(([v, l]) => `<option value="${v}"${v === formule ? " selected" : ""}>${l}${PRIX[v] ? ` · ${fcfa(+PRIX[v])}, VIP ${fcfa(+prixFormule(v, true) || 0)}` : ""}</option>`).join("")}</select></div>
         <div class="field" data-jusqua hidden><label>Jusqu'au (inclus)</label><input type="date" name="jusqua" min="${debut}"></div>
+        <div class="field" data-nbmois hidden><label>Nombre de mois (1 à 24)</label><input type="number" name="nbmois" min="1" max="24" step="1" inputmode="numeric"><small class="ad-note">Sans tarif fixe pour 4, 5 ou 7 à 11 mois, et au-delà de 12 mois. Indiquez le montant réellement reçu.</small></div>
         <div class="field"><label>Montant reçu (FCFA)</label><input type="number" name="montant" min="0" step="50" inputmode="numeric" value="${d && d.montant != null ? d.montant : prixFormule(formule, vip) || ""}"></div>
         <div class="field"><label>Moyen de paiement</label><select name="moyen">${MOYENS.map(m => `<option${d && d.moyen === m ? " selected" : ""}>${m}</option>`).join("")}</select></div>
         <div class="field full"><label>Référence du paiement ou note (contrôlée contre les doublons)</label><input name="note" maxlength="300" value="${d ? esc(d.reference) : ""}"></div>
@@ -1368,7 +1369,7 @@
 
   /* ---------- Statistiques ---------- */
   const FORMULES = [[2, "1 jour"], [8, "1 semaine"], [15, "2 semaines"], [32, "1 mois"], [62, "2 mois"], [93, "3 mois"], [186, "6 mois"], [Infinity, "12 mois"]];
-  const formuleDe = p => { const n = Math.round((new Date(p.fin) - new Date(p.debut)) / 864e5) + 1; return (p.vip ? "VIP, " : "") + FORMULES.find(f => n <= f[0])[1]; };
+  const formuleDe = p => { const n = Math.round((new Date(p.fin) - new Date(p.debut)) / 864e5) + 1; return (p.vip ? "VIP, " : "") + (n <= 32 ? FORMULES.find(f => n <= f[0])[1] : `${Math.max(1, Math.round(n / 30.44))} mois`); };
   function barres(titre, lignes, format = fcfa) {
     const max = Math.max(1, ...lignes.map(l => l[1]));
     return `<section class="ad-bloc"><h3>${titre}</h3>${lignes.length ? `<ul class="ad-barres">${lignes.map(([nom, val, plus]) => `<li><span class="ad-barre-nom">${esc(nom)}</span><span class="ad-barre"><i style="width:${Math.max(val ? 2 : 0, Math.round(val / max * 100))}%"></i></span><span class="ad-barre-val">${format(val)}${plus ? ` <small>${plus}</small>` : ""}</span></li>`).join("")}</ul>` : `<p class="ea-vide">Pas encore de données.</p>`}</section>`;
@@ -2633,9 +2634,18 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (!f) return;
     if (f.dataset.form === "tiktok") { majFormTiktok(f, e.target); return; }
     if (e.target.name === "duree" || (e.target.name === "vip" && f.dataset.form === "activer")) {
-      const duree = f.elements.duree.value, prix = prixFormule(duree, f.elements.vip && f.elements.vip.checked);
+      const duree = f.elements.duree.value, cle = duree === "mx" ? "m" + Number(f.elements.nbmois.value) : duree;
+      const prix = prixFormule(cle, f.elements.vip && f.elements.vip.checked);
       $("[data-jusqua]", f).hidden = duree !== "date";
+      $("[data-nbmois]", f).hidden = duree !== "mx";
       if (prix) f.elements.montant.value = prix;
+      if (duree === "mx" && e.target.name === "duree") { f.elements.montant.value = ""; f.elements.nbmois.focus(); }
+    }
+    // Nombre de mois libre : le montant reprend le tarif quand la durée en a un (1, 2, 3, 6, 12 mois)
+    if (e.target.name === "nbmois" && f.dataset.form === "activer") {
+      const prix = prixFormule("m" + Number(e.target.value), f.elements.vip && f.elements.vip.checked);
+      f.elements.montant.value = prix || "";
+      const m = $(".ea-msg", f); if (m) m.textContent = "";
     }
     if (e.target.id === "nType") $$("[data-pour]", f).forEach(x => { x.hidden = !x.dataset.pour.split(" ").includes(e.target.value); });
   });
@@ -2677,7 +2687,8 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (f.dataset.form === "activer") {
       const a = abonnes.find(x => x.user_id === f.closest(".ad-ligne").dataset.uid);
       const duree = v("duree"), montant = v("montant");
-      const mois = duree[0] === "m" ? Number(duree.slice(1)) : 0;
+      const mois = duree === "mx" ? Number(v("nbmois")) : duree[0] === "m" ? Number(duree.slice(1)) : 0;
+      if (duree === "mx" && !(Number.isInteger(mois) && mois >= 1 && mois <= 24)) { msg.textContent = "Indiquez un nombre de mois entier, de 1 à 24."; return; }
       // Durées en jours : fin calculée côté site. Pour un nouvel accès, le jour même est offert (activation en
       // cours de journée) : « 1 jour » ouvre jusqu'au lendemain soir. Une prolongation s'enchaîne sans jour offert.
       const nJours = duree[0] === "j" ? Number(duree.slice(1)) : 0;
