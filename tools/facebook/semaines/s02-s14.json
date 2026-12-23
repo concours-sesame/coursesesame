@@ -647,15 +647,15 @@
  {
   "rubrique": "Méthode",
   "titre": "Méthode : SOG : identifier le type de sujet",
-  "message": "La méthode du mardi : identifier le type de sujet en SOG.\n\nAvant tout plan, lisez la consigne et les termes du sujet :\n• deux unités de sens reliées, par exemple « Discipline et réussite », donnent un sujet de type 3 ;\n• la consigne « Commentez » seule, sans antithèse intégrée dans la citation, appelle un plan d'inventaire ;\n• une consigne trompeuse se traite en type 1.\n\nSe tromper de type, c'est se tromper de plan : c'est l'erreur qui coûte le plus de points.\n\nLes Cours Sésame et SAJ",
+  "message": "La méthode du mardi : identifier le type de sujet en SOG.\n\nAvant tout plan, lisez la consigne et les termes du sujet.\n• Deux termes réunis sans consigne, par exemple « Discipline et réussite », donnent un sujet de type 5, la confrontation de notions.\n• Deux idées dans l'énoncé donnent un sujet de type 3, quelle que soit la consigne.\n• La consigne « Commentez » seule, sans antithèse intégrée dans la citation, appelle un plan d'inventaire.\n• Une consigne trompeuse se traite en type 1.\n\nSe tromper de type, c'est se tromper de plan. C'est l'erreur qui coûte le plus de points.\n\nLes Cours Sésame et SAJ",
   "visuel": {
    "fond": "cream",
    "etiquette": "La méthode du mardi",
    "titre": "SOG : identifier le type de sujet",
    "etapes": [
     [
-     "Deux unités de sens",
-     "Par exemple « Discipline et réussite » : type 3"
+     "Deux termes, sans consigne",
+     "Par exemple « Discipline et réussite » : type 5"
     ],
     [
      "« Commentez » seul",
