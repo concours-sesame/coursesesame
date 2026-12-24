@@ -315,6 +315,7 @@ function phrases(s, max) {
 }
 // Titres d'ouvrages trop longs pour un titre de page, même sans le nom du site
 const TITRES_COURTS = {
+  "Épreuve de Spécialité Trésor, Cycle Moyen Supérieur de l'ENA, Édition 2027": "Épreuve de Spécialité Trésor, CMS de l'ENA",
   "Les Annales des Anciens Sujets Corrigés de SOG aux Concours Administratifs": "Annales corrigées de SOG aux concours administratifs"
 };
 // Titres de sujets trop longs, même sans le nom du site (repérés par l'adresse de la page)
