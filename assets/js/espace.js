@@ -53,6 +53,7 @@
     if (/same.*password|different from the old/i.test(m)) return "Choisissez un mot de passe différent de l'actuel.";
     if (/password/i.test(m) && /(least|short|weak|characters)/i.test(m)) return "Mot de passe trop court ou trop simple (8 caractères au moins).";
     if (/JWT|session|not authenticated/i.test(m)) return "Votre session a expiré. Reconnectez-vous.";
+    if (/row-level security/i.test(m)) return "Action refusée par le site. Rechargez la page, puis réessayez.";
     return m || "Une erreur est survenue. Réessayez.";
   }
   // Message d'erreur renvoyé par une fonction Supabase (corps JSON { error })
@@ -106,15 +107,20 @@
   /* ---------- Filigrane au nom du lecteur ---------- */
   // Signature complète du lecteur (nom, téléphone, e-mail), fixée par la page de l'espace abonnés.
   // Elle est répétée sur toute la surface des documents, fiches et QCM, avec la date et l'heure de lecture :
-  // une capture d'écran, même recadrée, montre de quel compte elle vient.
-  let signatureLecteur = "";
+  // une capture d'écran, même recadrée, montre de quel compte elle vient. La référence du compte (les huit premiers
+  // signes de son identifiant) reste la même quand l'abonné change de nom, de numéro ou d'adresse.
+  const referenceCompte = uid => String(uid || "").slice(0, 8).toUpperCase();
+  let signatureLecteur = "", referenceLecteur = "";
   const horodatage = () => new Date().toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
-  const texteFiligrane = marque => `${signatureLecteur || marque} · ${horodatage()}`;
+  const texteFiligrane = (marque, reference) => {
+    const r = referenceLecteur || reference;
+    return [signatureLecteur || marque, `${r ? `compte ${r} · ` : ""}${horodatage()}`];
+  };
   // Calque transparent répété (image SVG) posé sur un contenu en texte : fiche, QCM, lien
-  function poserFiligrane(zone, marque) {
-    const t = texteFiligrane(marque).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));
+  function poserFiligrane(zone, marque, reference) {
+    const [t1, t2] = texteFiligrane(marque, reference).map(t => t.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c])));
     // Une signature entière par motif (760 x 360), pour qu'elle ne soit jamais coupée par le bord du motif
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360"><text x="380" y="180" text-anchor="middle" transform="rotate(-24 380 180)" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="rgba(0,44,95,0.10)">${t}</text></svg>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360"><g text-anchor="middle" transform="rotate(-24 380 180)" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="rgba(0,44,95,0.10)"><text x="380" y="170">${t1}</text><text x="380" y="191">${t2}</text></g></svg>`;
     zone.classList.add("ea-filigrane");
     zone.style.backgroundImage = `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
   }
@@ -515,7 +521,7 @@
     if (c.type === "video") {
       corps.innerHTML = `<div class="ea-lecteur">
           <video controls playsinline preload="metadata" controlslist="nodownload nofullscreen" disablepictureinpicture src="${esc(data.signedUrl)}"></video>
-          <span class="ea-marque" aria-hidden="true">${esc(marque)}</span>
+          <span class="ea-marque" aria-hidden="true">${esc(marque)}${referenceLecteur ? ` · compte ${referenceLecteur}` : ""}</span>
           <button class="ea-plein" type="button" aria-label="Plein écran"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
         </div><p class="ea-mention">Vidéo réservée à ${esc(marque)}. Merci de ne pas la diffuser.</p>`;
       const lecteur = $(".ea-lecteur", corps), video = $("video", corps), m = $(".ea-marque", corps);
@@ -694,7 +700,7 @@
     });
   }
 
-  window.Espace = { client, OUVERT, esc, dateFr, auj, joursJusqua, fcfa, WA_NUM, numeroWa, lienWa, TYPES, CONC, nomConcours, icone, messageErreur, erreurFonction, toast, ouvrirContenu, lienSur, etapeCode, formulaireCode, lireQcm, chargerPdfJs, mettreEnForme, poserFiligrane };
+  window.Espace = { client, OUVERT, esc, dateFr, auj, joursJusqua, fcfa, WA_NUM, numeroWa, lienWa, TYPES, CONC, nomConcours, icone, messageErreur, erreurFonction, toast, ouvrirContenu, lienSur, etapeCode, formulaireCode, lireQcm, chargerPdfJs, mettreEnForme, poserFiligrane, referenceCompte };
 
   /* =====================================================================
      Page de l'espace abonnés
@@ -757,8 +763,9 @@
     ]);
     if (p.error || a.error) throw p.error || a.error;
     const profil = p.data || { prenom: "", nom: "", telephone: "" };
-    // Signature du filigrane des documents : nom, téléphone et e-mail du lecteur
+    // Signature du filigrane des documents : nom, téléphone et e-mail du lecteur, puis référence de son compte
     signatureLecteur = `${profil.prenom} ${profil.nom} · ${profil.telephone} · ${session.user.email}`;
+    referenceLecteur = referenceCompte(uid);
     return {
       session, uid, email: session.user.email,
       profil,
@@ -926,6 +933,27 @@
   // La copie est corrigée et notée sur 20 par un correcteur ; la correction s'affiche ici.
   const EPREUVES_COPIE = [["dissertation", "Dissertation"], ["cas_pratique", "Cas pratique"], ["commentaire", "Commentaire d'article ou d'arrêt"], ["note_synthese", "Note de synthèse"], ["sog", "Sujet d'ordre général"], ["autre", "Autre épreuve"]];
   const FICHIERS_COPIE = { "application/pdf": "pdf", "image/jpeg": "jpg", "image/png": "png" };
+  // Limites vérifiées aussi par la base (fonction copie_vip_acceptee) : 10 Mo par fichier, 50 Mo et 16 fichiers sur 30 jours
+  const MO = 1048576, COPIE_FICHIER_MAX = 10 * MO, COPIE_TOTAL_MAX = 50 * MO;
+  const poidsMo = o => (o / MO).toFixed(1).replace(".", ",") + " Mo";
+  // Fichiers déjà reçus par le serveur : un nouvel essai après une coupure de réseau ne les renvoie pas
+  const copieEnvoyee = new Map();
+  // Une photo de téléphone pèse souvent de 3 à 8 Mo. Elle est réduite ici (2 200 points sur le grand côté) avant l'envoi,
+  // sans perte de lisibilité pour le correcteur. Si le navigateur n'y parvient pas, la photo d'origine est envoyée.
+  async function allegerPhoto(x) {
+    if (x.type === "application/pdf" || x.size < 700 * 1024) return x;
+    try {
+      const img = await createImageBitmap(x, { imageOrientation: "from-image" });
+      const r = Math.min(1, 2200 / Math.max(img.width, img.height)), toile = document.createElement("canvas");
+      toile.width = Math.round(img.width * r); toile.height = Math.round(img.height * r);
+      const g = toile.getContext("2d");
+      g.fillStyle = "#fff"; g.fillRect(0, 0, toile.width, toile.height);
+      g.drawImage(img, 0, 0, toile.width, toile.height);
+      if (img.close) img.close();
+      const b = await new Promise(ok => toile.toBlob(ok, "image/jpeg", 0.82));
+      return b && b.size < x.size ? b : x;
+    } catch (e) { return x; }
+  }
   let mesCopies = [];
   const moisCourant = d => new Date(d).toLocaleDateString("fr-FR", { month: "numeric", year: "numeric", timeZone: "Africa/Abidjan" });
   function copiesHTML() {
@@ -940,7 +968,7 @@
         <form class="form ea-form" id="eaCopieForm" novalidate>
           <div class="field"><label for="cpEpreuve">Épreuve</label><select id="cpEpreuve" name="epreuve">${EPREUVES_COPIE.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></div>
           <div class="field full"><label for="cpSujet">Sujet traité</label><textarea id="cpSujet" name="sujet" rows="3" maxlength="4000" required></textarea></div>
-          <div class="field full"><label for="cpFichiers">Photos ou PDF de votre copie (8 au plus, 10 Mo chacun)</label><input id="cpFichiers" name="fichiers" type="file" multiple accept="image/jpeg,image/png,application/pdf"></div>
+          <div class="field full"><label for="cpFichiers">Photos ou PDF de votre copie (8 au plus, 10 Mo chacun et 50 Mo en tout)</label><input id="cpFichiers" name="fichiers" type="file" multiple accept="image/jpeg,image/png,application/pdf"></div>
           <div class="field full"><label for="cpTexte">Ou votre copie tapée</label><textarea id="cpTexte" name="texte" rows="8" maxlength="60000"></textarea></div>
           <p class="ea-msg full" role="alert"></p>
           <button class="btn btn-gold" type="submit">Déposer ma copie</button>
@@ -959,21 +987,37 @@
     if (sujet.length < 5) { msg.textContent = "Indiquez le sujet traité."; f.sujet.focus(); return; }
     if (!fichiers.length && texte.length < 200) { msg.textContent = "Joignez les photos ou le PDF de votre copie, ou tapez-la (200 caractères au moins)."; return; }
     if (fichiers.length > 8) { msg.textContent = "Huit fichiers au plus."; return; }
-    const mauvais = fichiers.find(x => !FICHIERS_COPIE[x.type] || x.size > 10 * 1048576);
-    if (mauvais) { msg.textContent = `« ${mauvais.name} » : photo JPEG ou PNG, ou PDF, de 10 Mo au plus.`; return; }
+    const mauvais = fichiers.find(x => !FICHIERS_COPIE[x.type]);
+    if (mauvais) { msg.textContent = `« ${mauvais.name} » n'est ni une photo JPEG ou PNG, ni un PDF.`; return; }
     bouton.disabled = true;
-    const chemins = [];
+    const arreter = t => { bouton.disabled = false; msg.textContent = t; };
+    const prets = [], chemins = [];
     for (const [i, x] of fichiers.entries()) {
-      msg.textContent = `Envoi du fichier ${i + 1} sur ${fichiers.length}…`;
-      const chemin = `copies/${etat.uid}/${Date.now()}-${i + 1}.${FICHIERS_COPIE[x.type]}`;
-      const { error } = await client.storage.from("exclusif").upload(chemin, x, { contentType: x.type, upsert: false });
-      if (error) { bouton.disabled = false; msg.textContent = "Envoi impossible : " + messageErreur(error); return; }
-      chemins.push(chemin);
+      msg.textContent = `Préparation du fichier ${i + 1} sur ${fichiers.length}…`;
+      const cle = `${x.name}|${x.size}|${x.lastModified}`;
+      const pret = copieEnvoyee.has(cle) ? null : await allegerPhoto(x);
+      if (pret && pret.size > COPIE_FICHIER_MAX) return arreter(`« ${x.name} » pèse ${poidsMo(pret.size)}, pour 10 Mo au plus. Envoyez plutôt des photos, une par page.`);
+      prets.push([cle, pret]);
+    }
+    const total = prets.reduce((s, [, p]) => s + (p ? p.size : 0), 0);
+    if (total > COPIE_TOTAL_MAX) return arreter(`Vos fichiers pèsent ${poidsMo(total)} en tout, pour 50 Mo au plus. Envoyez plutôt des photos, une par page.`);
+    for (const [i, [cle, x]] of prets.entries()) {
+      if (x) {
+        msg.textContent = `Envoi du fichier ${i + 1} sur ${prets.length}…`;
+        const chemin = `copies/${etat.uid}/${Date.now()}-${i + 1}.${FICHIERS_COPIE[x.type]}`;
+        const { error } = await client.storage.from("exclusif").upload(chemin, x, { contentType: x.type, upsert: false });
+        if (error) return arreter(/row-level security/i.test(error.message || "")
+          ? "Envoi refusé. Vous avez atteint la limite de 16 fichiers et 50 Mo sur 30 jours, ou votre accès à la correction n'est plus ouvert. Écrivez-nous sur WhatsApp."
+          : "Envoi impossible. " + messageErreur(error) + " Les fichiers déjà envoyés sont gardés.");
+        copieEnvoyee.set(cle, chemin);
+      }
+      chemins.push(copieEnvoyee.get(cle));
     }
     msg.textContent = "Enregistrement…";
     const { error } = await client.rpc("deposer_copie_vip", { p_epreuve: f.epreuve.value, p_sujet: sujet, p_texte: texte || null, p_fichiers: chemins });
     bouton.disabled = false;
     if (error) { msg.textContent = messageErreur(error); return; }
+    copieEnvoyee.clear();
     toast("Copie déposée. Un correcteur va la corriger.");
     await chargerCopies();
     const z = $("#eaCopie", racine); if (z) z.outerHTML = copiesHTML();

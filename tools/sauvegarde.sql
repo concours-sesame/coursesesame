@@ -1,12 +1,55 @@
 -- Sauvegarde de l'espace abonnés : requête d'export, en lecture seule (aucune modification de la base).
 -- À lancer avec le connecteur Supabase (execute_sql) sur le projet iyftcjszvnaaakirlsdd, puis passer
--- le résultat à tools/sauvegarde.py. Les PDF du compartiment « exclusif » ne sont pas exportés.
+-- le résultat à tools/sauvegarde.py. Les PDF et les vidéos du compartiment « exclusif » ne sont pas exportés.
+-- Restent de côté les adresses IP, les jetons TikTok (tiktok_compte, tiktok_etats), les clés de notification
+-- (push_abonnements), les sessions ouvertes (connexions), les relevés de visites et de clics, et les textes que
+-- l'on sait refaire (passages, sources_loidici).
+-- Une fonction reçoit cent arguments au plus, soit cinquante tables.
 select json_build_object(
   'utilisateurs', (select json_agg(json_build_object('id', id, 'email', email, 'cree_le', created_at,
                      'derniere_connexion', last_sign_in_at) order by created_at) from auth.users),
-  'profils', (select json_agg(p order by p.cree_le) from public.profils p),
-  'admins', (select json_agg(a) from public.admins a),
-  'abonnements', (select json_agg(b order by b.cree_le) from public.abonnements b),
-  'suspensions', (select json_agg(s order by s.cree_le) from public.suspensions s),
-  'contenus', (select json_agg(c order by c.cree_le) from public.contenus c)
+  'profils', (select json_agg(x order by x.cree_le) from public.profils x),
+  'admins', (select json_agg(x) from public.admins x),
+  'abonnements', (select json_agg(x order by x.cree_le) from public.abonnements x),
+  'suspensions', (select json_agg(x order by x.cree_le) from public.suspensions x),
+  'contenus', (select json_agg(x order by x.cree_le) from public.contenus x),
+  'profils_anciens', (select json_agg(x) from public.profils_anciens x),
+  'parrainages', (select json_agg(x) from public.parrainages x),
+  'acces_particuliers', (select json_agg(x) from public.acces_particuliers x),
+  'demandes_activation', (select json_agg(x) from public.demandes_activation x),
+  'demandes_suppression', (select json_agg(x) from public.demandes_suppression x),
+  'paiements_archives', (select json_agg(x) from public.paiements_archives x),
+  'notes_abonnes', (select json_agg(x) from public.notes_abonnes x),
+  'commandes', (select json_agg(x) from public.commandes x),
+  'annonces', (select json_agg(x) from public.annonces x),
+  'copies_vip', (select json_agg(x) from public.copies_vip x),
+  'concours_blancs', (select json_agg(x) from public.concours_blancs x),
+  'epreuves_blanches', (select json_agg(x) from public.epreuves_blanches x),
+  'agent_reglages', (select json_agg(x) from public.agent_reglages x),
+  'agent_consignes', (select json_agg(x) from public.agent_consignes x),
+  'agent_echanges', (select json_agg(x) from public.agent_echanges x),
+  'copies_blanc', (select json_agg(x) from public.copies_blanc x),
+  'cartes_articles', (select json_agg(x) from public.cartes_articles x),
+  'cartes_progres', (select json_agg(x) from public.cartes_progres x),
+  'grand_oral', (select json_agg(x) from public.grand_oral x),
+  'qcm_progres', (select json_agg(x) from public.qcm_progres x),
+  'lectures', (select json_agg(x) from public.lectures x),
+  'pages_lues', (select json_agg(x) from public.pages_lues x),
+  'telechargements', (select json_agg(x) from public.telechargements x),
+  'documents_pages', (select json_agg(x) from public.documents_pages x),
+  'calendrier_concours', (select json_agg(x) from public.calendrier_concours x),
+  'echeances', (select json_agg(x) from public.echeances x),
+  'echeances_rappels', (select json_agg(x) from public.echeances_rappels x),
+  'emails_reglages', (select json_agg(x) from public.emails_reglages x),
+  'emails_alertes_depuis', (select json_agg(x) from public.emails_alertes_depuis x),
+  'emails_campagnes', (select json_agg(x) from public.emails_campagnes x),
+  'emails_envoyes', (select json_agg(x) from public.emails_envoyes x),
+  'essai_reglages', (select json_agg(x) from public.essai_reglages x),
+  'prospects', (select json_agg(to_jsonb(x) - 'ip') from public.prospects x),
+  'temoignages_admis', (select json_agg(x) from public.temoignages_admis x),
+  'facebook_publications', (select json_agg(x) from public.facebook_publications x),
+  'tiktok_publications', (select json_agg(x) from public.tiktok_publications x),
+  'push_envois', (select json_agg(x) from public.push_envois x),
+  'sauvegardes', (select json_agg(x) from public.sauvegardes x),
+  'journal_admin', (select json_agg(x order by x.id) from public.journal_admin x)
 ) as sauvegarde;

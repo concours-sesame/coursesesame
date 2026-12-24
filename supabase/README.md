@@ -66,7 +66,9 @@ dans ce dépôt** : le dépôt est public, les contenus vivent uniquement dans S
   l'appareil et le droit de lire le document (`fichier_autorise`, avec le jeton de l'abonné). Elle découpe le document
   en morceaux de 20 pages (`exclusif/pages/<contenu>/<empreinte du fichier>/<n>.pdf`, préparés à la première lecture),
   imprime la signature de l'abonné sur la page puis la transforme en image (PDFium en WebAssembly, chargé depuis
-  jsDelivr et contrôlé par son empreinte SHA-256) : le filigrane fait partie des pixels. Lecture à l'écran : 300 pages
+  jsDelivr et contrôlé par son empreinte SHA-256) : le filigrane fait partie des pixels. Il tient sur deux lignes :
+  nom, téléphone et e-mail, puis « compte XXXXXXXX » (les huit premiers signes de l'identifiant du compte, que la
+  recherche de l'administration retrouve) et la date. Lecture à l'écran : 300 pages
   différentes par jour (`noter_page_lue`, table `pages_lues`). Téléchargement : réservation par `reserver_telechargement`
   (sur 30 jours glissants, 20 pages en tout et 5 pages par document, valeurs données par `telechargement_limites`, table `telechargements`), puis chaque page
   réservée livrée en PDF image pendant 30 minutes. Nombre de pages gardé dans `documents_pages`.
@@ -93,6 +95,10 @@ dans ce dépôt** : le dépôt est public, les contenus vivent uniquement dans S
   PDF « Texte officiel » ou « Jurisprudence ») et `passages` (remplace le texte, page par page, de ces contenus).
   Le texte des textes officiels est ainsi préparé hors du navigateur : extraction par `pdftotext`, reconnaissance de
   caractères Tesseract (français) pour les pages scannées, puis `refresh materialized view public.passages_lexiques`.
+  Entretien du stockage (action `stockage`) : `alleger` efface, par lots de 40 documents, les morceaux de lecture que
+  personne n'a ouverts depuis 14 jours (`documents_dormants`, ouvrages de plus de 700 pages exclus) ; `pages` les refait
+  à la lecture suivante. À relancer quand la place manque. `supprimer` n'accepte un fichier de `copies/<compte>/` que si
+  le compte n'existe plus.
 - Textes de loidici.biz : `sources_loidici` (table privée, 5 879 pages relevées le 27 octobre 2026 par pg_net, voir la
   migration `20261027150000_sources_loidici.sql`), pour la rédaction des fiches de révision (`tools/fiches/README.md`).
   Recherche : `select id, titre from sources_loidici where to_tsvector('french', titre || ' ' || texte) @@ websearch_to_tsquery('french', '…')`.
@@ -121,7 +127,8 @@ dans ce dépôt** : le dépôt est public, les contenus vivent uniquement dans S
   Chaque épreuve peut être rattachée à un corrigé-type (`concours_blancs.corrige_id`, contenu programmé pour paraître à
   la fin de l'épreuve) ; `corrige_blanc` ne le livre qu'après la fin. Les corrigés se rattachent en SQL pour l'instant.
 - Sauvegarde automatique : `sauvegardes.prendre()`, chaque dimanche à 3 h (pg_cron `sauvegarde-hebdomadaire`), copie
-  les tables essentielles dans `sauvegardes.instantanes` (schéma privé, 8 emplacements réutilisés à tour de rôle).
+  les tables utiles dans `sauvegardes.instantanes` (schéma privé, 8 emplacements réutilisés à tour de rôle), sans les
+  adresses IP, les jetons TikTok, les clés de notification, les visites, les clics ni les textes que l'on sait refaire.
   Protège contre une erreur de manipulation, pas contre la perte du projet (voir la sauvegarde du README principal).
 
 ## Mise en service (faite le 9 octobre 2026)
@@ -221,3 +228,12 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 - L'administrateur la voit en tête de l'onglet Demandes et l'exécute (`admin_supprimer_compte_demande`) au plus tard 30 jours après, comme le promet la politique de confidentialité : les fichiers `copies/<abonné>/` sont effacés par l'interface de stockage, puis le compte et tout ce qui s'y rattache, par cascade.
 - Les paiements sont d'abord recopiés dans `paiements_archives`, sans nom, sans coordonnées et sans identifiant, pour la comptabilité.
 - Alerte e-mail à l'administrateur à chaque nouvelle demande de suppression (type `alerte_suppression`, migration `20261129140000_alerte_suppression.sql`, modèle `alerteSuppression` de la fonction `emails`, version 21).
+
+## Corrections de l'audit du 24 décembre 2026 (migration `20261224110000_corrections_audit.sql`)
+
+- Pannes réparées. L'annonce du jeudi et le réglage de l'essai gratuit échouaient sans bruit, car l'interface refuse un `UPDATE` sans condition (extension `safeupdate`). La relance d'inactivité ne partait plus. Le formulaire de la lettre d'information était refusé par une contrainte de `prospects`.
+- Compteurs publics plafonnés : 200 visites par minute, 10 000 par jour et 600 000 lignes (`enregistrer_visite`), 40 clics par heure et par visiteur, 60 par minute, 2 000 par jour et 200 000 lignes (`enregistrer_clic`). Au-delà, la mesure s'arrête sans gêner la page.
+- Adresse IP des formulaires (`inscription`, `fiche-offerte`, `mot-de-passe-oublie`) : lue dans l'en-tête posé par l'hébergeur, que le visiteur ne peut pas falsifier. Elle est effacée au bout d'un jour par la tâche pg_cron `effacement-adresses-ip`.
+- Copies VIP : 10 Mo par fichier, 16 fichiers et 50 Mo sur 30 jours glissants (`copie_vip_acceptee`, dans la règle de stockage du dépôt). Le site réduit les photos avant l'envoi.
+- Ancienne identité : à chaque changement de prénom, de nom ou de téléphone, le déclencheur `profils_garder_ancien` garde la précédente dans `profils_anciens` (lecture réservée à l'administrateur, dix par jour au plus, effacée avec le compte).
+- Sauvegarde : `tools/sauvegarde.sql` et `sauvegardes.prendre()` couvrent les mêmes tables. Toute nouvelle table à garder s'ajoute aux deux, ainsi qu'à la liste `AUTRES` de `tools/sauvegarde.py`, qui donne l'ordre de restauration.

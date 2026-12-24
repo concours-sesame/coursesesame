@@ -40,6 +40,10 @@ function cleSecrete(): string {
 const reponse = (corps: unknown, statut = 200) =>
   new Response(JSON.stringify(corps), { status: statut, headers: { ...CORS, "Content-Type": "application/json" } });
 const erreur = (message: string, statut = 400) => reponse({ error: message }, statut);
+// Adresse du visiteur : « cf-connecting-ip » est posée par Cloudflare et ne peut pas être imitée, à la différence de la
+// première valeur de « x-forwarded-for »
+const adresseIp = (req: Request) =>
+  (req.headers.get("cf-connecting-ip") ?? req.headers.get("x-real-ip") ?? (req.headers.get("x-forwarded-for") ?? "").split(",").pop() ?? "").trim() || "inconnue";
 const texte = (v: unknown, max: number) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 const esc = (t: unknown) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 
@@ -84,7 +88,7 @@ Deno.serve(async (req) => {
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return erreur("Adresse e-mail invalide.");
   if (whatsapp && !/^\+?[0-9]{8,15}$/.test(whatsapp)) return erreur("Numéro WhatsApp invalide.");
 
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "inconnue";
+  const ip = adresseIp(req);
   const { count, error: errCompte } = await service.from("prospects").select("id", { count: "exact", head: true })
     .eq("ip", ip).gte("cree_le", new Date(Date.now() - 3600_000).toISOString());
   if (errCompte) {

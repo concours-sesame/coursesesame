@@ -103,8 +103,12 @@ Deno.serve(async (req) => {
   // POST { action: "stockage", op: "lire", chemin } renvoie une adresse de lecture de dix minutes pour un fichier de
   // textes/, documents/, videos/ ou pages/ ; POST { action: "stockage", op: "supprimer", chemins: [...] } efface au plus
   // 200 fichiers de ces dossiers, et seulement ceux qu'aucun contenu ne désigne plus (contenus.fichier,
-  // documents_pages.fichier, ou dossier pages/ de la version en cours d'un document). Les copies des abonnés (copies/)
-  // et les images des réseaux sociaux ne sont jamais concernées.
+  // documents_pages.fichier, ou dossier pages/ de la version en cours d'un document). Les images des réseaux sociaux ne
+  // sont jamais concernées. Une copie d'abonné (copies/<compte>/) ne peut être effacée que si son compte n'existe plus.
+  // POST { action: "stockage", op: "lire_lot", chemins: [...] } renvoie des adresses d'une heure pour 500 fichiers au plus
+  // (copie de sauvegarde des PDF et des vidéos) ; POST { action: "stockage", op: "alleger", nombre } efface les morceaux
+  // de lecture de documents que plus aucun abonné n'ouvre (fonction SQL documents_dormants) : la fonction « pages » les
+  // refait depuis l'original à la lecture suivante.
   if (d.action === "stockage") {
     const dossierPermis = (c: string) => /^(textes|documents|videos|pages)\/[^\s]+$/.test(c) && !c.includes("..");
     if (d.op === "lire") {
@@ -113,20 +117,59 @@ Deno.serve(async (req) => {
       const { data, error } = await service.storage.from("exclusif").createSignedUrl(chemin, 600);
       return error ? json({ error: `Stockage ${error.message}` }, 404) : json({ url: data.signedUrl });
     }
+    const empreinte = async (s: string) =>
+      Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))))
+        .map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+    if (d.op === "lire_lot") {
+      const chemins = Array.isArray(d.chemins) ? (d.chemins as unknown[]).map(String) : [];
+      if (!chemins.length || chemins.length > 500 || !chemins.every(dossierPermis)) return json({ error: "De 1 à 500 chemins valides" }, 400);
+      const { data, error } = await service.storage.from("exclusif").createSignedUrls(chemins, 3600);
+      return error ? json({ error: `Stockage ${error.message}` }, 500) : json({ urls: data.map((x) => [x.path, x.error ? null : x.signedUrl]) });
+    }
+    if (d.op === "alleger") {
+      const nombre = Math.min(40, Math.max(1, Number(d.nombre) || 20));
+      const { data: dormants, error } = await service.rpc("documents_dormants");
+      if (error) return json({ error: `Base ${error.message}` }, 500);
+      const effaces: Record<string, number> = {};
+      for (const x of ((dormants ?? []) as { contenu_id: number; fichier: string }[]).slice(0, nombre)) {
+        const dossier = `pages/${x.contenu_id}/${await empreinte(x.fichier)}`;
+        const { data: liste, error: e1 } = await service.storage.from("exclusif").list(dossier, { limit: 100 });
+        if (e1) return json({ error: `Stockage ${e1.message}`, effaces }, 500);
+        const noms = (liste ?? []).filter((o) => /^\d+\.pdf$/.test(o.name)).map((o) => `${dossier}/${o.name}`);
+        if (!noms.length) continue;
+        const { data, error: e2 } = await service.storage.from("exclusif").remove(noms);
+        if (e2) return json({ error: `Stockage ${e2.message}`, effaces }, 500);
+        effaces[x.contenu_id] = (data ?? []).length;
+      }
+      return json({ restants: Math.max(0, (dormants ?? []).length - nombre), effaces });
+    }
     if (d.op === "supprimer") {
       const chemins = Array.isArray(d.chemins) ? (d.chemins as unknown[]).map(String) : [];
       if (!chemins.length || chemins.length > 200) return json({ error: "De 1 à 200 chemins" }, 400);
-      const { data: c1, error: e1 } = await service.from("contenus").select("fichier").not("fichier", "is", null).limit(100000);
-      const { data: c2, error: e2 } = await service.from("documents_pages").select("contenu_id, fichier").limit(100000);
-      if (e1 || e2 || !c1 || !c2) return json({ error: "Lecture des contenus impossible" }, 500);
+      // Une réponse de l'API est limitée à mille lignes : la recherche porte sur les seuls chemins demandés, par lots
+      const c1: { fichier: string }[] = [], c2: { contenu_id: number; fichier: string }[] = [];
+      for (let i = 0; i < chemins.length; i += 40) {
+        const lot = chemins.slice(i, i + 40);
+        const numeros = [...new Set(lot.map((c) => Number(c.match(/^pages\/(\d+)\//)?.[1] ?? 0)).filter(Boolean))];
+        const [a, b, e] = await Promise.all([
+          service.from("contenus").select("fichier").in("fichier", lot),
+          service.from("documents_pages").select("contenu_id, fichier").in("fichier", lot),
+          service.from("documents_pages").select("contenu_id, fichier").in("contenu_id", numeros),
+        ]);
+        if (a.error || b.error || e.error) return json({ error: "Lecture des contenus impossible" }, 500);
+        c1.push(...a.data);
+        c2.push(...b.data, ...e.data);
+      }
       const utilises = new Set<string>([...c1.map((x) => x.fichier), ...c2.map((x) => x.fichier)]);
-      const empreinte = async (s: string) =>
-        Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))))
-          .map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
       const prefixes = await Promise.all(c2.map(async (x) => `pages/${x.contenu_id}/${await empreinte(x.fichier)}/`));
+      const compteDe = (c: string) => c.match(/^copies\/([0-9a-f-]{36})\/[A-Za-z0-9._-]{1,120}$/)?.[1];
+      const comptes = [...new Set(chemins.map(compteDe).filter((x): x is string => !!x))];
+      const { data: presents, error: e3 } = await service.from("profils").select("id").in("id", comptes);
+      if (e3) return json({ error: "Lecture des comptes impossible" }, 500);
+      const orpheline = (c: string) => !!compteDe(c) && !presents.some((x) => x.id === compteDe(c));
       const refuses: string[] = [], aEffacer: string[] = [];
       for (const c of chemins) {
-        if (!dossierPermis(c) || utilises.has(c) || prefixes.some((p) => c.startsWith(p))) refuses.push(c);
+        if (!orpheline(c) && (!dossierPermis(c) || utilises.has(c) || prefixes.some((p) => c.startsWith(p)))) refuses.push(c);
         else aEffacer.push(c);
       }
       if (!aEffacer.length) return json({ effaces: [], refuses });

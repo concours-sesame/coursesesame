@@ -370,7 +370,7 @@ ${headApp(prefix)}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="${prefix}assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${prefix}assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? "\n" + STATS + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
+<link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? (stats === "visites" ? "" : "\n" + STATS) + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
 ${ld.map(jsonld).join("\n")}
 </head>
 <body data-root="${prefix}"${bodyAttrs}>
@@ -1766,8 +1766,9 @@ ${vitrine}
 </section>
 
 ${contactCTA(prefix)}`;
+  // Page où l'abonné saisit son mot de passe : aucun script de mesure d'audience, seulement notre relevé des visites
   write("espace-abonnes/index.html", page({
-    prefix, url, body, scripts: SCRIPTS_ESPACE,
+    prefix, url, body, scripts: SCRIPTS_ESPACE, stats: "visites",
     title: "Espace abonnés : corrigés, fiches, QCM et espace VIP",
     description: "Des sujets corrigés, des fiches de révision et des QCM chronométrés dès 500 FCFA la journée, et nos ouvrages complets à lire en ligne dans l'espace VIP.",
     ld: [breadcrumb([["Accueil", SITE], ["Espace abonnés", url]])]
@@ -1911,7 +1912,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>
 
     <h2 id="mesure-audience">Mesure d'audience</h2>
-    <p>Pour connaître la fréquentation du site, nous utilisons GoatCounter, un outil de mesure d'audience qui ne dépose aucun cookie et n'enregistre rien dans votre navigateur.</p>
+    <p>Pour connaître la fréquentation du site, nous utilisons GoatCounter, un outil de mesure d'audience qui ne dépose aucun cookie et n'enregistre rien dans votre navigateur. Il n'est pas présent sur les pages de l'espace abonnés.</p>
     <p>Il ne produit que des statistiques globales : pages consultées, site d'où vient le visiteur, navigateur, système, taille d'écran, langue et pays. Le pays est déduit de l'adresse IP, qui n'est pas conservée. Aucun visiteur ne peut être identifié ni suivi d'un site à l'autre.</p>
     <p>Ces statistiques sont hébergées en Europe, en Finlande et en Allemagne, et ne sont communiquées à personne.</p>
     <p>Nous tenons aussi notre propre relevé des pages vues, pour suivre la fréquentation en temps réel. À votre première visite, le site tire au hasard un identifiant anonyme et le garde dans votre navigateur, sans cookie. À chaque page, il enregistre dans notre base cet identifiant, l'adresse de la page, le site d'où vous venez et le type d'appareil (téléphone, tablette ou ordinateur). Votre adresse IP n'est pas conservée et rien ne permet de connaître votre identité. Si vous êtes connecté à votre compte abonné, la page vue est rattachée à votre compte.</p>
@@ -1919,12 +1920,13 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Ces relevés sont conservés 180 jours dans la base de l'espace abonnés, présentée plus bas, et ne sont consultables que par l'administrateur. Ils ne sont communiqués à personne. Pour effacer l'identifiant anonyme, effacez les données du site dans votre navigateur. La page d'administration de l'espace abonnés n'est pas mesurée.</p>
 
     <h2 id="espace-abonnes">Espace abonnés</h2>
-    <p>Pour utiliser l'espace abonnés, vous créez un compte avec votre prénom, votre nom, votre numéro de téléphone (WhatsApp), votre adresse e-mail et, si vous le souhaitez, le concours que vous préparez. Nous enregistrons aussi les dates et les paiements de votre abonnement.</p>
+    <p>Pour utiliser l'espace abonnés, vous créez un compte avec votre prénom, votre nom, votre numéro de téléphone (WhatsApp), votre adresse e-mail et, si vous le souhaitez, le concours que vous préparez. Nous enregistrons aussi les dates et les paiements de votre abonnement. Votre adresse IP est notée à la création du compte et lors d'une demande de mot de passe oublié, pour limiter les abus, puis effacée au bout d'un jour.</p>
     <p>Ces informations servent uniquement à gérer votre compte et votre abonnement, et à vous contacter à son sujet sur WhatsApp. Elles ne sont ni vendues ni cédées à quiconque.</p>
     <p>Elles sont conservées par notre prestataire Supabase, sur des serveurs situés en Europe. Votre mot de passe est enregistré sous une forme chiffrée que personne, pas même nous, ne peut lire. Quand vous le choisissez, nous vérifions qu'il ne figure pas dans une fuite de données connue, auprès du service Pwned Passwords : seuls les cinq premiers caractères d'une empreinte du mot de passe lui sont transmis, jamais le mot de passe lui-même.</p>
-    <p>Les vidéos, documents, fiches et QCM de l'espace affichent votre nom, votre numéro de téléphone et, sur les documents, les fiches et les QCM, votre adresse e-mail avec la date et l'heure de lecture, pour décourager leur diffusion. Ils sont réservés à votre usage personnel.</p>
+    <p>Les vidéos, documents, fiches et QCM de l'espace affichent votre nom, votre numéro de téléphone, la référence de votre compte (une suite de huit signes) et, sur les documents, les fiches et les QCM, votre adresse e-mail avec la date et l'heure de lecture, pour décourager leur diffusion. Ils sont réservés à votre usage personnel.</p>
+    <p>Si vous changez de prénom, de nom ou de numéro de téléphone dans votre compte, nous gardons ceux qui y figuraient avant, pour pouvoir retrouver l'origine d'une diffusion. Seul l'administrateur peut les consulter, et ils sont effacés avec votre compte.</p>
     <p>Un compte ne s'utilise que sur un appareil à la fois. Pour l'assurer, nous enregistrons la date de chaque connexion, l'heure de votre dernier passage sur l'espace abonnés et un identifiant technique de la session ouverte, sans aucune information sur l'appareil lui-même. Ces données servent aussi à repérer les comptes partagés.</p>
-    <p>Les documents s'affichent page par page. Chaque page vous est envoyée sous forme d'image portant votre nom, votre numéro de téléphone, votre adresse e-mail, ainsi que la date et l'heure. Nous enregistrons, jour par jour, les pages que vous lisez, pour appliquer la limite quotidienne de lecture. Lorsque vous téléchargez des pages, nous enregistrons la date, le document, les numéros des pages et une référence, qui figure aussi sur les pages téléchargées. Ces informations servent à appliquer les limites prévues par les conditions de vente et à retrouver l'origine d'une diffusion. Elles sont conservées chez Supabase, en Europe, et effacées avec votre compte.</p>
+    <p>Les documents s'affichent page par page. Chaque page vous est envoyée sous forme d'image portant votre nom, votre numéro de téléphone, votre adresse e-mail, la référence de votre compte, ainsi que la date et l'heure. Nous enregistrons, jour par jour, les pages que vous lisez, pour appliquer la limite quotidienne de lecture. Lorsque vous téléchargez des pages, nous enregistrons la date, le document, les numéros des pages et une référence, qui figure aussi sur les pages téléchargées. Ces informations servent à appliquer les limites prévues par les conditions de vente et à retrouver l'origine d'une diffusion. Elles sont conservées chez Supabase, en Europe, et effacées avec votre compte.</p>
 
     <h2 id="fiche-offerte">Fiche offerte</h2>
     <p>Certaines fiches de révision sont offertes en entier. Pour les recevoir, vous indiquez votre prénom et une adresse e-mail ou un numéro WhatsApp, et, si vous le souhaitez, le concours que vous préparez. Nous enregistrons aussi la date, la fiche demandée et l'adresse de la page. Votre adresse IP est notée pour limiter les abus, puis effacée au bout d'un jour.</p>
@@ -1951,6 +1953,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2 id="suppression">Durée de conservation et suppression du compte</h2>
     <p>Les informations de votre compte sont gardées tant que le compte existe. Vous pouvez demander à tout moment la correction de vos informations, sur WhatsApp ou dans la rubrique « Mon compte », et la suppression de votre compte, par le bouton « Supprimer mon compte » de cette même rubrique ou sur WhatsApp. La suppression est faite au plus tard 30 jours après la demande, et vous pouvez l'annuler jusque-là.</p>
     <p>La suppression efface votre compte et tout ce qui s'y rattache : profil, connexions, lectures, progression, téléchargements, copies, notifications et e-mails envoyés. Seuls les dates, montants et moyens de vos paiements sont gardés pour notre comptabilité, sans votre nom, sans vos coordonnées et sans aucun identifiant. Un abonnement en cours prend fin avec le compte et n'est pas remboursé, comme le prévoient les conditions de vente.</p>
+    <p>Pour pouvoir remettre l'espace abonnés en état après une panne ou une erreur, nous en faisons chaque semaine une copie de sauvegarde, gardée chez Supabase et dans un espace privé de l'éditeur chez Google. Elle ne sert qu'à cela et n'est communiquée à personne. Les données d'un compte supprimé peuvent encore y figurer, jusqu'à l'effacement des copies les plus anciennes.</p>
 
     <h2 id="reseaux-sociaux">Réseaux sociaux (Facebook et TikTok)</h2>
     <p>Nous publions nos vidéos et nos annonces sur nos propres pages Facebook et TikTok, par les interfaces officielles de ces services (Graph API de Meta, Login Kit et Content Posting API de TikTok). Ces publications partent de notre espace d'administration, à l'heure que nous avons programmée.</p>
@@ -1959,7 +1962,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <h2 id="credits">Crédits</h2>
     <p>Les polices Lora et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
 
-    <p class="legal-date">Mise à jour en novembre 2026.</p>
+    <p class="legal-date">Mise à jour en décembre 2026.</p>
   </div>
 </section>
 

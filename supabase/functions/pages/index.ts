@@ -1,5 +1,7 @@
 // Fonction « pages » : seule porte d'accès des abonnés aux documents PDF. Le fichier d'origine ne leur est jamais
-// envoyé : chaque page est signée à leur nom (nom, téléphone, e-mail, date et heure) puis transformée en image.
+// envoyé : chaque page est signée à leur nom (nom, téléphone, e-mail, référence du compte, date et heure) puis
+// transformée en image. La référence du compte vient de son identifiant : elle ne change jamais, même si l'abonné
+// modifie son nom ou son numéro.
 //   { action: "info", contenu }                 nombre de pages, pages lues aujourd'hui et plafond
 //   { action: "lire", contenu, page, echelle }  une page en PNG, comptée dans le plafond de lecture (300 par jour)
 //   { action: "reserver", contenu, pages }      réserve des pages à télécharger (20 pages sur 30 jours, 5 par document)
@@ -105,7 +107,7 @@ Deno.serve(async (req) => {
       }
       const quand = horodatage();
       const { profil } = await identite(service, uid);
-      const signature = latin(`${profil.prenom} ${profil.nom} · ${profil.telephone} · ${appelant.user.email ?? ""} · ${quand}`);
+      const signature = [latin(`${profil.prenom} ${profil.nom} · ${profil.telephone} · ${appelant.user.email ?? ""}`), latin(`compte ${reference(uid)} · ${quand}`)];
       const mention = latin(`Réservé à ${profil.prenom} ${profil.nom} · Les Cours Sésame et SAJ · Lecture en ligne, reproduction interdite`);
       const { octets, rang } = await morceauDe(service, c, page);
       const { png, points } = await pagePng(octets, rang, signature, mention, Number(d.echelle) === 3 ? 3 : 2);
@@ -127,6 +129,8 @@ Deno.serve(async (req) => {
   }
 });
 
+// Référence du compte : les huit premiers caractères de son identifiant (affichée aussi dans l'administration)
+const reference = (uid: string) => uid.slice(0, 8).toUpperCase();
 const horodatage = () =>
   new Date().toLocaleString("fr-FR", { timeZone: "Africa/Abidjan", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 
@@ -189,7 +193,7 @@ async function telecharger(service: SupabaseClient, lui: SupabaseClient, uid: st
   const c = await contenu(service, r.contenu_id);
   await autoriser(lui, c);
   const { profil } = await identite(service, uid);
-  const signature = latin(`${profil.prenom} ${profil.nom} · ${profil.telephone} · ${email} · ${horodatage()} · réf. ${r.id}`);
+  const signature = [latin(`${profil.prenom} ${profil.nom} · ${profil.telephone} · ${email}`), latin(`compte ${reference(uid)} · ${horodatage()} · téléchargement ${r.id}`)];
   const mention = latin(`Réservé à ${profil.prenom} ${profil.nom} · Les Cours Sésame et SAJ · Reproduction et diffusion interdites`);
   const { octets, rang } = await morceauDe(service, c, page);
   const pdf = await pagePdf(octets, rang, signature, mention, 2, latin(`${c.titre}, page ${page}`));

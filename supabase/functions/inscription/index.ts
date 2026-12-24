@@ -45,6 +45,10 @@ async function motDePasseFuite(mdp: string): Promise<boolean> {
 const reponse = (corps: unknown, statut = 200) =>
   new Response(JSON.stringify(corps), { status: statut, headers: { ...CORS, "Content-Type": "application/json" } });
 const erreur = (message: string, statut = 400) => reponse({ error: message }, statut);
+// Adresse du visiteur : « cf-connecting-ip » est posée par Cloudflare et ne peut pas être imitée, à la différence de la
+// première valeur de « x-forwarded-for »
+const adresseIp = (req: Request) =>
+  (req.headers.get("cf-connecting-ip") ?? req.headers.get("x-real-ip") ?? (req.headers.get("x-forwarded-for") ?? "").split(",").pop() ?? "").trim() || "inconnue";
 const texte = (v: unknown, max: number) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 
 Deno.serve(async (req) => {
@@ -77,7 +81,7 @@ Deno.serve(async (req) => {
   });
 
   // Limite par adresse IP sur une heure
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "inconnue";
+  const ip = adresseIp(req);
   const uneHeure = new Date(Date.now() - 3600_000).toISOString();
   const { count, error: errCompte } = await admin.from("journal_inscriptions")
     .select("id", { count: "exact", head: true }).eq("ip", ip).gte("cree_le", uneHeure);
