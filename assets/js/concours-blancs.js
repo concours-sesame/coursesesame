@@ -10,7 +10,7 @@
   const E = window.Espace;
   if (!racine) return;
   if (!E || !E.OUVERT) { racine.innerHTML = `<p class="ea-erreur">Les concours blancs sont momentanément indisponibles. Réessayez plus tard.</p>`; return; }
-  const { client, esc, toast, messageErreur, mettreEnForme, poserFiligrane } = E;
+  const { client, esc, toast, messageErreur, mettreEnForme, poserFiligrane, referenceCompte } = E;
   const ROOT = document.body.dataset.root || "";
   const $ = (s, el = racine) => el.querySelector(s);
   const $$ = (s, el = racine) => [...el.querySelectorAll(s)];
@@ -55,7 +55,7 @@
   function lire(id) { try { return JSON.parse(localStorage.getItem(cle(id))) || null; } catch (e) { return null; } }
   function ecrire(id, c) { try { localStorage.setItem(cle(id), JSON.stringify(c)); } catch (e) { /* stockage plein ou bloqué */ } }
 
-  let epreuves = [], acces = null, session = null, marque = "", choix = "magistrature", autreAppareil = false;
+  let epreuves = [], acces = null, session = null, marque = "", reference = "", choix = "magistrature", autreAppareil = false;
   let ouverte = null; // { e, copie, debutTic, minuteur }
 
   async function chargerAcces() {
@@ -74,6 +74,7 @@
     acces = !a.error && a.data === true;
     const pr = p.data || {};
     marque = [`${pr.prenom || ""} ${pr.nom || ""}`.trim(), pr.telephone, s.user.email].filter(Boolean).join(" · ");
+    reference = referenceCompte(s.user.id);
   }
 
   /* ---------- Liste des séries ---------- */
@@ -241,11 +242,11 @@
       const total = Object.keys(rep).length || 1;
       const note = Math.round(bonnes / total * 40) / 2;
       zone.innerHTML = `${bilan}<div class="ea-blanc-note"><b>${String(note).replace(".", ",")}/20</b><span>${bonnes} bonne${bonnes > 1 ? "s" : ""} réponse${bonnes > 1 ? "s" : ""} sur ${total}${vides ? `, ${vides} sans réponse` : ""}. La justification de chaque ${o.e.epreuve === "cmc" ? "réponse" : "affirmation"} s'affiche sous la question.</span></div>`;
-      poserFiligrane($(".cb-items"), marque);
+      poserFiligrane($(".cb-items"), marque, reference);
       return;
     }
     zone.innerHTML = `${bilan}<h3 class="cb-corrige-titre">Corrigé</h3><div class="cb-corrige">${mettreEnForme(data)}</div>`;
-    poserFiligrane($(".cb-corrige"), marque);
+    poserFiligrane($(".cb-corrige"), marque, reference);
   }
 
   /* ---------- Actions ---------- */

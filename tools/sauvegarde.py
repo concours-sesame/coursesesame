@@ -9,9 +9,9 @@ Mode d'emploi
   2. Enregistrer le résultat dans un fichier (le connecteur le fait seul quand il est long).
   3. python3 -I tools/sauvegarde.py <fichier du résultat> <dossier de sortie> [--drive]
 
-Avec --drive, le script prépare aussi un sous-dossier « drive » de fichiers texte courts, à envoyer un par un
-avec le connecteur Google Drive (qui ne transmet que du texte recopié) : un CSV par tableau, converti en feuille
-Google Sheets à l'envoi, et le fichier de restauration découpé en parties autonomes, à lancer dans l'ordre.
+Avec --drive, le script prépare aussi un sous-dossier « drive » de fichiers à envoyer un par un avec le connecteur
+Google Drive (qui accepte des fichiers de 7 Mo au plus) : un CSV par tableau, et le fichier de restauration découpé
+en parties autonomes, à lancer dans l'ordre.
 
 Le dossier de sortie doit être HORS du dépôt (il est public) : ces fichiers contiennent les noms,
 téléphones et e-mails des abonnés. Nécessite openpyxl.
@@ -30,6 +30,21 @@ from openpyxl.utils import get_column_letter
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
+
+# Les autres tables : (nom, la colonne « id » est numérotée par la base). L'ordre suit les rattachements d'une table à
+# l'autre (une lecture vient après son contenu, une copie après son concours blanc).
+AUTRES = [
+    ("profils_anciens", True), ("parrainages", False), ("acces_particuliers", False), ("demandes_activation", True),
+    ("demandes_suppression", True), ("paiements_archives", True), ("notes_abonnes", False), ("commandes", True),
+    ("annonces", True), ("copies_vip", True), ("concours_blancs", True), ("epreuves_blanches", True),
+    ("agent_reglages", False), ("agent_consignes", False), ("agent_echanges", True), ("copies_blanc", True),
+    ("cartes_articles", True), ("cartes_progres", False), ("grand_oral", True), ("qcm_progres", False),
+    ("lectures", True), ("pages_lues", False), ("telechargements", True), ("documents_pages", False),
+    ("calendrier_concours", True), ("echeances", True), ("echeances_rappels", False), ("emails_reglages", False),
+    ("emails_alertes_depuis", False), ("emails_campagnes", False), ("emails_envoyes", True),
+    ("essai_reglages", False), ("prospects", True), ("temoignages_admis", True), ("facebook_publications", True),
+    ("tiktok_publications", True), ("push_envois", False), ("sauvegardes", True), ("journal_admin", True),
+]
 
 
 def lire_resultat(chemin):
@@ -54,8 +69,19 @@ def lire_resultat(chemin):
         brut = brut["sauvegarde"]
     if isinstance(brut, str):
         brut = json.loads(brut)
-    return {k: brut.get(k) or [] for k in ("utilisateurs", "profils", "admins", "abonnements",
-                                          "suspensions", "contenus")}
+    d = {k: brut.get(k) or [] for k in ["utilisateurs", "profils", "admins", "abonnements", "suspensions",
+                                        "contenus"] + [t for t, _ in AUTRES]}
+    # Une table ajoutée à la requête mais pas à la liste ci-dessus serait perdue sans bruit : on s'arrête
+    inconnues = sorted(set(brut) - set(d))
+    if inconnues:
+        sys.exit("Tables sans ordre de restauration dans tools/sauvegarde.py : " + ", ".join(inconnues))
+    return d
+
+
+def autres(d):
+    """Nombre de tables non vides et de lignes, en dehors des comptes, abonnements, suspensions et contenus."""
+    pleines = [len(d[t]) for t, _ in AUTRES if d[t]]
+    return len(pleines), sum(pleines)
 
 
 def heure(s):
@@ -153,11 +179,16 @@ def classeur(d, jour, jour_long, nom):
         (f"Suspensions. {len(d['suspensions'])}.", False),
         (f"Contenus. {len(d['contenus'])} contenus exclusifs (titres, matières, chemins des fichiers, "
          "textes des QCM).", False),
+        ("Autres données. {} lignes de {} tables (demandes, commandes, copies, concours blancs, progression, "
+         "lectures, e-mails, publications, journal), gardées dans le fichier .sql seulement.".format(
+             *reversed(autres(d))), False),
         ("", False),
         ("Ce que ce fichier ne contient pas", True),
         (f"Les PDF eux-mêmes ({fichiers} fichiers du compartiment exclusif). Gardez vos PDF d'origine à part.",
          False),
         ("Les mots de passe des abonnés. Supabase les garde chiffrés, ils ne sont pas exportables.", False),
+        ("Les adresses IP, les jetons TikTok, les clés de notification, les sessions ouvertes, les relevés de "
+         "visites et de clics.", False),
         ("", False),
         ("Confidentialité", True),
         ("Ce fichier contient des données personnelles d'abonnés. Ne le partagez avec personne et ne "
@@ -192,9 +223,13 @@ def bloc(table, lignes, identite):
         return f"-- {table} : aucune ligne.\n\n"
     js = json.dumps(lignes, ensure_ascii=False)
     assert "$sauvegarde$" not in js
-    s = (f"insert into public.{table}{' overriding system value' if identite else ''}\n"
+    # Sans les déclencheurs de la table : remettre un abonnement ne doit ni offrir de nouveau une récompense de
+    # parrainage, ni écrire dans le journal. Les rattachements entre tables restent vérifiés.
+    s = (f"alter table public.{table} disable trigger user;\n"
+         f"insert into public.{table}{' overriding system value' if identite else ''}\n"
          f"select * from json_populate_recordset(null::public.{table}, $sauvegarde${js}$sauvegarde$)\n"
-         "on conflict do nothing;\n")
+         "on conflict do nothing;\n"
+         f"alter table public.{table} enable trigger user;\n")
     if identite:
         s += (f"select setval(pg_get_serial_sequence('public.{table}', 'id'), "
               f"greatest((select max(id) from public.{table}), 1));\n")
@@ -211,6 +246,9 @@ def entete(jour_long):
            "-- comptes doivent avoir été recréés dans Authentication avec les mêmes identifiants (liste\n"
            "-- ci-dessous), sinon les profils ne peuvent pas leur être rattachés.\n"
            "-- Les lignes déjà présentes sont ignorées (on conflict do nothing) : on peut relancer sans doublon.\n"
+           "-- Sur une base refaite avec les migrations, les réglages (agent_reglages, emails_reglages,\n"
+           "-- emails_alertes_depuis, emails_campagnes, essai_reglages) existent déjà avec leurs valeurs de\n"
+           "-- départ : vider ces cinq tables avant de lancer la restauration pour retrouver ceux de la sauvegarde.\n"
            "--\n")
 
 
@@ -226,20 +264,26 @@ def restauration(d, jour_long):
     sql += bloc("abonnements", d["abonnements"], True)
     sql += bloc("suspensions", d["suspensions"], True)
     sql += bloc("contenus", d["contenus"], True)
+    for table, identite in AUTRES:
+        sql += bloc(table, d[table], identite)
     return sql + "commit;\n"
 
 
-def restauration_parties(d, jour_long, taille=30000):
+def restauration_parties(d, jour_long, taille=3_000_000):
     """Le fichier de restauration en parties autonomes de taille limitée (chacune dans sa propre transaction).
-    La première porte les comptes, les abonnements et les suspensions ; les suivantes, les contenus."""
+    La première porte les comptes, les abonnements et les suspensions ; les suivantes, les contenus puis les
+    autres tables, une table trop longue étant partagée entre plusieurs parties."""
     groupes, groupe, poids = [], [], 0
-    for c in d["contenus"]:
-        n = len(json.dumps(c, ensure_ascii=False))
-        if groupe and poids + n > taille:
-            groupes.append(groupe)
-            groupe, poids = [], 0
-        groupe.append(c)
-        poids += n
+    for table, identite in [("contenus", True)] + AUTRES:
+        for ligne in d[table]:
+            n = len(json.dumps(ligne, ensure_ascii=False).encode("utf8"))
+            if groupe and poids + n > taille:
+                groupes.append(groupe)
+                groupe, poids = [], 0
+            if not groupe or groupe[-1][0] != table:
+                groupe.append((table, [], identite))
+            groupe[-1][1].append(ligne)
+            poids += n
     if groupe:
         groupes.append(groupe)
     total = 1 + len(groupes)
@@ -250,13 +294,13 @@ def restauration_parties(d, jour_long, taille=30000):
                + bloc("abonnements", d["abonnements"], True) + bloc("suspensions", d["suspensions"], True)
                + "commit;\n"]
     for k, g in enumerate(groupes, 2):
-        parties.append(titre(k, f"contenus {g[0]['id']} à {g[-1]['id']}") + "\nbegin;\n\n"
-                       + bloc("contenus", g, True) + "commit;\n")
+        objet = g[0][0] if len(g) == 1 else f"de {g[0][0]} à {g[-1][0]}"
+        parties.append(titre(k, objet) + "\nbegin;\n\n" + "".join(bloc(*b) for b in g) + "commit;\n")
     return parties
 
 
 def pour_drive(d, jour, jour_long, nom, dossier):
-    """Fichiers texte courts pour le connecteur Google Drive. Renvoie (nom, taille, empreinte) de chacun."""
+    """Fichiers pour le connecteur Google Drive. Renvoie (nom, taille, empreinte) de chacun."""
     dossier.mkdir(parents=True, exist_ok=True)
     for vieux in dossier.glob(f"{nom}_*"):
         vieux.unlink()
@@ -311,6 +355,7 @@ def main():
           f"{len(d['abonnements'])} abonnements dont {en_cours} en cours, "
           f"{sum(b['montant'] or 0 for b in valables)} F au total, {len(d['suspensions'])} suspension(s), "
           f"{len(d['contenus'])} contenus dont {sum(1 for c in d['contenus'] if c['fichier'])} fichiers.")
+    print("Autres données : {} lignes de {} tables.".format(*reversed(autres(d))))
 
 
 if __name__ == "__main__":

@@ -84,8 +84,10 @@ function alleger(page: PDFPage) {
   }
 }
 
-// Page « rang » (0 à 19) d'un morceau, signée puis dessinée en pixels (échelle 2 : 144 points par pouce)
-async function pixels(octetsMorceau: Uint8Array, rang: number, signature: string, mention: string, echelle: number) {
+// Page « rang » (0 à 19) d'un morceau, signée puis dessinée en pixels (échelle 2 : 144 points par pouce).
+// La signature tient sur deux lignes, pour rester entière dans la largeur de la page.
+const PENTE = 24;
+async function pixels(octetsMorceau: Uint8Array, rang: number, signature: string[], mention: string, echelle: number) {
   const src = await PDFDocument.load(octetsMorceau, { ignoreEncryption: true });
   const doc = await PDFDocument.create();
   const [page] = await doc.copyPages(src, [rang]);
@@ -93,11 +95,16 @@ async function pixels(octetsMorceau: Uint8Array, rang: number, signature: string
   const police = await doc.embedFont(StandardFonts.HelveticaBold);
   const { width, height } = page.getSize();
   const taille = Math.max(8, Math.min(width, height) / 50);
-  const largeur = police.widthOfTextAtSize(signature, taille);
+  const largeur = Math.max(...signature.map((l) => police.widthOfTextAtSize(l, taille)));
+  const interligne = taille * 1.35, angle = (PENTE * Math.PI) / 180;
   const encre = rgb(0.06, 0.16, 0.36);
   for (let y = -height; y < height * 1.5; y += taille * 7) {
     for (let x = -width; x < width * 1.5; x += largeur + taille * 6) {
-      page.drawText(signature, { x, y, size: taille, font: police, color: encre, opacity: 0.13, rotate: degrees(24) });
+      signature.forEach((ligne, i) =>
+        page.drawText(ligne, {
+          x: x + i * interligne * Math.sin(angle), y: y - i * interligne * Math.cos(angle),
+          size: taille, font: police, color: encre, opacity: 0.13, rotate: degrees(PENTE),
+        }));
     }
   }
   page.drawText(mention, { x: 18, y: 10, size: Math.max(6, taille * 0.8), font: police, color: encre, opacity: 0.65 });
@@ -160,7 +167,7 @@ function bloc(type: string, donnees: Uint8Array): Uint8Array {
   return b;
 }
 
-export async function pagePng(octetsMorceau: Uint8Array, rang: number, signature: string, mention: string, echelle: number) {
+export async function pagePng(octetsMorceau: Uint8Array, rang: number, signature: string[], mention: string, echelle: number) {
   const p = await pixels(octetsMorceau, rang, signature, mention, echelle);
   const entete = new Uint8Array(13);
   const v = new DataView(entete.buffer);
@@ -175,7 +182,7 @@ export async function pagePng(octetsMorceau: Uint8Array, rang: number, signature
   return { png, points: p.points };
 }
 
-export async function pagePdf(octetsMorceau: Uint8Array, rang: number, signature: string, mention: string, echelle: number, titre: string) {
+export async function pagePdf(octetsMorceau: Uint8Array, rang: number, signature: string[], mention: string, echelle: number, titre: string) {
   const p = await pixels(octetsMorceau, rang, signature, mention, echelle);
   const doc = await PDFDocument.create();
   const [l, h] = p.points;

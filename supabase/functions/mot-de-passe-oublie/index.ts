@@ -31,6 +31,10 @@ function cleSecrete(): string {
 }
 const json = (corps: unknown, statut = 200) =>
   new Response(JSON.stringify(corps), { status: statut, headers: { ...CORS, "Content-Type": "application/json" } });
+// Adresse du visiteur : « cf-connecting-ip » est posée par Cloudflare et ne peut pas être imitée, à la différence de la
+// première valeur de « x-forwarded-for »
+const adresseIp = (req: Request) =>
+  (req.headers.get("cf-connecting-ip") ?? req.headers.get("x-real-ip") ?? (req.headers.get("x-forwarded-for") ?? "").split(",").pop() ?? "").trim() || "inconnue";
 const esc = (t: unknown) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 const MESSAGE = "Si un compte existe avec cette adresse, un e-mail vient de lui être envoyé avec un lien pour choisir un nouveau mot de passe. Pensez à regarder dans les courriers indésirables.";
 
@@ -48,7 +52,7 @@ Deno.serve(async (req) => {
   if (!Deno.env.get("BREVO_API_KEY")) return json({ error: "L'envoi d'e-mails est indisponible. Écrivez-nous sur WhatsApp." }, 503);
 
   const service = createClient(Deno.env.get("SUPABASE_URL")!, cleSecrete(), { auth: { persistSession: false, autoRefreshToken: false } });
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "inconnue";
+  const ip = adresseIp(req);
   const uneHeure = new Date(Date.now() - 3600_000).toISOString();
   const [parEmail, parIp] = await Promise.all([
     service.from("journal_mot_de_passe").select("id", { count: "exact", head: true }).eq("email", email).gte("cree_le", uneHeure),

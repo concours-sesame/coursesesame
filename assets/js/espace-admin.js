@@ -7,7 +7,7 @@
   if (!racine) return;
   const E = window.Espace;
   if (!E || !E.OUVERT) { racine.innerHTML = `<div class="ea-carte-info"><h3>L'espace abonnés n'est pas encore configuré.</h3></div>`; return; }
-  const { client, esc, dateFr, auj, joursJusqua, fcfa, numeroWa, lienWa, TYPES, CONC, nomConcours, icone, messageErreur, erreurFonction, toast, ouvrirContenu, lienSur, lireQcm } = E;
+  const { client, esc, dateFr, auj, joursJusqua, fcfa, numeroWa, lienWa, TYPES, CONC, nomConcours, icone, messageErreur, erreurFonction, toast, ouvrirContenu, lienSur, lireQcm, referenceCompte } = E;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const ROOT = document.body.dataset.root || "";
@@ -79,6 +79,8 @@
   // Jours restants (aujourd'hui compris) ; pendant une suspension, jours gardés en réserve
   // Accès offert (sans VIP) : copie du mois et ouvrages, sauf ceux réservés au VIP (table acces_particuliers)
   let accesOfferts = new Map();
+  // Identités d'avant chaque changement de nom ou de numéro (table profils_anciens), pour rattacher un filigrane à son compte
+  let anciens = new Map();
   // Demandes de suppression de compte envoyées par les abonnés (« Mon compte »), à exécuter sous 30 jours
   let suppressions = [];
   const accesOffert = a => { const x = accesOfferts.get(a.user_id); return x && (!x.jusqu_au || x.jusqu_au >= auj()) ? x : null; };
@@ -232,6 +234,11 @@
     if (err) throw err;
     abonnes = a.data;
     try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
+    try {
+      const r = await client.from("profils_anciens").select("user_id, modifie_le, prenom, nom, telephone").order("modifie_le", { ascending: false }).limit(1000);
+      anciens = new Map();
+      for (const x of r.error ? [] : r.data) anciens.set(x.user_id, [...(anciens.get(x.user_id) || []), x]);
+    } catch (e) { anciens = new Map(); }
     try { const r = await client.from("demandes_suppression").select("id, user_id, cree_le, motif").eq("statut", "en_attente").order("cree_le"); suppressions = r.error ? [] : r.data; } catch (e) { suppressions = []; }
     // Périodes VIP (admin_periodes_vip) : marque vip sur chaque paiement
     const vips = new Set((pvip.data || []).map(x => x.id));
@@ -1009,7 +1016,7 @@
         ${filtre === "anciens" && liste.length ? `<button class="btn btn-ghost btn-sm ad-danger" type="button" data-action="supprimer-anciens">Supprimer ces ${liste.length} comptes</button>` : ""}
       </div>
       <div class="ad-outils">
-        <label class="search"><span class="sr-only">Rechercher un abonné</span>${icone("i-search")}<input type="search" id="adRecherche" placeholder="Nom, numéro ou e-mail" value="${esc(recherche)}" autocomplete="off"></label>
+        <label class="search"><span class="sr-only">Rechercher un abonné</span>${icone("i-search")}<input type="search" id="adRecherche" placeholder="Nom, numéro, e-mail ou compte du filigrane" value="${esc(recherche)}" autocomplete="off"></label>
         <div class="chips" role="group" aria-label="Filtrer les abonnés">${FILTRES.map(([v, l, f]) => `<button class="chip" type="button" data-filtre="${v}" aria-pressed="${filtre === v}">${l}<span class="n">${abonnes.filter(f).length}</span></button>`).join("")}</div>
       </div>
       <div class="ad-liste">${liste.length ? liste.map(ligneAbonne).join("") : `<p class="ea-vide">Aucun compte ${abonnes.length ? "ne correspond." : "pour le moment. Les comptes créés sur l'espace abonnés apparaîtront ici."}</p>`}</div>`;
@@ -1017,7 +1024,9 @@
   function listeFiltree() {
     const q = recherche.toLowerCase().replace(/\s+/g, "");
     const test = (FILTRES.find(f => f[0] === filtre) || FILTRES[0])[2];
-    return abonnes.filter(test).filter(a => !q || `${a.prenom}${a.nom}${a.telephone}${a.email}`.toLowerCase().replace(/\s+/g, "").includes(q));
+    // « compte 1A2B3C4D », lu sur un filigrane, retrouve le compte ; une ancienne identité aussi
+    const ref = q.replace(/^compte/, ""), identites = a => [a, ...(anciens.get(a.user_id) || [])].map(x => `${x.prenom || ""}${x.nom || ""}${x.telephone || ""}`).join(" ");
+    return abonnes.filter(test).filter(a => !q || `${identites(a)}${a.email}`.toLowerCase().replace(/\s+/g, "").includes(q) || (ref.length >= 4 && a.user_id.startsWith(ref)));
   }
   function ligneAbonne(a) {
     const s = statut(a);
@@ -1025,7 +1034,8 @@
     return `<article class="ad-ligne" data-uid="${esc(a.user_id)}">
         <div class="ad-ident">
           <div class="ad-nom"><b>${esc(a.prenom)} ${esc(a.nom)}</b>${estVipAbonne(a) ? `<span class="ea-vip-marque">VIP</span>` : ""}<span class="ad-badge ad-${s.cle}">${esc(s.texte)}</span>${demandeDe(a.user_id) ? `<span class="ad-badge ad-demande">Demande d'activation</span>` : ""}${a.appareils >= SEUIL_PARTAGE ? `<span class="ad-badge ad-partage" title="Chaque nouvel appareil déconnecte le précédent. Un nombre élevé peut signaler un compte partagé.">${a.appareils} appareils en 7 jours</span>` : ""}</div>
-          <small><a href="https://wa.me/${numeroWa(a.telephone)}" target="_blank" rel="noopener">${esc(a.telephone)}</a> · ${esc(a.email)}${a.concours ? " · " + esc(nomConcours(a.concours)) : ""} · inscrit le ${dateFr(a.inscrit_le)}${Number(a.nb_paiements) ? ` · ${a.nb_paiements} paiement${a.nb_paiements > 1 ? "s" : ""}, ${fcfa(a.total_paye)}` : ""} · ${enLigne(a) ? "<b class=\"ad-vert\">en ligne</b>" : `dernier passage : ${ilYa(a.vu_le || a.derniere_connexion)}`}${lecturesRecentes(l => l.user_id === a.user_id) ? ` · ${pluriel(lecturesRecentes(l => l.user_id === a.user_id), "ouverture")} en 30 jours` : ""}</small>
+          <small><a href="https://wa.me/${numeroWa(a.telephone)}" target="_blank" rel="noopener">${esc(a.telephone)}</a> · ${esc(a.email)}${a.concours ? " · " + esc(nomConcours(a.concours)) : ""} · inscrit le ${dateFr(a.inscrit_le)} · compte ${referenceCompte(a.user_id)}${Number(a.nb_paiements) ? ` · ${a.nb_paiements} paiement${a.nb_paiements > 1 ? "s" : ""}, ${fcfa(a.total_paye)}` : ""} · ${enLigne(a) ? "<b class=\"ad-vert\">en ligne</b>" : `dernier passage : ${ilYa(a.vu_le || a.derniere_connexion)}`}${lecturesRecentes(l => l.user_id === a.user_id) ? ` · ${pluriel(lecturesRecentes(l => l.user_id === a.user_id), "ouverture")} en 30 jours` : ""}</small>
+          ${anciens.has(a.user_id) ? `<p class="ad-demande-ligne">Ancienne identité, ${anciens.get(a.user_id).slice(0, 3).map(x => `${esc(x.prenom || "")} ${esc(x.nom || "")} ${esc(x.telephone || "")}, changée le ${dateFr(String(x.modifie_le).slice(0, 10))}`).join(" ; ")}</p>` : ""}
           ${notes.get(a.user_id) ? `<p class="ad-note-privee"><b>Note</b> ${esc(notes.get(a.user_id))}</p>` : ""}
           ${demandeDe(a.user_id) ? `<p class="ad-demande-ligne">Demande du ${dateFr(demandeDe(a.user_id).cree_le)}, ${detailDemande(demandeDe(a.user_id))}</p>` : ""}
         </div>
