@@ -797,7 +797,7 @@
   const RE_VOLUME = /,\s*volume\s+\d+\s*:.*$/i;
   async function apercuHTML() {
     const { data, error } = await client.rpc("apercu_contenus");
-    if (error) return "";
+    if (error || !data) return "";
     if (!data.length) return `<div class="ea-apercu"><h3>Au programme</h3><p class="ea-vide">Les premiers contenus exclusifs sont en préparation. Créez votre compte dès maintenant pour y accéder dès leur publication.</p></div>`;
     // L'aperçu ne transmet pas le texte des contenus : un QCM s'y reconnaît à sa matière
     const rubriqueApercu = c => /^QCM/i.test(c.matiere || "") ? "qcm" : rubrique(c);
