@@ -54,6 +54,7 @@
       [/^Les (\d+ Cas Pratiques Corrigés) de la Magistrature$/i, "Magistrature"],
       [/^Le Droit Administratif en 125 Dissertations Corrigées, (Tome [IV]+)$/i, "125 dissertations · Droit administratif"],
       [/^La (Logique)$/i, "Entraînement"],
+      [/^Épreuve de Spécialité (Trésor), .+$/i, "Épreuve de spécialité"],
       [/^Les Annales INFJ, (.+?)(?:, Édition [\d-]+)?$/i, "Annales INFJ"]
     ];
     for (const [re, serie] of rules) {
@@ -66,7 +67,7 @@
   // Première page réelle de l'ouvrage (rendue depuis son extrait gratuit) : assets/img/pages/<extrait>.jpg
   const pageImage = o => o.extrait ? o.extrait.replace(/\.pdf$/, "") : "";
   // Pages au format portrait (les autres sont à l'italienne)
-  const PORTRAIT = ["annales-magistrature", "resume-informatique-2027", "resume-fonction-publique-2027", "resume-droit-penitentiaire-2027", "annales-infj-oj-opeaj-droit-administratif", "qcm-preselection-magistrature-2027", "qcm-preselection-ena-2027", "guide-droit-penitentiaire-2027", "resume-sog-2027", "resume-pecos-2027", "oral-greffe-cycle-moyen-2026", "guide-methodologique-infj-2026"];
+  const PORTRAIT = ["annales-magistrature", "resume-informatique-2027", "resume-fonction-publique-2027", "resume-droit-penitentiaire-2027", "annales-infj-oj-opeaj-droit-administratif", "qcm-preselection-magistrature-2027", "qcm-preselection-ena-2027", "guide-droit-penitentiaire-2027", "resume-sog-2027", "resume-pecos-2027", "oral-greffe-cycle-moyen-2026", "guide-methodologique-infj-2026", "specialite-tresor-cms-ena-2027"];
 
   // Couverture composée, lisible en vignette : collection, titre en grand, concours. Trois habillages dans la charte :
   // papier (résumés, manuels, guides), marine (annales et recueils de sujets corrigés), or (ouvrages VVIP).
