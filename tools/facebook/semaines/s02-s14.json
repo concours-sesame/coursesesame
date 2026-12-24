@@ -647,15 +647,15 @@
  {
   "rubrique": "Méthode",
   "titre": "Méthode : SOG : identifier le type de sujet",
-  "message": "La méthode du mardi : identifier le type de sujet en SOG.\n\nAvant tout plan, lisez la consigne et les termes du sujet :\n• deux unités de sens reliées, par exemple « Discipline et réussite », donnent un sujet de type 3 ;\n• la consigne « Commentez » seule, sans antithèse intégrée dans la citation, appelle un plan d'inventaire ;\n• une consigne trompeuse se traite en type 1.\n\nSe tromper de type, c'est se tromper de plan : c'est l'erreur qui coûte le plus de points.\n\nLes Cours Sésame et SAJ",
+  "message": "La méthode du mardi : identifier le type de sujet en SOG.\n\nAvant tout plan, lisez la consigne et les termes du sujet.\n• Deux termes réunis sans consigne, par exemple « Discipline et réussite », donnent un sujet de type 5, la confrontation de notions.\n• Deux idées dans l'énoncé donnent un sujet de type 3, quelle que soit la consigne.\n• La consigne « Commentez » seule, sans antithèse intégrée dans la citation, appelle un plan d'inventaire.\n• Une consigne trompeuse se traite en type 1.\n\nSe tromper de type, c'est se tromper de plan. C'est l'erreur qui coûte le plus de points.\n\nLes Cours Sésame et SAJ",
   "visuel": {
    "fond": "cream",
    "etiquette": "La méthode du mardi",
    "titre": "SOG : identifier le type de sujet",
    "etapes": [
     [
-     "Deux unités de sens",
-     "Par exemple « Discipline et réussite » : type 3"
+     "Deux termes, sans consigne",
+     "Par exemple « Discipline et réussite » : type 5"
     ],
     [
      "« Commentez » seul",
@@ -2710,8 +2710,8 @@
  },
  {
   "rubrique": "Ouvrage",
-  "titre": "Ouvrage : Le Résumé de SOG aux Concours Administratifs",
-  "message": "L'ouvrage de la semaine : Le Résumé de SOG aux Concours Administratifs.\n\nSynthèse complète des thèmes de culture générale les plus fréquents aux concours. Fiches structurées, arguments clés et exemples d'actualité pour construire des dissertations solides.\n\nPrix : 10 000 FCFA.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
+  "titre": "Ouvrage : Le Résumé de SOG aux Concours Administratifs, Édition 2027",
+  "message": "L'ouvrage de la semaine : Le Résumé de SOG aux Concours Administratifs, Édition 2027.\n\nOuvrage de 335 pages. La méthode du Sujet d'Ordre Général en dix points, puis 56 fiches sur les grands thèmes de culture générale (politique, justice, économie, société, numérique, environnement, valeurs), chacune avec ses définitions, ses repères vérifiés et sourcés, ses arguments pour et contre, ses citations et deux plans détaillés. Banque de 112 citations et lexique de 312 notions. À lire en ligne dans l'espace abonnés, avec tout abonnement.\n\nPrix : 15 000 FCFA.\n\nUn extrait gratuit est à lire sur la page de l'ouvrage.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
   "lien": "https://coursesesame.com/ouvrages/le-resume-de-sog-aux-concours-administratifs/",
   "n": "s09-10",
   "prevue": "2026-12-27T19:30:00Z",
@@ -3061,9 +3061,9 @@
  },
  {
   "rubrique": "Ouvrage",
-  "titre": "Ouvrage : Le Résumé d'Aptitude Verbale aux Concours Administratifs",
-  "message": "L'ouvrage de la semaine : Le Résumé d'Aptitude Verbale aux Concours Administratifs.\n\nPréparation aux épreuves de compréhension et d'expression verbale. Vocabulaire, synonymes, antonymes, textes à trous et exercices de rédaction.\n\nPrix : 10 000 FCFA.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
-  "lien": "https://coursesesame.com/ouvrages/le-resume-d-aptitude-verbale-aux-concours-administratifs/",
+  "titre": "Ouvrage : Le Guide d'Aptitude Verbale",
+  "message": "L'ouvrage de la semaine : Le Guide d'Aptitude Verbale.\n\nL'aptitude verbale pour réussir la présélection, en 40 thèmes regroupés en cinq parties : le vocabulaire (synonymes, antonymes, paronymes, homonymes, sens des mots, formation, racines, vocabulaire juridique), l'orthographe (accents, homophones, pluriels, accords, tout et même), la grammaire et la conjugaison (accord du sujet, participe passé, temps, subjonctif, concordance, pronoms, ponctuation), le raisonnement verbal (analogies, intrus, connecteurs, ordre des phrases, compréhension de texte, figures de style) et l'expression (expressions, proverbes, pléonasmes, anglicismes, niveaux de langue, locutions latines, style administratif). Chaque thème : un cours en tableaux, 25 QCM et des corrigés commentés. Au total 1 000 QCM, avec tableaux de conjugaison, grille de suivi et index. Édition 2027, 169 pages, A4 paysage.\n\nPrix : 12 000 FCFA.\n\nUn extrait gratuit est à lire sur la page de l'ouvrage. Il est aussi compris dans l'espace VIP de l'espace abonnés.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
+  "lien": "https://coursesesame.com/ouvrages/le-guide-d-aptitude-verbale/",
   "n": "s10-10",
   "prevue": "2027-01-03T19:30:00Z",
   "creneau": "soir",
@@ -3764,7 +3764,7 @@
  {
   "rubrique": "Ouvrage",
   "titre": "Ouvrage : Le Petit Manuel de Droit Pénal",
-  "message": "L'ouvrage de la semaine : Le Petit Manuel de Droit Pénal.\n\nManuel synthétique de droit pénal pour préparer la phase de présélection du concours de la magistrature.\n\nPrix : 12 000 FCFA.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
+  "message": "L'ouvrage de la semaine : Le Petit Manuel de Droit Pénal.\n\nLe droit pénal général et spécial ivoirien pour réussir la présélection, en 1 000 affirmations vrai ou faux réparties en 40 thèmes, de la légalité et des peines aux atteintes à la sûreté de l'État, à l'autorité publique, aux personnes et aux biens, jusqu'aux infractions militaires. Chaque réponse est justifiée par l'article du Code pénal, à jour des lois de 2021 et de 2024. Méthodologie de la présélection, huit pièges types, plan de révision en huit semaines, chiffres à retenir, confusions classiques, grille de suivi et deux index. 147 pages, format A4 paysage.\n\nPrix : 12 000 FCFA.\n\nUn extrait gratuit est à lire sur la page de l'ouvrage. Il est aussi compris dans l'espace VIP de l'espace abonnés.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
   "lien": "https://coursesesame.com/ouvrages/le-petit-manuel-de-droit-penal/",
   "n": "s12-10",
   "prevue": "2027-01-17T19:30:00Z",
@@ -3804,7 +3804,7 @@
  {
   "rubrique": "Ouvrage",
   "titre": "Ouvrage : Le Petit Manuel de Droit Civil",
-  "message": "À découvrir aussi : Le Petit Manuel de Droit Civil.\n\nManuel synthétique de droit civil pour préparer la phase de présélection du concours de la magistrature.\n\nPrix : 12 000 FCFA.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
+  "message": "À découvrir aussi : Le Petit Manuel de Droit Civil.\n\nLe droit civil ivoirien pour réussir la présélection, en 1 000 affirmations vrai ou faux réparties en 40 thèmes, des personnes et de la famille aux obligations, aux contrats spéciaux, aux biens et à la prescription. Chaque réponse est justifiée par la loi, l'article et l'alinéa. Méthodologie de la présélection, huit pièges types, plan de révision en huit semaines, chiffres à retenir, confusions classiques, grille de suivi et deux index. 164 pages, format A4 paysage.\n\nPrix : 12 000 FCFA.\n\nUn extrait gratuit est à lire sur la page de l'ouvrage. Il est aussi compris dans l'espace VIP de l'espace abonnés.\n\nCommande sur WhatsApp : +225 01 60 86 05 37\n\nLa page de l'ouvrage :",
   "lien": "https://coursesesame.com/ouvrages/le-petit-manuel-de-droit-civil/",
   "n": "s12-12",
   "prevue": "2027-01-18T19:30:00Z",
