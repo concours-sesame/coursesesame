@@ -7,6 +7,7 @@ Ces fichiers sont des copies, non modifiées (sauf le retrait du lien vers la ca
 - pdfjs-3.11.174/ : PDF.js (pdfjs-dist 3.11.174, Mozilla), licence Apache 2.0 dont le texte est dans pdfjs-3.11.174/LICENSE (affichage des documents dans la page, sans téléchargement)
 - fontkit-1.1.1/ : @pdf-lib/fontkit 1.1.1, licence MIT (polices des PDF fabriqués par l'administration, avec pdf-lib)
 - polices-pdf/ : Liberation Serif et Liberation Sans (Liberation Fonts 2), Lora Bold (The Lora Project Authors), licence SIL Open Font License 1.1 dont les textes sont dans polices-pdf/OFL-Liberation.txt et polices-pdf/OFL-Lora.txt (PDF des concours blancs, page d'administration seulement)
+- goatcounter-5.js : script de mesure d'audience GoatCounter, version 5 officielle (https://gc.zgo.at/count.v5.js), licence ISC rappelée en tête du fichier. Empreinte publiée par son auteur (https://www.goatcounter.com/help/countjs-versions) : sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ
 
 ## @supabase/supabase-js
 

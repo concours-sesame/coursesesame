@@ -27,7 +27,9 @@ const FACEBOOK_URL = "https://www.facebook.com/share/186gQxk9Nx/";
 const OG_IMAGE = SITE + "assets/img/og-image.png";
 // Mesure d'audience GoatCounter (sans cookies) : tableau de bord sur https://<code>.goatcounter.com
 const GOATCOUNTER = "coursesesame";
-const STATS = `<script data-goatcounter="https://${GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`;
+// Le script est hébergé ici (copie exacte de la version 5 officielle, voir assets/vendor/LICENCES.md) : aucun code venu
+// d'un autre site ne s'exécute sur les pages, où le navigateur d'un abonné garde sa connexion
+const STATS = prefix => `<script data-goatcounter="https://${GOATCOUNTER}.goatcounter.com/count" async src="${prefix}assets/vendor/goatcounter-5.js"></script>`;
 const TODAY = new Date().toISOString().slice(0, 10);
 const read = f => fs.readFileSync(path.join(DIR, f), "utf8");
 // Feuilles de style et scripts du site appelés avec ?v=<empreinte du fichier> : une mise à jour est chargée tout
@@ -370,7 +372,7 @@ ${headApp(prefix)}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="${prefix}assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${prefix}assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? (stats === "visites" ? "" : "\n" + STATS) + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
+<link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? (stats === "visites" ? "" : "\n" + STATS(prefix)) + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
 ${ld.map(jsonld).join("\n")}
 </head>
 <body data-root="${prefix}"${bodyAttrs}>
@@ -1912,7 +1914,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Conformément à la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données qui vous concernent. Pour l'exercer, écrivez-nous sur WhatsApp. Si vous avez un compte abonné, vous pouvez aussi demander la suppression de votre compte depuis la rubrique « Mon compte » de l'espace abonnés (voir plus bas).</p>
 
     <h2 id="mesure-audience">Mesure d'audience</h2>
-    <p>Pour connaître la fréquentation du site, nous utilisons GoatCounter, un outil de mesure d'audience qui ne dépose aucun cookie et n'enregistre rien dans votre navigateur. Il n'est pas présent sur les pages de l'espace abonnés.</p>
+    <p>Pour connaître la fréquentation du site, nous utilisons GoatCounter, un outil de mesure d'audience qui ne dépose aucun cookie et n'enregistre rien dans votre navigateur. Son script est hébergé sur le site lui-même. Il n'est pas présent sur les pages de l'espace abonnés.</p>
     <p>Il ne produit que des statistiques globales : pages consultées, site d'où vient le visiteur, navigateur, système, taille d'écran, langue et pays. Le pays est déduit de l'adresse IP, qui n'est pas conservée. Aucun visiteur ne peut être identifié ni suivi d'un site à l'autre.</p>
     <p>Ces statistiques sont hébergées en Europe, en Finlande et en Allemagne, et ne sont communiquées à personne.</p>
     <p>Nous tenons aussi notre propre relevé des pages vues, pour suivre la fréquentation en temps réel. À votre première visite, le site tire au hasard un identifiant anonyme et le garde dans votre navigateur, sans cookie. À chaque page, il enregistre dans notre base cet identifiant, l'adresse de la page, le site d'où vous venez et le type d'appareil (téléphone, tablette ou ordinateur). Votre adresse IP n'est pas conservée et rien ne permet de connaître votre identité. Si vous êtes connecté à votre compte abonné, la page vue est rattachée à votre compte.</p>
@@ -1960,7 +1962,7 @@ const VIDEOS_TIKTOK = ${JSON.stringify([
     <p>Pour TikTok, la connexion est faite une seule fois par l'éditeur, avec son propre compte. Nous ne recevons de TikTok que ce qui sert à publier sur ce compte : son identifiant, son nom affiché et les jetons d'accès qui autorisent la publication. Ils sont conservés chez Supabase en Europe, ne sont jamais affichés sur le site et sont effacés si la connexion est retirée, ce que l'éditeur peut faire à tout moment depuis les réglages de TikTok. Aucune donnée des visiteurs du site ni des autres utilisateurs de TikTok n'est collectée par ce moyen, et rien n'est vendu ni transmis à des tiers.</p>
 
     <h2 id="credits">Crédits</h2>
-    <p>Les polices Lora et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1.</p>
+    <p>Les polices Lora et Mona Sans sont distribuées sous la licence SIL Open Font License 1.1. Le script de mesure d'audience GoatCounter est distribué sous la licence ISC.</p>
 
     <p class="legal-date">Mise à jour en décembre 2026.</p>
   </div>
@@ -2117,7 +2119,7 @@ index = inject(index, "videos", "\n" + videosSection(VIDS, "", {
 }) + lettreHTML("") + "\n");
 // Chiffres clés écrits en dur : ils s'affichent même avant l'animation (ou sans JavaScript)
 index = index.replace(/(data-count-from="ouvrages">)[^<]*(<)/g, `$1${LIVRES.length}$2`).replace(/(data-count-from="concours">)[^<]*(<)/g, `$1${CONCOURS.length}$2`);
-index = inject(index, "stats", (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS + '<script defer src="assets/js/visite.js"></script>');
+index = inject(index, "stats", (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS("") + '<script defer src="assets/js/visite.js"></script>');
 index = inject(index, "jsonld", "\n" + [
   { "@context": "https://schema.org", "@type": "WebSite", name: "Les Cours Sésame et SAJ", url: SITE, inLanguage: "fr" },
   // Identité de la maison pour les moteurs de recherche : seules des informations déjà publiques sur le site
