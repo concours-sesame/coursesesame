@@ -79,6 +79,8 @@ l'édition : elle ne change pas quand l'ouvrage passe d'une édition à la suiva
   sur toutes les pages ; celles entre `<!-- build:… -->` sont remplies par le générateur.
 - `concours/`, `ouvrages/`, `sujets/`, `qcm/`, `methodes/`, `mentions-legales/` et `espace-abonnes/` : pages générées, à ne pas modifier à la main.
 - `404.html` : page affichée pour une adresse inconnue, générée elle aussi. Ses liens partent de la racine du site (« / »).
+- Plan du site : la date de chaque page est celle de sa dernière vraie modification, tenue dans `tools/dates-pages.json`
+  par le générateur (à livrer avec les pages, ne pas la modifier à la main).
 - Titres et descriptions des pages : le générateur les ramène à la longueur que Google affiche en entier
   (65 caractères pour le titre, 160 pour la description). Un titre de sujet trop long reçoit une forme courte
   dans `TITRES_SUJETS` (`tools/build.js`), un titre d'ouvrage dans `TITRES_COURTS`.
