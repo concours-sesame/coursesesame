@@ -2259,9 +2259,33 @@ ${contactCTA(prefix)}`;
 }
 write("assets/recherche.json", JSON.stringify(INDEX_RECHERCHE));
 
+/* ---------- Plan du site ---------- */
+// La date de chaque page est celle de sa dernière vraie modification, et non celle de la génération : Google ignore
+// les dates d'un plan où toutes les pages changent le même jour. Une page est tenue pour modifiée quand son titre, sa
+// description ou le texte de son contenu (hors menu et pied de page) changent. Les compteurs du
+// site (« avec les 579 fiches »), répétés partout, ne comptent pas. L'empreinte et la date sont gardées
+// dans tools/dates-pages.json, à livrer avec les pages.
+const FICHIER_DATES = "tools/dates-pages.json";
+const empreintePage = (html) => {
+  const extrait = (re) => (html.match(re) || ["", ""])[1];
+  const texte = [extrait(/<title>([\s\S]*?)<\/title>/), extrait(/<meta name="description" content="([^"]*)"/), extrait(/<main[^>]*>([\s\S]*?)<\/main>/)]
+    .join(" ").replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;|\u00a0/g, " ")
+    .replace(/\d+ (fiches|sujets|ouvrages|séries)\b/g, "$1").replace(/\s+/g, " ").trim();
+  return require("crypto").createHash("sha1").update(texte).digest("hex").slice(0, 12);
+};
+const datesConnues = fs.existsSync(path.join(DIR, FICHIER_DATES)) ? JSON.parse(fs.readFileSync(path.join(DIR, FICHIER_DATES), "utf8")) : {};
+const datesPages = {};
+for (const u of urls) {
+  const chemin = u.slice(SITE.length);
+  const empreinte = empreintePage(fs.readFileSync(path.join(DIR, chemin, "index.html"), "utf8"));
+  const connue = datesConnues["/" + chemin];
+  datesPages["/" + chemin] = connue && connue.empreinte === empreinte ? connue : { date: TODAY, empreinte };
+}
+write(FICHIER_DATES, "{\n" + Object.keys(datesPages).sort().map(k => `${JSON.stringify(k)}: ${JSON.stringify(datesPages[k])}`).join(",\n") + "\n}\n");
+
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod></url>`).join("\n")}
+${urls.map(u => `  <url><loc>${u}</loc><lastmod>${datesPages["/" + u.slice(SITE.length)].date}</lastmod></url>`).join("\n")}
 </urlset>
 `);
 
