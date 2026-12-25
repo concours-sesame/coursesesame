@@ -497,7 +497,7 @@
       const numFiche = (/^Fiche n° (\d+)/.exec(c.titre || "") || [])[1];
       const deFiche = numFiche && qcmFiche ? qcmFiche(+numFiche) : [];
       corps.innerHTML = `${deFiche.length ? `<div class="ea-fiche-qcm"><span><b>Testez-vous</b> : ${deFiche.length} questions sur cette fiche, corrigées et expliquées.</span><button class="btn btn-gold btn-sm" type="button" data-fiche-qcm>Faire le QCM de la fiche</button></div>` : ""}<div class="ea-pdf" aria-live="polite"><p class="ea-attente">Ouverture du document…</p></div>
-        <p class="ea-mention">${officiel ? "Texte reproduit d'après sa source officielle, indiquée dans la présentation. Seule la publication au Journal officiel fait foi." : `Document réservé à ${esc(marque)}. Chaque page porte votre nom. Copie et impression désactivées ; quelques pages peuvent être téléchargées chaque mois.`}</p>`;
+        <p class="ea-mention">${officiel ? "Texte reproduit d'après la source indiquée dans la présentation. Seule la publication au Journal officiel fait foi." : `Document réservé à ${esc(marque)}. Chaque page porte votre nom. Copie et impression désactivées ; quelques pages peuvent être téléchargées chaque mois.`}</p>`;
       const bQcm = $("[data-fiche-qcm]", corps);
       if (bQcm) bQcm.addEventListener("click", () => {
         if (nettoyerPdf) { nettoyerPdf(); nettoyerPdf = null; }
