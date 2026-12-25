@@ -1238,7 +1238,7 @@
           ${chips.length > 2 ? `<div class="chips" role="group" aria-label="Filtrer par rubrique">${chips.map(([v, l, n]) => `<button class="chip${v === "vip" ? " chip-vip" : ""}" type="button" data-filtre="${v}" aria-pressed="${filtre === v}">${l}<span class="n">${n}</span></button>`).join("")}</div>` : ""}
           <label class="ea-cherche"><span class="sr-only">Rechercher dans toute la bibliothèque</span><input type="search" id="eaCherche" value="${esc(recherche)}" placeholder="Rechercher : garde à vue, fiche n° 23, SOG, OHADA…" autocomplete="off"></label>
         </div>
-        ${mots.length ? `<p class="ea-cherche-bilan" role="status">${liste.length ? `${liste.length} résultat${liste.length > 1 ? "s" : ""} dans toute la bibliothèque, tous concours confondus.` : "Aucun contenu ne correspond à cette recherche."}${["textes", "jurisprudence"].some(r => contenus.some(c => rubrique(c) === r)) ? ` Pour chercher dans le texte même des lois et des décisions, ouvrez la rubrique Textes officiels ou Jurisprudence.` : ""}</p>`
+        ${mots.length ? `<p class="ea-cherche-bilan" role="status">${liste.length ? `${liste.length} résultat${liste.length > 1 ? "s" : ""} dans toute la bibliothèque, tous concours confondus.` : "Aucun contenu ne correspond à cette recherche."}${["textes", "jurisprudence"].some(r => contenus.some(c => rubrique(c) === r)) ? ` ${etat.associe && !etat.abo.actif ? "Pour chercher dans le texte même des lois, ouvrez la rubrique Textes officiels." : "Pour chercher dans le texte même des lois et des décisions, ouvrez la rubrique Textes officiels ou Jurisprudence."}` : ""}</p>`
           : ["textes", "jurisprudence"].includes(filtre) ? rechercheTextesHTML() : ""}
         <div class="ea-grille">${liste.slice(0, nbAffiches).map(c => `<button class="ea-carte${verrouille(c) ? " ea-carte-verrou" : ""}" type="button" data-id="${c.id}">
             <span class="ea-carte-marques">${estVip(c) ? `<span class="ea-vip-marque">VIP</span>` : ""}${estVvip(c) ? `<span class="ea-vvip-marque">Ouvrage VVIP</span>` : ""}${enAvantPremiere(c) ? `<span class="ea-avant">Avant-première VIP</span>` : ""}<span class="ea-type ea-type-${c.type}">${typeAffiche(c).nom}</span>${estNouveau(c) ? `<span class="ea-nouveau">Nouveau</span>` : ""}${favs.has(c.id) ? `<span class="ea-fav" aria-label="Favori">★</span>` : ""}</span>
@@ -1313,7 +1313,7 @@
     return `<ol class="ea-textes-res">${resultatsT.map((r, i) => `<li><button type="button" data-texte-res="${i}"><b>${esc(r.titre)}</b><small>Page ${r.page}</small><span>${extraitHTML(r.extrait)}</span></button></li>`).join("")}</ol>`;
   }
   const rechercheTextesHTML = () => `<form class="ea-textes-cherche" id="eaTextesForm" role="search">
-      <label for="eaTextesQ">Rechercher dans le texte des lois et des décisions</label>
+      <label for="eaTextesQ">Rechercher dans le texte des ${etat.associe && !etat.abo.actif ? "textes officiels" : "lois et des décisions"}</label>
       <div><input type="search" id="eaTextesQ" value="${esc(rechercheT)}" placeholder="Ex. : détention préventive, article 461, prescription" autocomplete="off"><button class="btn btn-navy btn-sm" type="submit">Chercher</button></div>
       <div id="eaTextesRes" aria-live="polite">${resultatsTextesHTML()}</div>
     </form>`;
@@ -2345,10 +2345,18 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
   // Statut détaillé : dans l'onglet Aujourd'hui quand il demande un geste (renouvellement proche, essai), sinon dans Mon compte
   const statutUrgent = () => etat.abo.actif && ((etat.essai || {}).en_cours || joursJusqua(etat.abo.fin) <= JOURS_RENOUVELLEMENT);
 
+  // Compte associé : marque lue par associe.js, qui masque sur tout le site les rubriques que ce compte n'ouvre pas
+  function marquerAssocie() {
+    const oui = !!(etat.session && etat.associe && !etat.abo.actif && !etat.admin);
+    try { if (oui) localStorage.setItem("sesame-associe", "1"); else localStorage.removeItem("sesame-associe"); } catch (e) { /* stockage indisponible */ }
+    document.documentElement.classList.toggle("compte-associe", oui);
+  }
+
   async function afficher(onglet) {
     racine.setAttribute("aria-busy", "true");
     try {
       etat = await chargerEtat();
+      marquerAssocie();
     } catch (e) {
       racine.innerHTML = `<div class="ea-carte-info"><h3>L'espace abonnés est momentanément indisponible.</h3><p>${esc(messageErreur(e))}</p><button class="btn btn-navy" type="button" id="eaReessayer">Réessayer</button></div>`;
       $("#eaReessayer").addEventListener("click", () => afficher());
@@ -2403,6 +2411,7 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       if (vuAvant === null) { const v = lu(cleAbonne("visite"), 0); vuAvant = v ? new Date(v) : false; ecrit(cleAbonne("visite"), Date.now()); }
       memoLecture = (c, page) => { if (c && c.id) ecrit(cleAbonne("reprise"), { id: c.id, page: Number(page) || 1 }); };
       favoris = crochetFavoris;
+      document.body.classList.add("ea-connecte");
       racine.innerHTML = compteHTML() + repriseHTML() + (error ? `<p class="ea-msg" role="alert">${esc(messageErreur(error))}</p>` : bibliothequeHTML());
       brancherCompte();
     } else {

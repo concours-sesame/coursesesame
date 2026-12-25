@@ -2508,3 +2508,11 @@ body.panier-ouvert .toast.show{opacity:1}
 /* Couvertures composées : corps réduit pour les titres longs, afin qu'ils ne soient jamais coupés */
 .cover-made.cover-long .cover-title{font-size:clamp(.9rem,6.6cqi,1.6rem)}
 .cover-made.cover-xlong .cover-title{font-size:clamp(.78rem,5.3cqi,1.3rem);-webkit-line-clamp:5;line-height:1.12}
+
+/* Compte associé (assets/js/associe.js) : rubriques fermées masquées partout sur le site */
+.compte-associe a:is([href*="sujets/"],[href*="concours-blancs/"],[href*="methodes/"],[href*="espace-abonnes/admin"]),
+.compte-associe li:has(>a:is([href*="sujets/"],[href*="concours-blancs/"],[href*="methodes/"])),
+.compte-associe :is(.ep-cards,.apercu-cta):not(:has(a:not([href*="sujets/"],[href*="concours-blancs/"],[href*="methodes/"]))),
+.compte-associe section:has(.ep-cards):not(:has(.ep-cards a:not([href*="sujets/"],[href*="concours-blancs/"],[href*="methodes/"]))),
+.compte-associe:has(#espace-app) main>section:not(#espace-app),
+.compte-associe :is(#sujets,#abonnement,.lettre,.annonce-blancs,.associe-cache){display:none!important}
