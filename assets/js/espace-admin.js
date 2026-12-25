@@ -34,6 +34,7 @@
   let demandes = []; // demandes d'activation envoyées depuis l'espace abonnés (référence du paiement Mobile Money)
   let retourAFaire = ""; // message après une action lancée depuis « À faire aujourd'hui »
   let commandes = [], notes = new Map(), lectures = [], annonces = [], journal = [], blancs = [], epreuvesB = [];
+  let suiviAssocies = { ouvertures: [], pages: [], tele: [] };
   let telechargements = [], pagesLues = [], limitesTele = null, rechercheT = "";
   let visites = [], visitesJours = [], provenances = [], retombeesFb = [], prospects = [], temoignages = [], calendrier = [], filtreV = "tous", minuterieVisites = null; // onglet Visites (site public)
   let emailsReglages = null, emailsEnvoyes = [], etatBrevo = null;
@@ -239,6 +240,19 @@
     if (err) throw err;
     abonnes = a.data;
     try { const r = await client.from("associes").select("user_id"); associes = new Set((r.error ? [] : r.data).map(x => x.user_id)); } catch (e) { associes = new Set(); }
+    // Suivi des associés, rechargé avec la liste (toutes les 30 secondes) : ouvertures et téléchargements des 7 derniers jours, pages lues du jour
+    suiviAssocies = { ouvertures: [], pages: [], tele: [] };
+    if (associes.size) {
+      const ids = [...associes], il7j = new Date(Date.now() - 7 * 864e5).toISOString();
+      try {
+        const [o, pg, tc] = await Promise.all([
+          client.from("lectures").select("user_id, contenu_id, ouvert_le").in("user_id", ids).gte("ouvert_le", il7j).order("ouvert_le", { ascending: false }).limit(300),
+          client.from("pages_lues").select("user_id, contenu_id, page, lu_le").in("user_id", ids).eq("jour", new Date().toISOString().slice(0, 10)).order("lu_le", { ascending: false }).limit(1000),
+          client.from("telechargements").select("user_id, titre, nb, cree_le").in("user_id", ids).gte("cree_le", il7j).order("cree_le", { ascending: false }).limit(100)
+        ]);
+        suiviAssocies = { ouvertures: o.data || [], pages: pg.data || [], tele: tc.data || [] };
+      } catch (e) { /* la page s'affiche sans ce suivi */ }
+    }
     try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
     try {
       const r = await client.from("profils_anciens").select("user_id, modifie_le, prenom, nom, telephone").order("modifie_le", { ascending: false }).limit(1000);
@@ -952,6 +966,29 @@
   }
 
   /* ---------- En direct : abonnements en cours, mis à jour automatiquement ---------- */
+  // Associés : présence, dernier document ouvert, ouvertures et téléchargements des 7 derniers jours
+  function blocAssocies() {
+    const liste = abonnes.filter(estAssocie);
+    if (!liste.length) return "";
+    const doc = id => contenus.find(c => c.id === id);
+    const nomDoc = id => { const c = doc(id); return c ? `${esc(c.titre)} <small>(${[TYPES[c.type] && TYPES[c.type].nom, c.matiere && esc(c.matiere)].filter(Boolean).join(", ")})</small>` : "Contenu retiré du site"; };
+    return `<section class="ad-bloc ad-associes">
+        <h3>Vos associés <span class="n">${liste.length}</span></h3>
+        ${liste.map(a => {
+          const o = suiviAssocies.ouvertures.filter(x => x.user_id === a.user_id), t = suiviAssocies.tele.filter(x => x.user_id === a.user_id);
+          const pages = suiviAssocies.pages.filter(x => x.user_id === a.user_id), total = pages.length;
+          const passage = a.vu_le || a.derniere_connexion;
+          const lignes = l => l.map(x => `<li><span>${dateHeure(x.ouvert_le)}</span> ${nomDoc(x.contenu_id)}</li>`).join("");
+          return `<article class="ad-suivi">
+            <p class="ad-suivi-tete"><b>${esc(a.prenom)} ${esc(a.nom)}</b> ${enLigne(a) ? `<span class="ad-point">En ligne</span>` : `<span class="ad-suivi-hors">Hors ligne</span>`}<small>${passage ? `Dernier passage ${ilYa(passage)}` : "Jamais venu"}</small></p>
+            ${o.length ? `<p class="ad-suivi-doc"><small>Dernier document ouvert, ${ilYa(o[0].ouvert_le)}</small>${nomDoc(o[0].contenu_id)}</p>` : `<p class="ea-vide">Aucun document ouvert ces 7 derniers jours.</p>`}
+            ${total ? `<p>${pluriel(total, "page")} lue${total > 1 ? "s" : ""} aujourd'hui. La dernière est la page ${pages[0].page} de ${nomDoc(pages[0].contenu_id)}, ${ilYa(pages[0].lu_le)}.</p>` : ""}
+            ${o.length > 1 ? `<h4>Ouvertures des 7 derniers jours (${o.length})</h4><ul>${lignes(o.slice(0, 10))}</ul>${o.length > 10 ? `<p class="ad-note">Les 10 plus récentes.</p>` : ""}` : ""}
+            ${t.length ? `<h4>Téléchargements des 7 derniers jours (${pluriel(t.reduce((s, x) => s + x.nb, 0), "page")})</h4><ul>${t.slice(0, 10).map(x => `<li><span>${dateHeure(x.cree_le)}</span> ${esc(x.titre)} <small>${pluriel(x.nb, "page")}</small></li>`).join("")}</ul>` : ""}
+          </article>`; }).join("")}
+        <p class="ad-note">Actualisé toutes les 30 secondes. « En ligne » signifie que l'espace est ouvert à l'écran depuis moins de 3 minutes.</p>
+      </section>`;
+  }
   function panneauDirect() {
     const enCoursListe = abonnes.filter(enCours).sort((x, y) => (x.fin < y.fin ? -1 : x.fin > y.fin ? 1 : 0));
     const connectes = abonnes.filter(enLigne).sort((x, y) => new Date(y.vu_le) - new Date(x.vu_le));
@@ -978,9 +1015,10 @@
       ${retourDirect ? `<div class="ad-direct-retour">${retourDirect}</div>` : ""}
       <section class="ad-bloc">
         <h3>En ligne maintenant <span class="n">${connectes.length}</span></h3>
-        ${connectes.length ? `<ul class="ad-enligne">${connectes.map(a => `<li><span class="ad-point" aria-hidden="true"></span><b>${esc(a.prenom)} ${esc(a.nom)}</b><small>${ilYa(a.vu_le)}${a.suspendu_depuis ? " · suspendu" : a.actif ? "" : " · sans abonnement en cours"}</small></li>`).join("")}</ul>`
+        ${connectes.length ? `<ul class="ad-enligne">${connectes.map(a => `<li><span class="ad-point" aria-hidden="true"></span><b>${esc(a.prenom)} ${esc(a.nom)}</b><small>${ilYa(a.vu_le)}${a.suspendu_depuis ? " · suspendu" : a.actif ? "" : estAssocie(a) ? " · associé" : " · sans abonnement en cours"}</small></li>`).join("")}</ul>`
           : `<p class="ea-vide">Aucun abonné sur l'espace en ce moment.</p>`}
       </section>
+      ${blocAssocies()}
       <section class="ad-bloc">
         <h3>Abonnements en cours <span class="n">${enCoursListe.length}</span></h3>
         ${enCoursListe.length ? `<div class="ad-tableau" role="region" aria-label="Abonnements en cours" tabindex="0"><table>

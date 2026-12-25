@@ -971,6 +971,15 @@ body.ea-voile .ea-visionneuse::after{content:"Contenu masqué. Revenez sur cette
 .ad-enligne{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
 .ad-enligne li{display:flex;align-items:center;gap:.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:99px;background:#fff}
 .ad-enligne small{color:var(--muted);font-size:.85rem}
+.ad-suivi{border:1px solid var(--line);border-radius:12px;background:#fff;padding:1rem;margin:0 0 10px}
+.ad-suivi p{margin:0 0 .7rem}
+.ad-suivi small{color:var(--muted);font-size:.85rem}
+.ad-suivi-tete small,.ad-suivi-doc small{display:block}
+.ad-suivi-hors{font-size:.8rem;font-weight:700;color:var(--muted)}
+.ad-suivi h4{margin:1rem 0 .4rem;font-size:1rem}
+.ad-suivi ul{list-style:none;margin:0;padding:0}
+.ad-suivi li{padding:.5rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.ad-suivi li span{color:var(--muted);font-size:.85rem;display:block}
 .ad-point{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;color:#1f7a45}
 .ad-point::before{content:"";width:8px;height:8px;border-radius:50%;background:#1f9d55}
 .ad-vert{color:#1f7a45}
