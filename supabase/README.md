@@ -211,7 +211,8 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 
 ## Accès associé (migration `20261225210000_acces_associes.sql`)
 
-- Table `associes` : un compte sans abonnement lit tous les ouvrages publiés, y compris ceux réservés au VIP, sans date de fin. `abonnement_actif()` reste faux, donc rien d'autre ne s'ouvre (fiches, QCM, vidéos, textes, copies, agent, téléchargement, administration).
+- Table `associes` : un compte sans abonnement ouvre, sans date de fin, tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos et les textes officiels (`contenu_associe`, migration `20261225220000_associes_contenus_et_telechargements.sql`). `abonnement_actif()` reste faux, donc rien d'autre ne s'ouvre (jurisprudence, corrigés, plans, copies, concours blancs, agent, administration).
+- Téléchargement d'un associé : 20 pages par jour et 100 par semaine, du lundi au dimanche, tous documents confondus (`telechargement_associe`). Les textes officiels se téléchargent aussi page par page, dans cette limite.
 - Administration : bouton « Donner l'accès associé » ou « Retirer l'accès associé » sur la fiche du compte (fonction `admin_acces_associe`), inscrit au journal.
 - Un associé ne reçoit pas les relances d'inscription et ne peut pas ouvrir l'essai gratuit.
 

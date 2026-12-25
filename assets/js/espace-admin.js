@@ -87,10 +87,10 @@
   const boutonOffert = a => estVipAbonne(a) ? "" : accesOffert(a)
     ? `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-offert" title="Copie du mois et ouvrages, sauf ceux réservés au VIP${accesOffert(a).jusqu_au ? `, jusqu'au ${dateFr(accesOffert(a).jusqu_au)}` : ""}">Retirer l'accès offert</button>`
     : a.actif ? `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-offert" title="Copie du mois et ouvrages, sauf ceux réservés au VIP, sans passer en VIP">Offrir copie et ouvrages</button>` : "";
-  // Accès associé (table associes) : lecture de tous les ouvrages, sans abonnement ni date de fin, et rien d'autre
+  // Accès associé (table associes) : ouvrages, fiches, QCM, vidéos et textes officiels, sans abonnement ni date de fin
   let associes = new Set();
   const estAssocie = a => associes.has(a.user_id);
-  const boutonAssocie = a => `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-associe" title="Lecture gratuite de tous les ouvrages, sans date de fin, sans aucune autre rubrique ni l'administration">${estAssocie(a) ? "Retirer l'accès associé" : "Donner l'accès associé"}</button>`;
+  const boutonAssocie = a => `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-associe" title="Ouvrages, fiches, QCM, vidéos et textes officiels, gratuitement et sans date de fin, sans l'administration">${estAssocie(a) ? "Retirer l'accès associé" : "Donner l'accès associé"}</button>`;
   const joursRestants = a => !a.fin ? 0 : Math.max(0, (a.suspendu_depuis ? Math.round((new Date(a.fin + "T00:00:00Z") - new Date(a.suspendu_depuis + "T00:00:00Z")) / 864e5) : joursJusqua(a.fin)) + 1);
   const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
   function statut(a) {
@@ -99,7 +99,7 @@
       const j = joursJusqua(a.fin);
       return j <= 7 ? { cle: "bientot", texte: `Fin le ${dateFr(a.fin)}` } : { cle: "actif", texte: `Actif jusqu'au ${dateFr(a.fin)}` };
     }
-    if (estAssocie(a)) return { cle: "associe", texte: "Associé, ouvrages seulement" };
+    if (estAssocie(a)) return { cle: "associe", texte: "Associé" };
     if (a.fin && joursJusqua(a.fin) > 0) return { cle: "avenir", texte: `Commence le ${dateFr((periodeCourante(a) || {}).debut || a.fin)}` };
     if (a.fin) return { cle: "expire", texte: `Terminé le ${dateFr(a.fin)}` };
     return { cle: "attente", texte: "En attente d'activation" };
@@ -2549,13 +2549,13 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
       if (act === "acces-associe") {
         const x = estAssocie(a);
         if (!confirm(x
-          ? `Retirer l'accès associé à ${a.prenom} ${a.nom} ?\n\nLes ouvrages se ferment tout de suite pour ce compte.`
-          : `Donner l'accès associé à ${a.prenom} ${a.nom} ?\n\nCe compte lira gratuitement tous les ouvrages, y compris ceux réservés au VIP, sans date de fin. Il n'aura ni les autres rubriques, ni le téléchargement, ni l'administration. Vous pourrez retirer cet accès à tout moment.`)) return;
+          ? `Retirer l'accès associé à ${a.prenom} ${a.nom} ?\n\nTous les contenus se ferment tout de suite pour ce compte.`
+          : `Donner l'accès associé à ${a.prenom} ${a.nom} ?\n\nCe compte ouvrira gratuitement et sans date de fin tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos et les textes officiels. Il pourra télécharger 20 pages par jour et 100 pages par semaine au plus. Il n'aura pas accès à l'administration. Vous pourrez retirer cet accès à tout moment.`)) return;
         b.disabled = true;
         const { error } = await client.rpc("admin_acces_associe", { p_user: a.user_id, p_ouvert: !x });
         b.disabled = false;
         if (error) return toast(messageErreur(error));
-        recharger(x ? "Accès associé retiré." : "Accès associé donné : tous les ouvrages, en lecture.");
+        recharger(x ? "Accès associé retiré." : "Accès associé donné.");
         return;
       }
       if (act === "reactiver") {

@@ -507,7 +507,7 @@
       });
       try {
         await afficherPages(c, $(".ea-pdf", corps), c.page, officiel);
-        if (!visionneuse.hidden && !(etat.associe && !etat.abo.actif)) (officiel ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
+        if (!visionneuse.hidden) (officiel && !(etat.associe && !etat.abo.actif) ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
       } catch (e) {
         $(".ea-pdf", corps).innerHTML = `<p class="ea-erreur">${esc(e && e.message ? e.message : "Le document n'a pas pu être ouvert. Réessayez.")}</p>`;
         if (e && e.statut === 403 && surRefus) surRefus();
@@ -591,6 +591,14 @@
     const majEtat = async () => {
       const { data, error } = await client.rpc("mes_telechargements");
       if (error || !data) { etatTxt.textContent = "Limite indisponible pour le moment."; return; }
+      // Associé : 20 pages par jour et 100 par semaine, tous documents confondus (telechargement_associe)
+      const s = data.associe;
+      if (s) {
+        reste = Math.max(0, Math.min(s.jour_max - s.jour, s.semaine_max - s.semaine));
+        etatTxt.innerHTML = `${reste ? `Vous pouvez encore télécharger <b>${reste} page${reste > 1 ? "s" : ""}</b> aujourd'hui.` : s.semaine >= s.semaine_max ? "Limite de la semaine atteinte. Le compte repart lundi." : "Limite du jour atteinte. Le compte repart demain."} Au plus ${s.jour_max} pages par jour (${s.jour} utilisée${s.jour > 1 ? "s" : ""}) et ${s.semaine_max} par semaine (${s.semaine} utilisée${s.semaine > 1 ? "s" : ""}).`;
+        champ.disabled = envoi.disabled = !reste;
+        return;
+      }
       const doc = Number((data.documents || {})[c.id] || 0);
       reste = Math.max(0, Math.min(data.quota - data.utilises, data.par_document - doc));
       const lib = data.liberation ? new Date(data.liberation).toLocaleString("fr-FR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "";
@@ -760,7 +768,7 @@
       client.rpc("acces_particulier", { p_droit: "ouvrages" }),
       // Demande de suppression du compte en attente (rubrique « Mon compte »)
       client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle(),
-      // Accès associé : tous les ouvrages en lecture, et rien d'autre (table associes)
+      // Accès associé : ouvrages, fiches, QCM, vidéos et textes officiels, sans abonnement (table associes)
       client.rpc("acces_associe")
     ]);
     if (p.error || a.error) throw p.error || a.error;
@@ -1170,7 +1178,7 @@
   const verrouOuvrage = c => !etat.ouvrages && !etat.associe && rubrique(c) === "ouvrages" && !(etat.ouvragesPart && !reserveVip(c));
   // Vidéos du jour (video_ouverte) : ouvertes à tout abonné en cours, VIP ou non
   const videoVip = c => c.type === "video" && !c.video_ouverte;
-  const verrouVideo = c => !etat.videos && videoVip(c);
+  const verrouVideo = c => !etat.videos && !etat.associe && videoVip(c);
   // Document réservé à l'espace VIP (contenus.vip) : seule une période VIP l'ouvre
   const verrouDocVip = c => !!c.vip && !etat.vip && !(etat.associe && rubrique(c) === "ouvrages");
   const verrouille = c => verrouOuvrage(c) || verrouVideo(c) || verrouDocVip(c);
@@ -1222,8 +1230,8 @@
     const chips = [["tous", "Tous", base.length], ...(nbVip ? [["vip", "Espace VIP", nbVip]] : []), ...(nbFavs ? [["favoris", "★ Mes favoris", nbFavs]] : []), ...rubs.map(r => [r, RUBRIQUES[r], base.filter(c => rubrique(c) === r).length])];
     const nomMoi = monConcours() ? nomConcours(monConcours()) : "";
     return `<div class="ea-biblio">
-        <div class="ea-biblio-tete"><h3>${etat.associe && !etat.abo.actif ? "Tous les ouvrages" : "Vos contenus exclusifs"}</h3>
-          ${monConcours() && !(etat.associe && !etat.abo.actif) ? `<div class="ea-portee" role="group" aria-label="Concours">
+        <div class="ea-biblio-tete"><h3>Vos contenus exclusifs</h3>
+          ${monConcours() ? `<div class="ea-portee" role="group" aria-label="Concours">
             <button type="button" data-portee="moi" aria-pressed="${moi}">${esc(nomMoi)}<span class="n">${contenus.filter(pourMoi).length}</span></button>
             <button type="button" data-portee="tous" aria-pressed="${!moi}">Tous les concours<span class="n">${contenus.length}</span></button>
           </div>` : ""}
@@ -2386,10 +2394,12 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       majNotif();
       if (location.hash === "#eaVip") { const v = $("#eaVip"); if (v) v.scrollIntoView({ block: "start" }); }
     } else if (etat.associe) {
-      // Associé : la base ne lui livre que les ouvrages. Ni offre d'abonnement, ni autre rubrique
+      // Associé : la base ne lui livre que ses rubriques (contenu_associe). Ni offre d'abonnement, ni autres outils
+      await chargerOutils().catch(() => { /* progression des QCM indisponible : la bibliothèque reste accessible */ });
       const { data, error } = await client.from("contenus").select("id, titre, description, type, fichier, texte, lien, concours, matiere, publie_le, vip, avant_premiere, video_ouverte").eq("publie", true).order("publie_le", { ascending: false });
       contenus = error ? [] : data;
-      portee = "tous"; filtre = "tous"; qcmFiche = null; noterFiche = null;
+      qcmFiche = n => toutesQuestions().filter(x => x.q.fiche === n);
+      noterFiche = (x, juste) => { if (x) enregistrerReponse(x, juste); };
       if (vuAvant === null) { const v = lu(cleAbonne("visite"), 0); vuAvant = v ? new Date(v) : false; ecrit(cleAbonne("visite"), Date.now()); }
       memoLecture = (c, page) => { if (c && c.id) ecrit(cleAbonne("reprise"), { id: c.id, page: Number(page) || 1 }); };
       favoris = crochetFavoris;
