@@ -373,7 +373,7 @@ ${headApp(prefix)}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="${prefix}assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${prefix}assets/fonts/lora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${prefix}assets/css/style.css">${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? (stats === "visites" ? "" : "\n" + STATS(prefix)) + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
+<link rel="stylesheet" href="${prefix}assets/css/style.css">\n<script src="${prefix}assets/js/associe.js"></script>${ESSAI ? `\n<script defer src="${prefix}assets/js/essai.js"></script>` : ""}${stats ? (stats === "visites" ? "" : "\n" + STATS(prefix)) + `\n<script defer src="${prefix}assets/js/visite.js"></script>` : ""}
 ${ld.map(jsonld).join("\n")}
 </head>
 <body data-root="${prefix}"${bodyAttrs}>
@@ -2120,7 +2120,7 @@ index = inject(index, "videos", "\n" + videosSection(VIDS, "", {
 }) + lettreHTML("") + "\n");
 // Chiffres clés écrits en dur : ils s'affichent même avant l'animation (ou sans JavaScript)
 index = index.replace(/(data-count-from="ouvrages">)[^<]*(<)/g, `$1${LIVRES.length}$2`).replace(/(data-count-from="concours">)[^<]*(<)/g, `$1${CONCOURS.length}$2`);
-index = inject(index, "stats", (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS("") + '<script defer src="assets/js/visite.js"></script>');
+index = inject(index, "stats", '<script src="assets/js/associe.js"></script>' + (ESSAI ? '<script defer src="assets/js/essai.js"></script>' : "") + STATS("") + '<script defer src="assets/js/visite.js"></script>');
 index = inject(index, "jsonld", "\n" + [
   { "@context": "https://schema.org", "@type": "WebSite", name: "Les Cours Sésame et SAJ", url: SITE, inLanguage: "fr" },
   // Identité de la maison pour les moteurs de recherche : seules des informations déjà publiques sur le site

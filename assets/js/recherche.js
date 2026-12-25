@@ -66,6 +66,8 @@
   var depart = new URLSearchParams(location.search).get("q");
   if (depart) champ.value = depart;
   fetch(racine + "assets/recherche.json").then(function (r) { return r.json(); }).then(function (d) {
+    // Compte associé : les rubriques qu'il n'ouvre pas ne sortent pas dans la recherche (associe.js)
+    if (document.documentElement.classList.contains("compte-associe")) d = d.filter(function (x) { return !/^(sujets|concours-blancs|methodes)\//.test(x.u); });
     index = d;
     chercher();
   }).catch(function () { etat.textContent = "La recherche n'a pas pu être chargée. Vérifiez votre connexion."; });

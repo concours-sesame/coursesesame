@@ -87,6 +87,10 @@
   const boutonOffert = a => estVipAbonne(a) ? "" : accesOffert(a)
     ? `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-offert" title="Copie du mois et ouvrages, sauf ceux réservés au VIP${accesOffert(a).jusqu_au ? `, jusqu'au ${dateFr(accesOffert(a).jusqu_au)}` : ""}">Retirer l'accès offert</button>`
     : a.actif ? `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-offert" title="Copie du mois et ouvrages, sauf ceux réservés au VIP, sans passer en VIP">Offrir copie et ouvrages</button>` : "";
+  // Accès associé (table associes) : ouvrages, fiches, QCM, vidéos et textes officiels, sans abonnement ni date de fin
+  let associes = new Set();
+  const estAssocie = a => associes.has(a.user_id);
+  const boutonAssocie = a => `<button class="btn btn-ghost btn-sm" type="button" data-action="acces-associe" title="Ouvrages, fiches, QCM, vidéos et textes officiels, gratuitement et sans date de fin, sans l'administration">${estAssocie(a) ? "Retirer l'accès associé" : "Donner l'accès associé"}</button>`;
   const joursRestants = a => !a.fin ? 0 : Math.max(0, (a.suspendu_depuis ? Math.round((new Date(a.fin + "T00:00:00Z") - new Date(a.suspendu_depuis + "T00:00:00Z")) / 864e5) : joursJusqua(a.fin)) + 1);
   const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
   function statut(a) {
@@ -95,6 +99,7 @@
       const j = joursJusqua(a.fin);
       return j <= 7 ? { cle: "bientot", texte: `Fin le ${dateFr(a.fin)}` } : { cle: "actif", texte: `Actif jusqu'au ${dateFr(a.fin)}` };
     }
+    if (estAssocie(a)) return { cle: "associe", texte: "Associé" };
     if (a.fin && joursJusqua(a.fin) > 0) return { cle: "avenir", texte: `Commence le ${dateFr((periodeCourante(a) || {}).debut || a.fin)}` };
     if (a.fin) return { cle: "expire", texte: `Terminé le ${dateFr(a.fin)}` };
     return { cle: "attente", texte: "En attente d'activation" };
@@ -114,7 +119,7 @@
   const ecartMontant = d => { const p = prixAttendu(d); return p != null && d.montant != null && Number(d.montant) !== p ? p : null; };
   const detailDemande = d => `${esc(nomFormule((d.vip ? "vip-" : "") + d.formule))}${d.montant != null ? `, ${fcfa(d.montant)}` : ""}${ecartMontant(d) != null ? ` <span class="ad-badge ad-ecart" title="Montant déclaré par l'abonné, différent du prix de la formule">Prix de la formule : ${fcfa(ecartMontant(d))}</span>` : ""}, ${esc(d.moyen)}, référence <b>${esc(d.reference)}</b>`;
   // Compte inscrit depuis plus de 30 jours sans aucun paiement : faux compte ou inscription abandonnée
-  const jamaisActive = a => !Number(a.nb_paiements) && !a.fin && joursJusqua(String(a.inscrit_le).slice(0, 10)) < -30;
+  const jamaisActive = a => !estAssocie(a) && !Number(a.nb_paiements) && !a.fin && joursJusqua(String(a.inscrit_le).slice(0, 10)) < -30;
   // Période en cours (ou, à défaut, prochaine période) d'un compte, d'après l'historique des paiements
   function periodeCourante(a) {
     const p = paiements.filter(x => x.user_id === a.user_id).sort((x, y) => (x.debut < y.debut ? -1 : 1));
@@ -122,7 +127,7 @@
     return p.find(x => x.debut <= jour && jour <= x.fin) || p.find(x => x.debut > jour) || null;
   }
   const FILTRES = [["tous", "Tous", () => true], ["attente", "En attente", a => statut(a).cle === "attente"],
-    ["actif", "En cours", a => a.actif && !a.suspendu_depuis], ["vip", "VIP", a => estVipAbonne(a)], ["enligne", "En ligne", a => enLigne(a)],
+    ["actif", "En cours", a => a.actif && !a.suspendu_depuis], ["vip", "VIP", a => estVipAbonne(a)], ["associes", "Associés", a => estAssocie(a)], ["enligne", "En ligne", a => enLigne(a)],
     ["bientot", "Fin sous 7 jours", a => statut(a).cle === "bientot"], ["inactif", "Inactifs", a => inactif(a)], ["suspendu", "Suspendus", a => !!a.suspendu_depuis],
     ["expire", "Terminés", a => statut(a).cle === "expire"], ["anciens", "Jamais activés, +30 jours", a => jamaisActive(a)]];
   const estOuvrage = c => /^ouvrage/i.test(c.matiere || "");
@@ -233,6 +238,7 @@
     const err = a.error || p.error;
     if (err) throw err;
     abonnes = a.data;
+    try { const r = await client.from("associes").select("user_id"); associes = new Set((r.error ? [] : r.data).map(x => x.user_id)); } catch (e) { associes = new Set(); }
     try { const r = await client.from("acces_particuliers").select("user_id, copies, ouvrages, jusqu_au"); accesOfferts = new Map((r.error ? [] : r.data).map(x => [x.user_id, x])); } catch (e) { accesOfferts = new Map(); }
     try {
       const r = await client.from("profils_anciens").select("user_id, modifie_le, prenom, nom, telephone").order("modifie_le", { ascending: false }).limit(1000);
@@ -1046,6 +1052,7 @@
           ${estVipAbonne(a) ? `<button class="btn btn-ghost btn-sm" type="button" data-action="retirer-vip">Retirer le VIP</button>`
             : `<button class="btn btn-gold btn-sm" type="button" data-action="passer-vip" title="${aPeriodeOuverte(a) ? "Ses périodes en cours et à venir deviennent VIP" : "Ouvre l'activation avec la case VIP cochée"}">Ajouter à l'espace VIP</button>`}
           ${boutonOffert(a)}
+          ${boutonAssocie(a)}
           ${demandeDe(a.user_id) ? `<button class="btn btn-ghost btn-sm ad-danger" type="button" data-action="refuser-demande">Refuser la demande</button>` : ""}
           ${a.actif && !a.suspendu_depuis ? `<button class="btn btn-ghost btn-sm" type="button" data-action="suspendre">Suspendre</button><button class="btn btn-ghost btn-sm" type="button" data-action="couper">Couper l'accès</button>` : ""}
           ${enCours(a) ? `<button class="btn btn-ghost btn-sm ad-danger" type="button" data-action="supprimer">Supprimer l'abonnement</button>` : ""}
@@ -1697,6 +1704,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     commande_supprimee: "Commande supprimée", commande_payee: "Commande payée", commande_expediee: "Commande expédiée", commande_livree: "Commande livrée",
     commande_annulee: "Commande annulée", commande_nouvelle: "Commande remise en « nouvelle »", commande_modifiee: "Commande modifiée",
     compte_deconnecte: "Abonné déconnecté de ses appareils", compte_supprime: "Compte supprimé", vip_ajoute: "Passage en VIP", vip_retire: "VIP retiré",
+    associe_ouvert: "Accès associé donné", associe_retire: "Accès associé retiré",
     facebook_modifiee: "Publication Facebook modifiée", facebook_annulee: "Publication Facebook annulée"
   };
   function detailJournal(j) {
@@ -1704,7 +1712,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
     if (j.action.startsWith("abonnement") || j.action === "acces_coupe" || j.action.startsWith("vip_")) return `${esc(nomAbonne(j.cible))}${x.debut ? ` · du ${dateFr(x.debut)} au ${dateFr(x.fin)}` : ""}${x.montant != null && j.action === "abonnement_active" ? ` · ${fcfa(x.montant)}` : ""}${x.moyen && j.action === "abonnement_active" ? ` · ${esc(x.moyen)}` : ""}`;
     if (j.action.startsWith("contenu")) return esc(x.titre || "");
     if (j.action.startsWith("commande")) return `${esc(x.client || "")}${x.montant != null ? ` · ${fcfa(x.montant)}` : ""}`;
-    if (j.action === "compte_deconnecte") return esc(nomAbonne(j.cible));
+    if (j.action === "compte_deconnecte" || j.action.startsWith("associe_")) return esc(nomAbonne(j.cible));
     if (j.action === "compte_supprime") return esc(x.email || "");
     if (j.action.startsWith("facebook_")) return `${esc(x.titre || "")}${x.avant ? ` · prévue le ${dateHeure(x.avant)}` : ""}${x.apres ? `, déplacée au ${dateHeure(x.apres)}` : ""}`;
     return "";
@@ -2536,6 +2544,18 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
         b.disabled = false;
         if (error) return toast(messageErreur(error));
         recharger(x ? "Accès offert retiré." : "Accès offert : copie du mois et ouvrages, sauf ceux réservés au VIP.");
+        return;
+      }
+      if (act === "acces-associe") {
+        const x = estAssocie(a);
+        if (!confirm(x
+          ? `Retirer l'accès associé à ${a.prenom} ${a.nom} ?\n\nTous les contenus se ferment tout de suite pour ce compte.`
+          : `Donner l'accès associé à ${a.prenom} ${a.nom} ?\n\nCe compte ouvrira gratuitement et sans date de fin tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos et les textes officiels. Il pourra télécharger 20 pages par jour et 100 pages par semaine au plus. Il n'aura pas accès à l'administration. Vous pourrez retirer cet accès à tout moment.`)) return;
+        b.disabled = true;
+        const { error } = await client.rpc("admin_acces_associe", { p_user: a.user_id, p_ouvert: !x });
+        b.disabled = false;
+        if (error) return toast(messageErreur(error));
+        recharger(x ? "Accès associé retiré." : "Accès associé donné.");
         return;
       }
       if (act === "reactiver") {

@@ -507,7 +507,7 @@
       });
       try {
         await afficherPages(c, $(".ea-pdf", corps), c.page, officiel);
-        if (!visionneuse.hidden) (officiel ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
+        if (!visionneuse.hidden) (officiel && !(etat.associe && !etat.abo.actif) ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
       } catch (e) {
         $(".ea-pdf", corps).innerHTML = `<p class="ea-erreur">${esc(e && e.message ? e.message : "Le document n'a pas pu être ouvert. Réessayez.")}</p>`;
         if (e && e.statut === 403 && surRefus) surRefus();
@@ -591,6 +591,14 @@
     const majEtat = async () => {
       const { data, error } = await client.rpc("mes_telechargements");
       if (error || !data) { etatTxt.textContent = "Limite indisponible pour le moment."; return; }
+      // Associé : 20 pages par jour et 100 par semaine, tous documents confondus (telechargement_associe)
+      const s = data.associe;
+      if (s) {
+        reste = Math.max(0, Math.min(s.jour_max - s.jour, s.semaine_max - s.semaine));
+        etatTxt.innerHTML = `${reste ? `Vous pouvez encore télécharger <b>${reste} page${reste > 1 ? "s" : ""}</b> aujourd'hui.` : s.semaine >= s.semaine_max ? "Limite de la semaine atteinte. Le compte repart lundi." : "Limite du jour atteinte. Le compte repart demain."} Au plus ${s.jour_max} pages par jour (${s.jour} utilisée${s.jour > 1 ? "s" : ""}) et ${s.semaine_max} par semaine (${s.semaine} utilisée${s.semaine > 1 ? "s" : ""}).`;
+        champ.disabled = envoi.disabled = !reste;
+        return;
+      }
       const doc = Number((data.documents || {})[c.id] || 0);
       reste = Math.max(0, Math.min(data.quota - data.utilises, data.par_document - doc));
       const lib = data.liberation ? new Date(data.liberation).toLocaleString("fr-FR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "";
@@ -724,10 +732,10 @@
     const { data, error } = await client.rpc("verifier_appareil");
     if (!error && data === false) { await ecarterAppareil(); afficher("connexion"); return; }
     // Abonnement suspendu, coupé ou activé entre-temps : la page se met à jour d'elle-même
-    const [a, s] = await Promise.all([client.rpc("mon_abonnement"), client.rpc("ma_suspension")]);
+    const [a, s, ass] = await Promise.all([client.rpc("mon_abonnement"), client.rpc("ma_suspension"), client.rpc("acces_associe")]);
     if (a.error || s.error || !etat.abo) return;
     const actif = !!(a.data && a.data[0] && a.data[0].actif);
-    if (actif !== !!etat.abo.actif || (s.data || null) !== (etat.suspendu || null)) { fermerVisionneuse(); afficher(); }
+    if (actif !== !!etat.abo.actif || (!ass.error && (ass.data === true) !== !!etat.associe) || (s.data || null) !== (etat.suspendu || null)) { fermerVisionneuse(); afficher(); }
   }
 
   if (!OUVERT) {
@@ -745,7 +753,7 @@
     if (v.error) throw v.error;
     if (v.data === false) { await ecarterAppareil(); return { session: null }; }
     const uid = session.user.id;
-    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv, sup] = await Promise.all([
+    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv, sup, ass] = await Promise.all([
       client.from("profils").select("prenom, nom, telephone, concours, date_concours, emails_nouveautes, code_parrain").eq("id", uid).maybeSingle(),
       client.rpc("mon_abonnement"),
       client.from("admins").select("user_id").eq("user_id", uid).maybeSingle(),
@@ -759,7 +767,9 @@
       client.rpc("acces_particulier", { p_droit: "copies" }),
       client.rpc("acces_particulier", { p_droit: "ouvrages" }),
       // Demande de suppression du compte en attente (rubrique « Mon compte »)
-      client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle()
+      client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle(),
+      // Accès associé : ouvrages, fiches, QCM, vidéos et textes officiels, sans abonnement (table associes)
+      client.rpc("acces_associe")
     ]);
     if (p.error || a.error) throw p.error || a.error;
     const profil = p.data || { prenom: "", nom: "", telephone: "" };
@@ -786,6 +796,7 @@
       copies: !!adm.data || vip.data === true || pCop.data === true,
       // Ouvrages complets, sauf ceux réservés au VIP (reserveVip), par accès particulier
       ouvragesPart: pOuv.data === true,
+      associe: ass.data === true,
       suppression: (!sup.error && sup.data) || null
     };
   }
@@ -1164,12 +1175,12 @@
   // corrigées, 2000 articles commentés, Guide méthodologique magistrature (même règle que la base, fonction ouvrage_reserve_vip)
   const reserveVip = c => /\bVVIP\b/.test(c.titre || "") || /\bannales\b/i.test(c.titre || "") || /\bannales\b/i.test(c.matiere || "")
     || /1200 dissertations corrigées|2000 articles commentés|^Guide méthodologique magistrature/i.test(c.titre || "");
-  const verrouOuvrage = c => !etat.ouvrages && rubrique(c) === "ouvrages" && !(etat.ouvragesPart && !reserveVip(c));
+  const verrouOuvrage = c => !etat.ouvrages && !etat.associe && rubrique(c) === "ouvrages" && !(etat.ouvragesPart && !reserveVip(c));
   // Vidéos du jour (video_ouverte) : ouvertes à tout abonné en cours, VIP ou non
   const videoVip = c => c.type === "video" && !c.video_ouverte;
-  const verrouVideo = c => !etat.videos && videoVip(c);
+  const verrouVideo = c => !etat.videos && !etat.associe && videoVip(c);
   // Document réservé à l'espace VIP (contenus.vip) : seule une période VIP l'ouvre
-  const verrouDocVip = c => !!c.vip && !etat.vip;
+  const verrouDocVip = c => !!c.vip && !etat.vip && !(etat.associe && rubrique(c) === "ouvrages");
   const verrouille = c => verrouOuvrage(c) || verrouVideo(c) || verrouDocVip(c);
   const estVip = c => !!c.vip || rubrique(c) === "ouvrages" || videoVip(c);
   // Ouvrage VVIP (titre « …, ouvrage VVIP ») : badge doré en plus de la marque VIP
@@ -1227,7 +1238,7 @@
           ${chips.length > 2 ? `<div class="chips" role="group" aria-label="Filtrer par rubrique">${chips.map(([v, l, n]) => `<button class="chip${v === "vip" ? " chip-vip" : ""}" type="button" data-filtre="${v}" aria-pressed="${filtre === v}">${l}<span class="n">${n}</span></button>`).join("")}</div>` : ""}
           <label class="ea-cherche"><span class="sr-only">Rechercher dans toute la bibliothèque</span><input type="search" id="eaCherche" value="${esc(recherche)}" placeholder="Rechercher : garde à vue, fiche n° 23, SOG, OHADA…" autocomplete="off"></label>
         </div>
-        ${mots.length ? `<p class="ea-cherche-bilan" role="status">${liste.length ? `${liste.length} résultat${liste.length > 1 ? "s" : ""} dans toute la bibliothèque, tous concours confondus.` : "Aucun contenu ne correspond à cette recherche."}${["textes", "jurisprudence"].some(r => contenus.some(c => rubrique(c) === r)) ? ` Pour chercher dans le texte même des lois et des décisions, ouvrez la rubrique Textes officiels ou Jurisprudence.` : ""}</p>`
+        ${mots.length ? `<p class="ea-cherche-bilan" role="status">${liste.length ? `${liste.length} résultat${liste.length > 1 ? "s" : ""} dans toute la bibliothèque, tous concours confondus.` : "Aucun contenu ne correspond à cette recherche."}${["textes", "jurisprudence"].some(r => contenus.some(c => rubrique(c) === r)) ? ` ${etat.associe && !etat.abo.actif ? "Pour chercher dans le texte même des lois, ouvrez la rubrique Textes officiels." : "Pour chercher dans le texte même des lois et des décisions, ouvrez la rubrique Textes officiels ou Jurisprudence."}` : ""}</p>`
           : ["textes", "jurisprudence"].includes(filtre) ? rechercheTextesHTML() : ""}
         <div class="ea-grille">${liste.slice(0, nbAffiches).map(c => `<button class="ea-carte${verrouille(c) ? " ea-carte-verrou" : ""}" type="button" data-id="${c.id}">
             <span class="ea-carte-marques">${estVip(c) ? `<span class="ea-vip-marque">VIP</span>` : ""}${estVvip(c) ? `<span class="ea-vvip-marque">Ouvrage VVIP</span>` : ""}${enAvantPremiere(c) ? `<span class="ea-avant">Avant-première VIP</span>` : ""}<span class="ea-type ea-type-${c.type}">${typeAffiche(c).nom}</span>${estNouveau(c) ? `<span class="ea-nouveau">Nouveau</span>` : ""}${favs.has(c.id) ? `<span class="ea-fav" aria-label="Favori">★</span>` : ""}</span>
@@ -1302,7 +1313,7 @@
     return `<ol class="ea-textes-res">${resultatsT.map((r, i) => `<li><button type="button" data-texte-res="${i}"><b>${esc(r.titre)}</b><small>Page ${r.page}</small><span>${extraitHTML(r.extrait)}</span></button></li>`).join("")}</ol>`;
   }
   const rechercheTextesHTML = () => `<form class="ea-textes-cherche" id="eaTextesForm" role="search">
-      <label for="eaTextesQ">Rechercher dans le texte des lois et des décisions</label>
+      <label for="eaTextesQ">Rechercher dans le texte des ${etat.associe && !etat.abo.actif ? "textes officiels" : "lois et des décisions"}</label>
       <div><input type="search" id="eaTextesQ" value="${esc(rechercheT)}" placeholder="Ex. : détention préventive, article 461, prescription" autocomplete="off"><button class="btn btn-navy btn-sm" type="submit">Chercher</button></div>
       <div id="eaTextesRes" aria-live="polite">${resultatsTextesHTML()}</div>
     </form>`;
@@ -2334,10 +2345,18 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
   // Statut détaillé : dans l'onglet Aujourd'hui quand il demande un geste (renouvellement proche, essai), sinon dans Mon compte
   const statutUrgent = () => etat.abo.actif && ((etat.essai || {}).en_cours || joursJusqua(etat.abo.fin) <= JOURS_RENOUVELLEMENT);
 
+  // Compte associé : marque lue par associe.js, qui masque sur tout le site les rubriques que ce compte n'ouvre pas
+  function marquerAssocie() {
+    const oui = !!(etat.session && etat.associe && !etat.abo.actif && !etat.admin);
+    try { if (oui) localStorage.setItem("sesame-associe", "1"); else localStorage.removeItem("sesame-associe"); } catch (e) { /* stockage indisponible */ }
+    document.documentElement.classList.toggle("compte-associe", oui);
+  }
+
   async function afficher(onglet) {
     racine.setAttribute("aria-busy", "true");
     try {
       etat = await chargerEtat();
+      marquerAssocie();
     } catch (e) {
       racine.innerHTML = `<div class="ea-carte-info"><h3>L'espace abonnés est momentanément indisponible.</h3><p>${esc(messageErreur(e))}</p><button class="btn btn-navy" type="button" id="eaReessayer">Réessayer</button></div>`;
       $("#eaReessayer").addEventListener("click", () => afficher());
@@ -2382,6 +2401,19 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       brancherCompte();
       majNotif();
       if (location.hash === "#eaVip") { const v = $("#eaVip"); if (v) v.scrollIntoView({ block: "start" }); }
+    } else if (etat.associe) {
+      // Associé : la base ne lui livre que ses rubriques (contenu_associe). Ni offre d'abonnement, ni autres outils
+      await chargerOutils().catch(() => { /* progression des QCM indisponible : la bibliothèque reste accessible */ });
+      const { data, error } = await client.from("contenus").select("id, titre, description, type, fichier, texte, lien, concours, matiere, publie_le, vip, avant_premiere, video_ouverte").eq("publie", true).order("publie_le", { ascending: false });
+      contenus = error ? [] : data;
+      qcmFiche = n => toutesQuestions().filter(x => x.q.fiche === n);
+      noterFiche = (x, juste) => { if (x) enregistrerReponse(x, juste); };
+      if (vuAvant === null) { const v = lu(cleAbonne("visite"), 0); vuAvant = v ? new Date(v) : false; ecrit(cleAbonne("visite"), Date.now()); }
+      memoLecture = (c, page) => { if (c && c.id) ecrit(cleAbonne("reprise"), { id: c.id, page: Number(page) || 1 }); };
+      favoris = crochetFavoris;
+      document.body.classList.add("ea-connecte");
+      racine.innerHTML = compteHTML() + repriseHTML() + (error ? `<p class="ea-msg" role="alert">${esc(messageErreur(error))}</p>` : bibliothequeHTML());
+      brancherCompte();
     } else {
       memoLecture = null; favoris = null; qcmFiche = null; noterFiche = null;
       racine.innerHTML = compteHTML() + await annoncesHTML() + `<div class="ea-accueil ea-accueil-inscrit">${statutHTML()}${await apercuHTML()}</div>`;

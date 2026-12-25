@@ -16,6 +16,7 @@ select json_build_object(
   'profils_anciens', (select json_agg(x) from public.profils_anciens x),
   'parrainages', (select json_agg(x) from public.parrainages x),
   'acces_particuliers', (select json_agg(x) from public.acces_particuliers x),
+  'associes', (select json_agg(x) from public.associes x),
   'demandes_activation', (select json_agg(x) from public.demandes_activation x),
   'demandes_suppression', (select json_agg(x) from public.demandes_suppression x),
   'paiements_archives', (select json_agg(x) from public.paiements_archives x),
