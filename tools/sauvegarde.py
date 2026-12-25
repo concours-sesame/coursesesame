@@ -34,7 +34,7 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 # Les autres tables : (nom, la colonne « id » est numérotée par la base). L'ordre suit les rattachements d'une table à
 # l'autre (une lecture vient après son contenu, une copie après son concours blanc).
 AUTRES = [
-    ("profils_anciens", True), ("parrainages", False), ("acces_particuliers", False), ("demandes_activation", True),
+    ("profils_anciens", True), ("parrainages", False), ("acces_particuliers", False), ("associes", False), ("demandes_activation", True),
     ("demandes_suppression", True), ("paiements_archives", True), ("notes_abonnes", False), ("commandes", True),
     ("annonces", True), ("copies_vip", True), ("concours_blancs", True), ("epreuves_blanches", True),
     ("agent_reglages", False), ("agent_consignes", False), ("agent_echanges", True), ("copies_blanc", True),

@@ -507,7 +507,7 @@
       });
       try {
         await afficherPages(c, $(".ea-pdf", corps), c.page, officiel);
-        if (!visionneuse.hidden) (officiel ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
+        if (!visionneuse.hidden && !(etat.associe && !etat.abo.actif)) (officiel ? ajouterTexteComplet : ajouterTelechargement)(c, $(".ea-pdf", corps));
       } catch (e) {
         $(".ea-pdf", corps).innerHTML = `<p class="ea-erreur">${esc(e && e.message ? e.message : "Le document n'a pas pu être ouvert. Réessayez.")}</p>`;
         if (e && e.statut === 403 && surRefus) surRefus();
@@ -724,10 +724,10 @@
     const { data, error } = await client.rpc("verifier_appareil");
     if (!error && data === false) { await ecarterAppareil(); afficher("connexion"); return; }
     // Abonnement suspendu, coupé ou activé entre-temps : la page se met à jour d'elle-même
-    const [a, s] = await Promise.all([client.rpc("mon_abonnement"), client.rpc("ma_suspension")]);
+    const [a, s, ass] = await Promise.all([client.rpc("mon_abonnement"), client.rpc("ma_suspension"), client.rpc("acces_associe")]);
     if (a.error || s.error || !etat.abo) return;
     const actif = !!(a.data && a.data[0] && a.data[0].actif);
-    if (actif !== !!etat.abo.actif || (s.data || null) !== (etat.suspendu || null)) { fermerVisionneuse(); afficher(); }
+    if (actif !== !!etat.abo.actif || (!ass.error && (ass.data === true) !== !!etat.associe) || (s.data || null) !== (etat.suspendu || null)) { fermerVisionneuse(); afficher(); }
   }
 
   if (!OUVERT) {
@@ -745,7 +745,7 @@
     if (v.error) throw v.error;
     if (v.data === false) { await ecarterAppareil(); return { session: null }; }
     const uid = session.user.id;
-    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv, sup] = await Promise.all([
+    const [p, a, adm, ouv, vid, sus, dem, vip, ess, pCop, pOuv, sup, ass] = await Promise.all([
       client.from("profils").select("prenom, nom, telephone, concours, date_concours, emails_nouveautes, code_parrain").eq("id", uid).maybeSingle(),
       client.rpc("mon_abonnement"),
       client.from("admins").select("user_id").eq("user_id", uid).maybeSingle(),
@@ -759,7 +759,9 @@
       client.rpc("acces_particulier", { p_droit: "copies" }),
       client.rpc("acces_particulier", { p_droit: "ouvrages" }),
       // Demande de suppression du compte en attente (rubrique « Mon compte »)
-      client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle()
+      client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle(),
+      // Accès associé : tous les ouvrages en lecture, et rien d'autre (table associes)
+      client.rpc("acces_associe")
     ]);
     if (p.error || a.error) throw p.error || a.error;
     const profil = p.data || { prenom: "", nom: "", telephone: "" };
@@ -786,6 +788,7 @@
       copies: !!adm.data || vip.data === true || pCop.data === true,
       // Ouvrages complets, sauf ceux réservés au VIP (reserveVip), par accès particulier
       ouvragesPart: pOuv.data === true,
+      associe: ass.data === true,
       suppression: (!sup.error && sup.data) || null
     };
   }
@@ -1164,12 +1167,12 @@
   // corrigées, 2000 articles commentés, Guide méthodologique magistrature (même règle que la base, fonction ouvrage_reserve_vip)
   const reserveVip = c => /\bVVIP\b/.test(c.titre || "") || /\bannales\b/i.test(c.titre || "") || /\bannales\b/i.test(c.matiere || "")
     || /1200 dissertations corrigées|2000 articles commentés|^Guide méthodologique magistrature/i.test(c.titre || "");
-  const verrouOuvrage = c => !etat.ouvrages && rubrique(c) === "ouvrages" && !(etat.ouvragesPart && !reserveVip(c));
+  const verrouOuvrage = c => !etat.ouvrages && !etat.associe && rubrique(c) === "ouvrages" && !(etat.ouvragesPart && !reserveVip(c));
   // Vidéos du jour (video_ouverte) : ouvertes à tout abonné en cours, VIP ou non
   const videoVip = c => c.type === "video" && !c.video_ouverte;
   const verrouVideo = c => !etat.videos && videoVip(c);
   // Document réservé à l'espace VIP (contenus.vip) : seule une période VIP l'ouvre
-  const verrouDocVip = c => !!c.vip && !etat.vip;
+  const verrouDocVip = c => !!c.vip && !etat.vip && !(etat.associe && rubrique(c) === "ouvrages");
   const verrouille = c => verrouOuvrage(c) || verrouVideo(c) || verrouDocVip(c);
   const estVip = c => !!c.vip || rubrique(c) === "ouvrages" || videoVip(c);
   // Ouvrage VVIP (titre « …, ouvrage VVIP ») : badge doré en plus de la marque VIP
@@ -1219,8 +1222,8 @@
     const chips = [["tous", "Tous", base.length], ...(nbVip ? [["vip", "Espace VIP", nbVip]] : []), ...(nbFavs ? [["favoris", "★ Mes favoris", nbFavs]] : []), ...rubs.map(r => [r, RUBRIQUES[r], base.filter(c => rubrique(c) === r).length])];
     const nomMoi = monConcours() ? nomConcours(monConcours()) : "";
     return `<div class="ea-biblio">
-        <div class="ea-biblio-tete"><h3>Vos contenus exclusifs</h3>
-          ${monConcours() ? `<div class="ea-portee" role="group" aria-label="Concours">
+        <div class="ea-biblio-tete"><h3>${etat.associe && !etat.abo.actif ? "Tous les ouvrages" : "Vos contenus exclusifs"}</h3>
+          ${monConcours() && !(etat.associe && !etat.abo.actif) ? `<div class="ea-portee" role="group" aria-label="Concours">
             <button type="button" data-portee="moi" aria-pressed="${moi}">${esc(nomMoi)}<span class="n">${contenus.filter(pourMoi).length}</span></button>
             <button type="button" data-portee="tous" aria-pressed="${!moi}">Tous les concours<span class="n">${contenus.length}</span></button>
           </div>` : ""}
@@ -2382,6 +2385,16 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       brancherCompte();
       majNotif();
       if (location.hash === "#eaVip") { const v = $("#eaVip"); if (v) v.scrollIntoView({ block: "start" }); }
+    } else if (etat.associe) {
+      // Associé : la base ne lui livre que les ouvrages. Ni offre d'abonnement, ni autre rubrique
+      const { data, error } = await client.from("contenus").select("id, titre, description, type, fichier, texte, lien, concours, matiere, publie_le, vip, avant_premiere, video_ouverte").eq("publie", true).order("publie_le", { ascending: false });
+      contenus = error ? [] : data;
+      portee = "tous"; filtre = "tous"; qcmFiche = null; noterFiche = null;
+      if (vuAvant === null) { const v = lu(cleAbonne("visite"), 0); vuAvant = v ? new Date(v) : false; ecrit(cleAbonne("visite"), Date.now()); }
+      memoLecture = (c, page) => { if (c && c.id) ecrit(cleAbonne("reprise"), { id: c.id, page: Number(page) || 1 }); };
+      favoris = crochetFavoris;
+      racine.innerHTML = compteHTML() + repriseHTML() + (error ? `<p class="ea-msg" role="alert">${esc(messageErreur(error))}</p>` : bibliothequeHTML());
+      brancherCompte();
     } else {
       memoLecture = null; favoris = null; qcmFiche = null; noterFiche = null;
       racine.innerHTML = compteHTML() + await annoncesHTML() + `<div class="ea-accueil ea-accueil-inscrit">${statutHTML()}${await apercuHTML()}</div>`;

@@ -209,6 +209,12 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 - Contrôles : `fichier_autorise`, `deposer_copie_vip` et la règle de stockage « exclusif : copies VIP, dépôt ».
 - Administration : bouton « Offrir copie et ouvrages » sur la fiche de l'abonné (fonction `admin_acces_particulier`), jusqu'à la fin de l'abonnement en cours.
 
+## Accès associé (migration `20261225210000_acces_associes.sql`)
+
+- Table `associes` : un compte sans abonnement lit tous les ouvrages publiés, y compris ceux réservés au VIP, sans date de fin. `abonnement_actif()` reste faux, donc rien d'autre ne s'ouvre (fiches, QCM, vidéos, textes, copies, agent, téléchargement, administration).
+- Administration : bouton « Donner l'accès associé » ou « Retirer l'accès associé » sur la fiche du compte (fonction `admin_acces_associe`), inscrit au journal.
+- Un associé ne reçoit pas les relances d'inscription et ne peut pas ouvrir l'essai gratuit.
+
 ## Annonce des nouveautés le jeudi (migration `20261117130000_nouveautes_le_jeudi.sql`)
 
 - L'e-mail des nouveautés part le jeudi à partir de 9 h et regroupe les mises en ligne depuis la dernière annonce ; le récapitulatif part le lundi.

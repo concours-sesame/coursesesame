@@ -953,6 +953,7 @@ body.ea-voile .ea-visionneuse::after{content:"Contenu masqué. Revenez sur cette
 .ad-attente{background:#fff;color:var(--gold-ink);box-shadow:inset 0 0 0 1px var(--gold)}
 .ad-partage{background:#fbe9e9;color:#9b1c1c}
 .ad-suspendu{background:#fbe9e9;color:#9b1c1c;box-shadow:inset 0 0 0 1px #e8b4b4}
+.ad-associe{background:#eef3fb;color:var(--navy)}
 .ad-avenir{background:#eef3fb;color:var(--navy)}
 /* Suivi en direct */
 .ad-stats-5{grid-template-columns:repeat(5,1fr)}
