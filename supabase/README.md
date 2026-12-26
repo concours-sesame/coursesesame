@@ -211,9 +211,10 @@ table `clics`, 180 jours, aucun droit direct). Exemple, les pages qui déclenche
 
 ## Accès associé (migration `20261225210000_acces_associes.sql`)
 
-- Table `associes` : un compte sans abonnement ouvre, sans date de fin, tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos et les textes officiels (`contenu_associe`, migration `20261225220000_associes_contenus_et_telechargements.sql`). `abonnement_actif()` reste faux, donc rien d'autre ne s'ouvre (jurisprudence, corrigés, plans, copies, concours blancs, agent, administration).
+- Table `associes` : un compte sans abonnement ouvre, sans date de fin, tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos, les textes officiels, les plans, les méthodes et le recueil de corrigés de la magistrature (`contenu_associe`, migrations `20261225220000_associes_contenus_et_telechargements.sql` et `20261226003000_associes_plans_et_methodes.sql`). `abonnement_actif()` reste faux, donc rien d'autre ne s'ouvre (jurisprudence, autres corrigés, copies, concours blancs, agent, administration).
 - Téléchargement d'un associé : 20 pages par jour et 100 par semaine, du lundi au dimanche, tous documents confondus (`telechargement_associe`). Les textes officiels se téléchargent aussi page par page, dans cette limite.
 - Affichage : `espace.js` pose une marque sur l'appareil de l'associé et `assets/js/associe.js` masque sur tout le site les rubriques fermées (menus, sections, recherche) ; leurs adresses et celle de l'administration renvoient à l'espace. La marque part à la déconnexion ou au retrait de l'accès.
+- Lien direct vers une rubrique de la bibliothèque, pour tout compte : `espace-abonnes/#ouvrages`, `#fiches`, `#videos`, `#plans`, `#textes`… Il est retenu pendant la connexion.
 - Suivi : l'onglet En direct montre pour chaque associé sa présence, le dernier document ouvert, les pages lues du jour, les ouvertures et les téléchargements des 7 derniers jours (tables `connexions`, `lectures`, `pages_lues`, `telechargements`).
 - Administration : bouton « Donner l'accès associé » ou « Retirer l'accès associé » sur la fiche du compte (fonction `admin_acces_associe`), inscrit au journal.
 - Un associé ne reçoit pas les relances d'inscription et ne peut pas ouvrir l'essai gratuit.

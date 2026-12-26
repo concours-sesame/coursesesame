@@ -768,7 +768,7 @@
       client.rpc("acces_particulier", { p_droit: "ouvrages" }),
       // Demande de suppression du compte en attente (rubrique « Mon compte »)
       client.from("demandes_suppression").select("id, cree_le").eq("statut", "en_attente").maybeSingle(),
-      // Accès associé : ouvrages, fiches, QCM, vidéos et textes officiels, sans abonnement (table associes)
+      // Accès associé : ouvrages, fiches, QCM, vidéos, textes officiels, plans, méthodes et recueil de corrigés magistrature, sans abonnement (table associes)
       client.rpc("acces_associe")
     ]);
     if (p.error || a.error) throw p.error || a.error;
@@ -1180,7 +1180,7 @@
   const videoVip = c => c.type === "video" && !c.video_ouverte;
   const verrouVideo = c => !etat.videos && !etat.associe && videoVip(c);
   // Document réservé à l'espace VIP (contenus.vip) : seule une période VIP l'ouvre
-  const verrouDocVip = c => !!c.vip && !etat.vip && !(etat.associe && rubrique(c) === "ouvrages");
+  const verrouDocVip = c => !!c.vip && !etat.vip && !etat.associe;
   const verrouille = c => verrouOuvrage(c) || verrouVideo(c) || verrouDocVip(c);
   const estVip = c => !!c.vip || rubrique(c) === "ouvrages" || videoVip(c);
   // Ouvrage VVIP (titre « …, ouvrage VVIP ») : badge doré en plus de la marque VIP
@@ -1190,6 +1190,18 @@
   // Bibliothèque centrée sur le concours de l'abonné : par défaut, les contenus de son concours et les contenus
   // communs à tous les concours ; un bouton montre tout. Favoris, pastille « Nouveau » et reprise de la lecture
   // sont mémorisés sur cet appareil (un compte ne s'utilise que sur un appareil à la fois).
+  // Lien direct vers une rubrique de la bibliothèque : espace-abonnes/#ouvrages, #fiches, #videos, #plans… Retenu pendant la connexion
+  const rubriqueLien = () => { const h = location.hash.slice(1); return Object.prototype.hasOwnProperty.call(RUBRIQUES, h) ? h : null; };
+  let rubriqueDemandee = rubriqueLien();
+  function ouvrirRubriqueDemandee() {
+    const z = $(".ea-biblio", racine);
+    if (!rubriqueDemandee || !etat.session || !z) return;
+    filtre = rubriqueDemandee; rubriqueDemandee = null;
+    portee = "tous"; recherche = ""; nbAffiches = TRANCHE;
+    z.outerHTML = bibliothequeHTML();
+    if ($(".ea-nav", racine)) montrerVue("bibliotheque");
+    setTimeout(() => { const b = $(".ea-biblio", racine); if (b) b.scrollIntoView({ block: "start" }); }, 60);
+  }
   let portee = null; // "moi" ou "tous" ; null : choix automatique
   // Recherche : dès qu'un mot est saisi, elle porte sur toute la bibliothèque, toutes rubriques et tous concours
   let recherche = "";
@@ -2412,6 +2424,8 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       memoLecture = (c, page) => { if (c && c.id) ecrit(cleAbonne("reprise"), { id: c.id, page: Number(page) || 1 }); };
       favoris = crochetFavoris;
       document.body.classList.add("ea-connecte");
+      // Premier affichage : la liste des ouvrages, tous concours confondus
+      if (portee === null) { portee = "tous"; if (filtre === "tous") filtre = "ouvrages"; }
       racine.innerHTML = compteHTML() + repriseHTML() + (error ? `<p class="ea-msg" role="alert">${esc(messageErreur(error))}</p>` : bibliothequeHTML());
       brancherCompte();
     } else {
@@ -2420,6 +2434,8 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
       brancherCompte();
     }
     racine.removeAttribute("aria-busy");
+    ouvrirRubriqueDemandee();
+    if (rubriqueDemandee && !etat.session) setTimeout(() => racine.scrollIntoView({ block: "start" }), 60);
   }
 
   racine.addEventListener("click", async e => {
@@ -2722,6 +2738,7 @@ ul{font-size:16px;line-height:1.9;margin:8px 0 0 0;padding-left:22px}.pied{margi
   };
   window.addEventListener("hashchange", () => {
     versFormulaire(); ouvrirDepuisLien();
+    if (rubriqueLien()) { rubriqueDemandee = rubriqueLien(); ouvrirRubriqueDemandee(); }
     // Onglet demandé par l'adresse (#bibliotheque, #outils, #compte) ou renvoi vers l'offre VIP (#eaVip)
     const h = location.hash.slice(1);
     if (etat.session && $(".ea-nav", racine) && (vueValide(h) || h === "eaVip")) {
