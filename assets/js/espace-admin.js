@@ -2588,7 +2588,7 @@ Comptez une à trois minutes et gardez la page ouverte. L'archive contient tous 
         const x = estAssocie(a);
         if (!confirm(x
           ? `Retirer l'accès associé à ${a.prenom} ${a.nom} ?\n\nTous les contenus se ferment tout de suite pour ce compte.`
-          : `Donner l'accès associé à ${a.prenom} ${a.nom} ?\n\nCe compte ouvrira gratuitement et sans date de fin tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos et les textes officiels. Il pourra télécharger 20 pages par jour et 100 pages par semaine au plus. Il n'aura pas accès à l'administration. Vous pourrez retirer cet accès à tout moment.`)) return;
+          : `Donner l'accès associé à ${a.prenom} ${a.nom} ?\n\nCe compte ouvrira gratuitement et sans date de fin tous les ouvrages (y compris ceux réservés au VIP), les fiches, les QCM, les vidéos, les textes officiels, les plans détaillés, les méthodes et le recueil de corrigés de la magistrature. Il pourra télécharger 20 pages par jour et 100 pages par semaine au plus. Il n'aura pas accès à l'administration. Vous pourrez retirer cet accès à tout moment.`)) return;
         b.disabled = true;
         const { error } = await client.rpc("admin_acces_associe", { p_user: a.user_id, p_ouvert: !x });
         b.disabled = false;
